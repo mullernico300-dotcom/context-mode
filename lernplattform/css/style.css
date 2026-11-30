@@ -958,3 +958,8 @@ li.unter { margin-left: 18px; list-style: circle; }
 .ev-zeile { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
 .chip.ev-etikett { background: #fef3c7; color: #92400e; }
 @media (max-width: 640px) { .ev-reihe { grid-template-columns: 1fr; } }
+
+/* Unterlagen: automatisch zugeordnete Dateien (Bestätigen mit ✓) */
+.ul-dateien li { grid-template-columns: 44px minmax(0, 1fr) repeat(2, auto); }
+.ul-pruefen { color: #b45309; font-weight: 700; }
+.mini[data-ul-ok] { color: var(--gut); }

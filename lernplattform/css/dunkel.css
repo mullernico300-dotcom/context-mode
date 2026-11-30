@@ -506,3 +506,6 @@
   background: rgba(245, 158, 11, 0.16);
   color: #fcd34d;
 }
+:root[data-theme="dark"] .ul-pruefen {
+  color: #fbbf24;
+}
