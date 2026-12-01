@@ -2,3 +2,4 @@
 public/
 src/daten/aktuell.json
 *.mp4
+.arbeit/
