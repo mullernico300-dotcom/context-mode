@@ -24,6 +24,30 @@
   function sichere(s) {
     try { localStorage.setItem(KEY, JSON.stringify(s)); } catch (e) { toast('Speichern nicht möglich – der Browser-Speicher ist gesperrt oder voll.'); }
   }
+  /* Rückfrage auf der Seite statt Browser-Dialog: Die Claude-App blockiert window.confirm in Artefakten,
+     dort kommt sofort „nein“ zurück und der Knopf scheint nichts zu tun. */
+  function rueckfrage(text, ja) {
+    return new Promise((weiter) => {
+      const alt = document.querySelector('.pr-dialog'); if (alt) alt.remove();
+      const d = document.createElement('div');
+      d.className = 'pr-dialog';
+      d.innerHTML = `<div class="glas pr-dialog-box" role="alertdialog" aria-modal="true" aria-labelledby="prDialogText">
+        <p id="prDialogText">${esc(text)}</p>
+        <div class="pr-dialog-knoepfe"><button class="btn" data-a="0">Abbrechen</button><button class="btn primaer" data-a="1">${esc(ja)}</button></div></div>`;
+      const taste = (e) => { if (e.key === 'Escape') zu(false); };
+      const weg = () => zu(false);
+      function zu(wert) {
+        document.removeEventListener('keydown', taste); window.removeEventListener('hashchange', weg);
+        d.remove(); weiter(wert);
+      }
+      d.addEventListener('click', (e) => { const b = e.target.closest('[data-a]'); if (b) zu(b.dataset.a === '1'); else if (e.target === d) zu(false); });
+      document.addEventListener('keydown', taste);
+      window.addEventListener('hashchange', weg);
+      document.body.appendChild(d);
+      d.querySelector('[data-a="1"]').focus();
+    });
+  }
+
 
   /* ---------------- Hilfen ---------------- */
   const frage = (id) => F().find((q) => q.id === id);
@@ -197,18 +221,18 @@
     el('#prBereiche').addEventListener('change', info);
     el('#prAnzahl').addEventListener('change', info);
     el('#prUhr').addEventListener('change', info);
-    el('#prStart').addEventListener('click', () => {
+    el('#prStart').addEventListener('click', async () => {
       const ids = auswahl();
       if (!ids.length) return;
       const st = lade();
-      if (st.lauf && !confirm('Die offene Simulation wird dabei verworfen. Neu starten?')) return;
+      if (st.lauf && !st.lauf.abgegeben && !(await rueckfrage('Die offene Simulation wird dabei verworfen. Neu starten?', 'Neu starten'))) return;
       st.lauf = neuerLauf(art, ids, el('#prUhr').checked);
       sichere(st);
       location.hash = '#pruefung-lauf';
     });
     const verwerfen = el('#prVerwerfen');
-    if (verwerfen) verwerfen.addEventListener('click', () => {
-      if (!confirm('Offene Simulation mit allen Antworten löschen?')) return;
+    if (verwerfen) verwerfen.addEventListener('click', async () => {
+      if (!(await rueckfrage('Offene Simulation mit allen Antworten löschen?', 'Löschen'))) return;
       const st = lade(); st.lauf = null; sichere(st); zeigeStart(app);
     });
     app.querySelectorAll('[data-gespraech]').forEach((k) => k.addEventListener('click', () => {
@@ -284,10 +308,12 @@
       nummern();
     }
     function gehe(i) { lauf.antworten[lauf.ids[pos]] = el('#prAntwort').value; pos = i; speichere(); aufgabe(); window.scrollTo({ top: 0, behavior: 'smooth' }); }
-    function abgeben(auto) {
+    async function abgeben(auto) {
+      if (fertig) return;
       lauf.antworten[lauf.ids[pos]] = el('#prAntwort').value;
       const offen = lauf.ids.filter((id) => !(lauf.antworten[id] || '').trim()).length;
-      if (!auto && !confirm(offen ? `${offen} Aufgaben sind noch leer. Trotzdem abgeben?` : 'Simulation abgeben und auswerten?')) return;
+      if (!auto && !(await rueckfrage(offen ? `${offen} ${offen === 1 ? 'Aufgabe ist' : 'Aufgaben sind'} noch leer. Trotzdem abgeben?` : 'Simulation abgeben und auswerten?', 'Abgeben'))) return;
+      if (fertig) return; // die Zeit lief während der Rückfrage ab und es wurde schon abgegeben
       const st = lade(); if (!st[slot]) return;
       st[slot].antworten = lauf.antworten; st[slot].abgegeben = Date.now(); sichere(st);
       stoppeUhr(); fertig = true;
@@ -501,10 +527,10 @@
             ${er ? `<span class="chip pr-note n${n}">✓ ${String(er.punkte).replace('.', ',')}/${er.max}</span>` : '<span class="pr-pfeil">→</span>'}</button>`;
         }).join('')}</div></section>`).join('');
     }
-    function starte(id) {
+    async function starte(id) {
       const q = frage(id);
       const st = lade();
-      if (st.einzel && !st.einzel.abgegeben && st.einzel.ids[0] !== id && !confirm('Deine offene Einzelaufgabe wird dabei verworfen. Trotzdem starten?')) return;
+      if (st.einzel && !st.einzel.abgegeben && st.einzel.ids[0] !== id && !(await rueckfrage('Deine offene Einzelaufgabe wird dabei verworfen. Trotzdem starten?', 'Trotzdem starten'))) return;
       if (!(st.einzel && st.einzel.ids[0] === id && !st.einzel.abgegeben)) st.einzel = neuerLauf(q.pruefung, [id], filter.uhr);
       sichere(st);
       location.hash = '#pruefung-einzel';
