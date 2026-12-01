@@ -8,7 +8,8 @@ const { selectComposition, renderMedia, renderStill } = require('@remotion/rende
 (async () => {
   const ziel = process.argv[2] || 'video.mp4';
   const stills = process.argv[3] ? process.argv[3].split(',').map(Number) : null;
-  const serveUrl = await bundle({ entryPoint: path.join(__dirname, 'src/index.ts'), publicDir: path.join(__dirname, 'public') });
+  // PUBLIC_DIR: nur die Dateien des aktuellen Videos einpacken (spart pro Lauf mehrere hundert MB in /tmp)
+  const serveUrl = await bundle({ entryPoint: path.join(__dirname, 'src/index.ts'), publicDir: process.env.PUBLIC_DIR || path.join(__dirname, 'public') });
   const browserExecutable = process.env.CHROME || '/opt/pw-browsers/chromium';
   const chromiumOptions = { gl: 'swangle' };
   /* DREHBUCH=src/daten/<id>.json wählt das Video; ohne Angabe gilt src/daten/aktuell.json */

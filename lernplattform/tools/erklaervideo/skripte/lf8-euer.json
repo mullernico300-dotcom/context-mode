@@ -1,0 +1,243 @@
+{
+  "lf": "lf8",
+  "kapitel": "LF 8 · Gewinneinkünfte",
+  "farbe": "#3b82f6",
+  "stil": "premium",
+  "id": "lf8-euer",
+  "thema": "Gewinnermittlung nach § 4 Abs. 3 EStG (EÜR): Grundlagen",
+  "titel": "Die EÜR",
+  "kartentitel": "Die Einnahmen-Überschuss-Rechnung: Zufluss, Anlagegüter und Umsatzsteuer",
+  "musik": "lf8-euer/musik.wav",
+  "szenen": [
+    {
+      "typ": "intro",
+      "daten": {
+        "kicker": "LF 8 · Gewinneinkünfte",
+        "titel": "Geld rein, Geld raus",
+        "untertitel": "Die Einnahmen-Überschuss-Rechnung",
+        "betrag": 6960,
+        "betragLabel": "Honorar im Januar",
+        "satzBetrag": 1,
+        "satzTeilen": 2,
+        "personen": [
+          {
+            "name": "Tierarzt",
+            "icon": "🩺"
+          },
+          {
+            "name": "Finanzamt",
+            "icon": "🏛️"
+          }
+        ]
+      },
+      "saetze": [
+        "Tierarzt Schnittki führt keine Bücher. Er ermittelt seinen Gewinn mit der Einnahmen-Überschuss-Rechnung, kurz EÜR.",
+        "Am 28. Januar 2026 bekommt er 6.960 Euro Honorar für das letzte Quartal 2025. Gehört das Geld ins Jahr 2025 oder 2026?",
+        "Bei der EÜR entscheidet fast immer nur eins: wann das Geld fließt."
+      ]
+    },
+    {
+      "typ": "formel",
+      "daten": {
+        "ueberschrift": "Wer darf die EÜR nutzen?",
+        "ref": "§ 4 Abs. 3 EStG, §§ 140, 141 AO",
+        "zeilen": [
+          {
+            "zeichen": "1",
+            "text": "Keine Buchführungspflicht nach HGB",
+            "info": "kein Kaufmann"
+          },
+          {
+            "zeichen": "2",
+            "text": "Grenzen nicht überschritten",
+            "info": "800.000 € Umsatz, 80.000 € Gewinn"
+          },
+          {
+            "zeichen": "3",
+            "text": "Keine freiwilligen Bücher",
+            "info": "sonst Bestandsvergleich"
+          },
+          {
+            "zeichen": "=",
+            "text": "Gewinn",
+            "info": "Betriebseinnahmen − Betriebsausgaben"
+          }
+        ]
+      },
+      "saetze": [
+        "Die EÜR ist die einfache Gewinnermittlung. Drei Bedingungen müssen stimmen.",
+        "Erstens: keine Buchführungspflicht nach Handelsrecht, also kein Kaufmann.",
+        "Zweitens: Die Grenzen der Abgabenordnung sind nicht überschritten, 800.000 Euro Umsatz oder 80.000 Euro Gewinn.",
+        "Drittens: keine freiwilligen Bücher.",
+        "Dann gilt: Betriebseinnahmen minus Betriebsausgaben ist der Gewinn. Freiberufler wie Ärzte nutzen die EÜR fast immer."
+      ]
+    },
+    {
+      "typ": "zeitstrahl",
+      "daten": {
+        "ueberschrift": "Zufluss und Abfluss",
+        "merke": "Nur regelmäßige Zahlungen rund um den Jahreswechsel zählen zurück",
+        "punkte": [
+          {
+            "label": "05.01.2026",
+            "titel": "Zinsen",
+            "text": "regelmäßig, für 2025",
+            "folge": "Ausgabe 2025",
+            "ref": "§ 11 Abs. 2 EStG",
+            "satz": 2
+          },
+          {
+            "label": "28.01.2026",
+            "titel": "Honorar",
+            "text": "für das 4. Quartal 2025",
+            "folge": "Einnahme 2026",
+            "ref": "§ 11 Abs. 1 EStG",
+            "satz": 1
+          }
+        ]
+      },
+      "saetze": [
+        "Es gilt das Zufluss- und Abflussprinzip.",
+        "Das Honorar fließt am 28. Januar zu. Also ist es Betriebseinnahme 2026, auch wenn es für 2025 bezahlt wird.",
+        "Anders die Zinsen von 300 Euro am 5. Januar. Sie sind regelmäßig wiederkehrend, gehören zu 2025 und fließen innerhalb von zehn Tagen nach Jahresende. Deshalb sind sie Betriebsausgabe 2025.",
+        "Der 28. Januar liegt dagegen weit außerhalb der zehn Tage."
+      ]
+    },
+    {
+      "typ": "sortieren",
+      "daten": {
+        "ueberschrift": "Wirkt das auf den Gewinn?",
+        "ja": "Gewinn",
+        "nein": "neutral",
+        "karten": [
+          {
+            "text": "Kunde zahlt Umsatzsteuer",
+            "icon": "🧾",
+            "ja": true,
+            "satz": 1
+          },
+          {
+            "text": "Gezahlte Vorsteuer",
+            "icon": "💶",
+            "ja": true,
+            "satz": 1
+          },
+          {
+            "text": "Darlehen ausgezahlt",
+            "icon": "🏦",
+            "ja": false,
+            "satz": 2
+          },
+          {
+            "text": "Geld vom Sparkonto",
+            "icon": "🐷",
+            "ja": false,
+            "satz": 3
+          }
+        ]
+      },
+      "saetze": [
+        "Jetzt sortieren wir. Was wirkt auf den Gewinn, was ist neutral?",
+        "Umsatzsteuer, die ein Kunde zahlt, ist Betriebseinnahme. Gezahlte Vorsteuer und Zahlungen ans Finanzamt sind Betriebsausgaben. Umsatzsteuer ist bei der EÜR kein durchlaufender Posten.",
+        "Ein Darlehen ist nur geliehenes Geld. Auszahlung und Tilgung sind neutral, nur die Zinsen sind Ausgaben.",
+        "Und Geld vom privaten Sparkonto ist eine Einlage. Sie erhöht den Gewinn nicht."
+      ]
+    },
+    {
+      "typ": "stapel",
+      "daten": {
+        "ueberschrift": "Anlagegüter: Was zählt im Kaufjahr?",
+        "icon": "🧰",
+        "zeilen": [
+          {
+            "text": "Instrumente 380 € (GWG)",
+            "wert": "380 €",
+            "satz": 1
+          },
+          {
+            "text": "Behandlungstisch 6.000 €, 10 Jahre",
+            "wert": "600 €",
+            "satz": 2
+          },
+          {
+            "text": "Grundstück 13.200 €",
+            "wert": "0 €",
+            "satz": 3
+          },
+          {
+            "text": "= Betriebsausgaben im Kaufjahr",
+            "wert": "980 €",
+            "ergebnis": true,
+            "satz": 4
+          }
+        ]
+      },
+      "saetze": [
+        "Eine wichtige Ausnahme vom Abflussprinzip sind Anlagegüter.",
+        "Die Instrumente für 380 Euro sind ein geringwertiges Wirtschaftsgut. Bis 800 Euro netto darf Schnittki sie sofort abziehen.",
+        "Der Behandlungstisch für 6.000 Euro, gekauft im Januar, wird über zehn Jahre abgeschrieben. Im ersten Jahr zählen 600 Euro.",
+        "Das Grundstück wird nicht abgenutzt. Die 13.200 Euro zählen erst, wenn es verkauft wird.",
+        "Im Kaufjahr sind das zusammen nur 980 Euro Betriebsausgaben."
+      ]
+    },
+    {
+      "typ": "quiz",
+      "daten": {
+        "frage": "Ein Tierhalter zahlt 1.190 € brutto, darin 190 € Umsatzsteuer. Wie viel ist Betriebseinnahme?",
+        "optionen": [
+          "1.000 €",
+          "1.190 €",
+          "190 €"
+        ],
+        "richtig": 1,
+        "satzDenken": 1,
+        "satzLoesung": 2,
+        "erklaerung": {
+          "text": "H 9b EStH",
+          "satz": 3
+        },
+        "stempel": {
+          "index": 0,
+          "text": "Netto-Falle",
+          "satz": 3
+        }
+      },
+      "saetze": [
+        "Kurzes Quiz. Ein Tierhalter zahlt 1.190 Euro brutto, darin 190 Euro Umsatzsteuer. Wie viel ist Betriebseinnahme?",
+        "[pause 5]",
+        "Richtig ist B: die vollen 1.190 Euro.",
+        "Bei der EÜR gehört die vereinnahmte Umsatzsteuer zu den Einnahmen. Wenn Schnittki sie ans Finanzamt zahlt, ist das wieder eine Ausgabe."
+      ]
+    },
+    {
+      "typ": "merke",
+      "daten": {
+        "ueberschrift": "Das nimmst du mit",
+        "punkte": [
+          {
+            "text": "Gewinn = Betriebseinnahmen − Betriebsausgaben",
+            "satz": 0
+          },
+          {
+            "text": "Es zählt der Zufluss, 10-Tage-Regel beachten",
+            "satz": 0
+          },
+          {
+            "text": "Anlagegüter: AfA, GWG bis 800 €, Grundstück erst bei Verkauf",
+            "satz": 1
+          },
+          {
+            "text": "USt ist Einnahme, Vorsteuer ist Ausgabe",
+            "satz": 1
+          }
+        ],
+        "aufruf": "Jetzt üben: LF 8 → EÜR"
+      },
+      "saetze": [
+        "Zusammengefasst: Bei der EÜR ist der Gewinn Einnahmen minus Ausgaben, und es zählt der Zahlungstag. Regelmäßige Zahlungen rund um Neujahr gehören ins wirtschaftlich richtige Jahr.",
+        "Anlagegüter werden abgeschrieben, kleine sofort abgezogen, Grundstücke erst beim Verkauf. Und die Umsatzsteuer läuft bei der EÜR durch den Gewinn.",
+        "Im Lernfeld 8 findest du dazu den Fall Schnittki zum Üben."
+      ]
+    }
+  ]
+}

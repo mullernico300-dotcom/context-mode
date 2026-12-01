@@ -1,0 +1,125 @@
+{
+  "lf": "lf7",
+  "kapitel": "LF 7 · Finanzierung",
+  "farbe": "#f97316",
+  "stil": "premium",
+  "id": "lf7-lieferantenkredit",
+  "thema": "Lieferantenkredit und Skonto",
+  "titel": "Skonto ziehen?",
+  "kartentitel": "Lieferantenkredit und Skonto: Warum 2 % so teuer sind",
+  "musik": "lf7-lieferantenkredit/musik.wav",
+  "szenen": [
+    {
+      "typ": "intro",
+      "daten": {
+        "kicker": "LF 7 · Finanzierung",
+        "titel": "Skonto ziehen?",
+        "untertitel": "Lieferantenkredit und Skonto",
+        "betrag": 5000,
+        "betragLabel": "Rechnung netto",
+        "satzBetrag": 1,
+        "satzTeilen": 2,
+        "personen": [
+          { "name": "Schoki GmbH", "icon": "🍫" },
+          { "name": "Lieferant", "icon": "🚚" }
+        ]
+      },
+      "saetze": [
+        "Die Schoki GmbH bekommt Kakao geliefert. Auf der Rechnung steht: 2 Prozent Skonto bei Zahlung in 10 Tagen, sonst 30 Tage netto.",
+        "Es geht um 5.000 Euro netto. Lohnt es sich, schnell zu zahlen, auch wenn dafür das Konto ins Minus geht?",
+        "Dafür rechnen wir aus, was der Kredit des Lieferanten wirklich kostet."
+      ]
+    },
+    {
+      "typ": "zeitstrahl",
+      "daten": {
+        "ueberschrift": "Zwei Zahltage",
+        "merke": "Der Kredit läuft nur 30 − 10 = 20 Tage",
+        "punkte": [
+          { "label": "Tag 10", "titel": "Skonto", "text": "2 % Abzug", "folge": "4.900 € zahlen", "ref": "Zahlungsbedingung", "satz": 1 },
+          { "label": "Tag 30", "titel": "netto", "text": "ohne Abzug", "folge": "5.000 € zahlen", "ref": "§ 271 BGB", "satz": 2 }
+        ]
+      },
+      "saetze": [
+        "Schauen wir auf die beiden Zahltage.",
+        "Zahlt die Schoki GmbH am Tag 10, zieht sie 2 Prozent ab und überweist 4.900 Euro.",
+        "Zahlt sie erst am Tag 30, sind es 5.000 Euro.",
+        "Der Lieferant gibt also nur 20 Tage länger Zeit. Und dafür verlangt er 100 Euro."
+      ]
+    },
+    {
+      "typ": "formel",
+      "daten": {
+        "ueberschrift": "Was kostet der Lieferantenkredit?",
+        "ref": "Überschlag mit 360 Zinstagen",
+        "zeilen": [
+          { "zeichen": "T", "text": "Kreditzeitraum", "info": "30 − 10 = 20 Tage" },
+          { "zeichen": "%", "text": "Skontosatz", "info": "2 % für 20 Tage" },
+          { "zeichen": "=", "text": "2 × 360 : 20", "info": "36 % im Jahr" },
+          { "zeichen": "≈", "text": "genauer mit 2 : 98", "info": "36,73 % im Jahr" }
+        ]
+      },
+      "saetze": [
+        "Jetzt rechnen wir das auf ein Jahr hoch.",
+        "Der Kreditzeitraum ist Zahlungsziel minus Skontofrist, also 20 Tage.",
+        "Für diese 20 Tage kostet der Kredit 2 Prozent.",
+        "Hochgerechnet: 2 mal 360 geteilt durch 20. Das sind 36 Prozent im Jahr.",
+        "Genauer gerechnet sind es sogar 36,73 Prozent, weil man bei Skonto nur 98 Prozent finanzieren muss."
+      ]
+    },
+    {
+      "typ": "stapel",
+      "daten": {
+        "ueberschrift": "Fall Schoki: Skonto mit Kontokorrent",
+        "icon": "🍫",
+        "zeilen": [
+          { "text": "Skonto 2 % von 5.000 €", "wert": "+100,00 €", "satz": 1 },
+          { "text": "Zinsen 10 % auf 4.900 € für 20 Tage", "wert": "−27,22 €", "satz": 2 },
+          { "text": "= Vorteil durch Skonto", "wert": "72,78 €", "ergebnis": true, "satz": 3 }
+        ]
+      },
+      "saetze": [
+        "Die Bank verlangt für das Kontokorrent 10 Prozent. Rechnen wir den Fall durch.",
+        "Mit Skonto spart die Schoki GmbH 100 Euro.",
+        "Dafür überzieht sie das Konto 20 Tage mit 4.900 Euro. Zinsen: 4.900 mal 10 mal 20 geteilt durch 36.000, also 27 Euro 22.",
+        "Unterm Strich bleiben 72 Euro 78 Vorteil. Skonto ziehen lohnt sich."
+      ]
+    },
+    {
+      "typ": "quiz",
+      "daten": {
+        "frage": "3 % Skonto in 14 Tagen, sonst 45 Tage netto. Wie hoch ist der Jahreszins im Überschlag?",
+        "optionen": ["24 %", "34,84 %", "77,14 %"],
+        "richtig": 1,
+        "satzDenken": 1,
+        "satzLoesung": 2,
+        "erklaerung": { "text": "3 × 360 : 31", "satz": 3 },
+        "stempel": { "index": 0, "text": "falscher Zeitraum", "satz": 3 }
+      },
+      "saetze": [
+        "Kurzes Quiz. 3 Prozent Skonto in 14 Tagen, sonst 45 Tage netto. Wie hoch ist der Jahreszins im Überschlag?",
+        "[pause 5]",
+        "Richtig ist B: 34,84 Prozent.",
+        "Der Kredit läuft 45 minus 14, also 31 Tage. 3 mal 360 geteilt durch 31. Wer mit den vollen 45 Tagen rechnet, landet bei falschen 24 Prozent."
+      ]
+    },
+    {
+      "typ": "merke",
+      "daten": {
+        "ueberschrift": "Das nimmst du mit",
+        "punkte": [
+          { "text": "Kreditzeitraum = Zahlungsziel − Skontofrist", "satz": 0 },
+          { "text": "Jahreszins ≈ Skontosatz × 360 : Kreditzeitraum", "satz": 0 },
+          { "text": "Lieferantenkredit meist viel teurer als die Bank", "satz": 1 },
+          { "text": "Skonto mindert auch die Vorsteuer", "satz": 1 }
+        ],
+        "aufruf": "Jetzt üben: LF 7 → Lieferantenkredit"
+      },
+      "saetze": [
+        "Zusammengefasst: Der Lieferantenkredit läuft nur vom Ende der Skontofrist bis zum Zahlungsziel. Der Jahreszins ist Skontosatz mal 360 durch diese Tage.",
+        "Er ist meist viel teurer als ein Bankkredit. Und denk daran: Skonto mindert nach Paragraf 17 Umsatzsteuergesetz auch die Vorsteuer.",
+        "Im Lernfeld 7 findest du dazu Übungen."
+      ]
+    }
+  ]
+}
