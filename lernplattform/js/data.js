@@ -1184,8 +1184,230 @@ window.LERN_DATEN = {
         "Ich kenne die Veranlagungsarten für Ehepaare und die Abgabefristen."
       ],
       "themen": [],
-      "karten": [],
-      "quiz": [],
+      "karten": [
+        {
+          "vorne": "Innergemeinschaftlicher Erwerb: Welche Voraussetzungen gelten?",
+          "hinten": "Ware gelangt von einem EU-Land in ein anderes, der Käufer ist Unternehmer und kauft für sein Unternehmen, der Verkäufer ist Unternehmer und kein Kleinunternehmer (§ 1a Abs. 1 UStG)."
+        },
+        {
+          "vorne": "Was ist ein „Verbringen“?",
+          "hinten": "Ein Unternehmer bringt eigene Ware aus einem anderen EU-Land dauerhaft nach Deutschland, z. B. ins eigene Lager. Das gilt als Erwerb, obwohl nichts gekauft wurde (§ 1a Abs. 2 UStG). Bemessung: Einkaufspreis plus Nebenkosten (§ 10 Abs. 4 UStG)."
+        },
+        {
+          "vorne": "Erwerbsschwelle und Verzicht",
+          "hinten": "Halbunternehmer (z. B. Kleinunternehmer, Ärzte) versteuern Erwerbe erst ab 12.500 € im Jahr. Wer die USt-IdNr. verwendet, verzichtet und ist zwei Jahre gebunden (§ 1a Abs. 3 und 4 UStG)."
+        },
+        {
+          "vorne": "Wo wird der innergemeinschaftliche Erwerb versteuert?",
+          "hinten": "Dort, wo die Ware am Ende ankommt (§ 3d Satz 1 UStG). Wer die USt-IdNr. eines anderen Landes verwendet, versteuert zusätzlich dort, bis er die Besteuerung im Ankunftsland nachweist (§ 3d Satz 2 UStG)."
+        },
+        {
+          "vorne": "Entstehung, Schuldner und Vorsteuer beim Erwerb",
+          "hinten": "Entsteht mit der Rechnung, spätestens Ende des Folgemonats (§ 13 Abs. 1 Nr. 6). Schuldner ist der Erwerber (§ 13a). Er zieht die Erwerbsteuer meist gleich wieder als Vorsteuer ab (§ 15 Abs. 1 Nr. 3 UStG)."
+        },
+        {
+          "vorne": "Einfuhrumsatzsteuer: Wer, wie viel, wie zurück?",
+          "hinten": "Der Zoll erhebt sie bei Ware aus Drittländern. Bemessung: Zollwert + Zoll + Transport bis zum ersten Zielort in der EU (§ 11 UStG). Unternehmer ziehen sie als Vorsteuer ab (§ 15 Abs. 1 Nr. 2 UStG)."
+        },
+        {
+          "vorne": "Unbeschränkt oder beschränkt steuerpflichtig?",
+          "hinten": "Unbeschränkt: Wohnsitz oder gewöhnlicher Aufenthalt in Deutschland, Welteinkommen wird versteuert (§ 1 Abs. 1 EStG). Beschränkt: kein Wohnsitz, nur inländische Einkünfte (§ 1 Abs. 4, § 49 EStG), viele Vergünstigungen fehlen (§ 50 EStG)."
+        },
+        {
+          "vorne": "Wohnsitz und gewöhnlicher Aufenthalt",
+          "hinten": "Wohnsitz: eine Wohnung, die man behalten und nutzen will, auch ein Zimmer bei den Eltern (§ 8 AO). Gewöhnlicher Aufenthalt: nicht nur vorübergehend, bei mehr als 6 Monaten immer, vom ersten Tag an (§ 9 AO)."
+        },
+        {
+          "vorne": "Zusammen- oder Einzelveranlagung?",
+          "hinten": "Wahlrecht für Ehepaare, die in Deutschland wohnen und nicht dauernd getrennt leben (§ 26 EStG). Zusammen: Splittingtarif, lohnt bei sehr unterschiedlichem Einkommen. Ohne Wahl gilt die Zusammenveranlagung."
+        },
+        {
+          "vorne": "Abgabepflicht und Fristen",
+          "hinten": "Pflicht z. B. bei mehr als 410 € Nebeneinkünften oder Lohnersatz, Steuerklasse VI, III/V (§ 46 EStG). Frist ohne Berater 31. Juli des Folgejahres, mit Berater Ende Februar des übernächsten Jahres (§ 149 AO). Freiwillig: vier Jahre Zeit."
+        }
+      ],
+      "quiz": [
+        {
+          "frage": "Ein deutsches Unternehmen kauft Ware bei einem Unternehmer in Frankreich. Wie heißt der Vorgang in Deutschland umsatzsteuerlich?",
+          "antworten": [
+            "Einfuhr",
+            "Ausfuhrlieferung",
+            "Innergemeinschaftliche Lieferung",
+            "Innergemeinschaftlicher Erwerb"
+          ],
+          "richtig": 3,
+          "stufe": 1,
+          "erklaerung": "Beim Käufer in Deutschland ist es ein innergemeinschaftlicher Erwerb, § 1 Abs. 1 Nr. 5, § 1a UStG. Für den Verkäufer in Frankreich ist es eine innergemeinschaftliche Lieferung."
+        },
+        {
+          "frage": "Wer schuldet beim innergemeinschaftlichen Erwerb die Umsatzsteuer?",
+          "antworten": [
+            "Der Verkäufer im anderen EU-Land",
+            "Der Käufer (Erwerber)",
+            "Der Spediteur",
+            "Das Zollamt"
+          ],
+          "richtig": 1,
+          "stufe": 1,
+          "erklaerung": "Steuerschuldner ist der Erwerber, § 13a Abs. 1 Nr. 2 UStG."
+        },
+        {
+          "frage": "Innergemeinschaftlicher Erwerb: Ware für 20.000 € netto aus Italien, 19 %. Was ergibt sich für den voll vorsteuerabzugsberechtigten Käufer?",
+          "antworten": [
+            "3.800,00 € Erwerbsteuer ohne Vorsteuerabzug",
+            "3.800,00 € Erwerbsteuer und 3.800,00 € Vorsteuer, Zahllast 0 €",
+            "Nichts, der Erwerb ist steuerfrei",
+            "3.800,00 € an den italienischen Verkäufer"
+          ],
+          "richtig": 1,
+          "stufe": 3,
+          "erklaerung": "Der Käufer versteuert den Erwerb (19 % von 20.000 € = 3.800 €) und zieht denselben Betrag als Vorsteuer ab, § 15 Abs. 1 Satz 1 Nr. 3 UStG."
+        },
+        {
+          "frage": "Wie hoch ist die Erwerbsschwelle für „Halbunternehmer“ wie Kleinunternehmer oder Ärzte?",
+          "antworten": [
+            "12.500 € im Jahr",
+            "10.000 € im Jahr",
+            "22.000 € im Jahr",
+            "50.000 € im Jahr"
+          ],
+          "richtig": 0,
+          "stufe": 2,
+          "erklaerung": "Unter 12.500 € Einkäufen aus dem EU-Ausland müssen sie keinen Erwerb versteuern, § 1a Abs. 3 UStG."
+        },
+        {
+          "frage": "Ein Kleinunternehmer gibt beim Einkauf in Österreich seine USt-IdNr. an. Wie lange ist er an diesen Verzicht auf die Erwerbsschwelle gebunden?",
+          "antworten": [
+            "Mindestens zwei Jahre",
+            "Ein Jahr",
+            "Fünf Jahre",
+            "Nur für diesen einen Einkauf"
+          ],
+          "richtig": 0,
+          "stufe": 3,
+          "erklaerung": "Mit der Angabe der USt-IdNr. verzichtet er auf die Erwerbsschwelle und ist mindestens zwei Kalenderjahre gebunden, § 1a Abs. 4 UStG."
+        },
+        {
+          "frage": "Eine Privatperson kauft ein neues Auto in Belgien und bringt es nach Deutschland. Wo zahlt sie die Umsatzsteuer?",
+          "antworten": [
+            "In Belgien beim Händler",
+            "In Deutschland als innergemeinschaftlicher Erwerb",
+            "Gar nicht, Privatleute zahlen keine Erwerbsteuer",
+            "In beiden Ländern"
+          ],
+          "richtig": 1,
+          "stufe": 2,
+          "erklaerung": "Bei neuen Fahrzeugen versteuert immer der Käufer in Deutschland, auch eine Privatperson, § 1b UStG."
+        },
+        {
+          "frage": "Wann entsteht die Steuer beim innergemeinschaftlichen Erwerb?",
+          "antworten": [
+            "Mit der Rechnung, spätestens am Ende des Monats nach dem Erwerb",
+            "Erst, wenn bezahlt wird",
+            "Am Ende des Kalenderjahres",
+            "Wenn die Ware beim Zoll angemeldet wird"
+          ],
+          "richtig": 0,
+          "stufe": 2,
+          "erklaerung": "Maßgeblich ist die Ausstellung der Rechnung, spätestens der Ablauf des Folgemonats, § 13 Abs. 1 Nr. 6 UStG. Die Zahlung ist egal."
+        },
+        {
+          "frage": "Wer erhebt die Einfuhrumsatzsteuer, wenn Ware aus China nach Deutschland kommt?",
+          "antworten": [
+            "Der Zoll",
+            "Das Finanzamt des Käufers",
+            "Der chinesische Verkäufer",
+            "Die Bundesagentur für Arbeit"
+          ],
+          "richtig": 0,
+          "stufe": 1,
+          "erklaerung": "Die Einfuhrumsatzsteuer erhebt der Zoll; es gelten die Zollvorschriften, § 1 Abs. 1 Nr. 4, § 21 Abs. 2 UStG."
+        },
+        {
+          "frage": "Einfuhr aus den USA: Zollwert 10.000 €, Zoll 400 €, Transport bis zum ersten Zielort in der EU 600 €, Steuersatz 19 %. Wie hoch ist die Einfuhrumsatzsteuer?",
+          "antworten": [
+            "1.900,00 €",
+            "2.090,00 €",
+            "1.976,00 €",
+            "2.014,00 €"
+          ],
+          "richtig": 1,
+          "stufe": 3,
+          "erklaerung": "Bemessung: Zollwert + Zoll + Transport bis zum ersten Bestimmungsort = 11.000 €, davon 19 % = 2.090 €, § 11 Abs. 1 und 3 UStG."
+        },
+        {
+          "frage": "Lisa wohnt in Hannover und hat Mieteinnahmen aus einer Wohnung in Spanien. Was versteuert sie in Deutschland?",
+          "antworten": [
+            "Ihr Welteinkommen, also auch die spanischen Mieten",
+            "Nur ihre deutschen Einkünfte",
+            "Nichts, Auslandseinkünfte sind steuerfrei",
+            "Nur die Mieten, nicht ihren Lohn"
+          ],
+          "richtig": 0,
+          "stufe": 2,
+          "erklaerung": "Wer in Deutschland wohnt, ist unbeschränkt steuerpflichtig mit allen Einkünften weltweit, § 1 Abs. 1 EStG. Ein Doppelbesteuerungsabkommen kann das später regeln."
+        },
+        {
+          "frage": "Ab wann hat jemand in Deutschland in jedem Fall seinen gewöhnlichen Aufenthalt?",
+          "antworten": [
+            "Ab 3 Monaten",
+            "Bei mehr als 6 Monaten am Stück, und zwar vom ersten Tag an",
+            "Erst nach einem vollen Kalenderjahr",
+            "Erst mit der Anmeldung beim Einwohnermeldeamt"
+          ],
+          "richtig": 1,
+          "stufe": 2,
+          "erklaerung": "Ein zeitlich zusammenhängender Aufenthalt von mehr als sechs Monaten begründet den gewöhnlichen Aufenthalt von Beginn an, § 9 AO."
+        },
+        {
+          "frage": "Was versteuert ein beschränkt Steuerpflichtiger in Deutschland?",
+          "antworten": [
+            "Nur seine inländischen Einkünfte",
+            "Sein gesamtes Welteinkommen",
+            "Gar nichts",
+            "Nur Kapitalerträge"
+          ],
+          "richtig": 0,
+          "stufe": 1,
+          "erklaerung": "Beschränkt steuerpflichtig ist, wer hier weder Wohnsitz noch gewöhnlichen Aufenthalt hat; er versteuert nur inländische Einkünfte, § 1 Abs. 4, § 49 EStG."
+        },
+        {
+          "frage": "Ein Ehepaar sagt dem Finanzamt nicht, welche Veranlagung es wählt. Was gilt?",
+          "antworten": [
+            "Zusammenveranlagung",
+            "Einzelveranlagung",
+            "Das Finanzamt wählt die teuerste",
+            "Es gibt keine Veranlagung"
+          ],
+          "richtig": 0,
+          "stufe": 1,
+          "erklaerung": "Ohne Wahl wird zusammen veranlagt, § 26 Abs. 2 EStG. Dann gilt der Splittingtarif."
+        },
+        {
+          "frage": "Steuererklärung 2025 mit Steuerberater: Bis wann muss sie spätestens beim Finanzamt sein?",
+          "antworten": [
+            "Freitag, 31. Juli 2026",
+            "Sonntag, 28. Februar 2027",
+            "Montag, 1. März 2027",
+            "Montag, 31. Dezember 2029"
+          ],
+          "richtig": 2,
+          "stufe": 3,
+          "erklaerung": "Mit Berater Ende Februar des übernächsten Jahres, § 149 Abs. 3 AO. Der 28.02.2027 ist ein Sonntag, deshalb gilt der nächste Werktag."
+        },
+        {
+          "frage": "Ab welchen Nebeneinkünften muss ein Arbeitnehmer eine Steuererklärung abgeben?",
+          "antworten": [
+            "Mehr als 820 €",
+            "Mehr als 1.230 €",
+            "Ab dem ersten Euro",
+            "Mehr als 410 €"
+          ],
+          "richtig": 3,
+          "stufe": 2,
+          "erklaerung": "Pflichtveranlagung bei Nebeneinkünften oder Lohnersatzleistungen über 410 €, § 46 Abs. 2 Nr. 1 EStG. Bis 820 € hilft der Härteausgleich."
+        }
+      ],
       "raetsel": [],
       "paragrafen": [
         {
@@ -1719,8 +1941,250 @@ window.LERN_DATEN = {
         "Ich kann Geschenke, Bewirtung und Reisekosten richtig behandeln."
       ],
       "themen": [],
-      "karten": [],
-      "quiz": [],
+      "karten": [
+        {
+          "vorne": "Die sieben Einkunftsarten",
+          "hinten": "Gewinneinkünfte: Land- und Forstwirtschaft, Gewerbebetrieb, selbständige Arbeit. Überschusseinkünfte: nichtselbständige Arbeit, Kapitalvermögen, Vermietung und Verpachtung, sonstige Einkünfte (§ 2 Abs. 1 und 2 EStG)."
+        },
+        {
+          "vorne": "Vom Einkommen zur Steuer: das Rechenschema",
+          "hinten": "Summe der Einkünfte − Entlastungsbeträge = Gesamtbetrag der Einkünfte − Verlustabzug, Sonderausgaben, außergewöhnliche Belastungen = Einkommen − Kinderfreibeträge = zu versteuerndes Einkommen (§ 2 Abs. 3 bis 5 EStG)."
+        },
+        {
+          "vorne": "Steuerfrei oder nicht steuerbar?",
+          "hinten": "Nicht steuerbar: passt in keine Einkunftsart (z. B. Lottogewinn, Erbschaft). Steuerfrei: gehört zu einer Einkunftsart, ist aber durch § 3 EStG verschont (z. B. Arbeitslosengeld, Trinkgeld)."
+        },
+        {
+          "vorne": "Merkmale eines Gewerbebetriebs",
+          "hinten": "Selbständig, nachhaltig, mit Gewinnerzielungsabsicht, Teilnahme am allgemeinen wirtschaftlichen Verkehr; keine Land- und Forstwirtschaft, kein freier Beruf, keine reine Vermögensverwaltung (§ 15 Abs. 2 EStG). Ohne Gewinnabsicht: Liebhaberei."
+        },
+        {
+          "vorne": "Gewerbesteuer berechnen",
+          "hinten": "Gewerbeertrag − 24.500 € Freibetrag (Einzelunternehmen, Personengesellschaften) × 3,5 % = Messbetrag × Hebesatz = Gewerbesteuer (§ 11 GewStG). Ermäßigung der ESt: 4-facher Messbetrag, höchstens die gezahlte Gewerbesteuer (§ 35 EStG)."
+        },
+        {
+          "vorne": "Abfärbung und gewerbliche Prägung",
+          "hinten": "Hat eine Personengesellschaft auch gewerbliche Umsätze, ist alles gewerblich, außer bis 3 % und 24.500 € im Jahr (§ 15 Abs. 3 Nr. 1 EStG). Eine GmbH & Co. KG ist immer gewerblich (Nr. 2)."
+        },
+        {
+          "vorne": "Wer haftet wie?",
+          "hinten": "OHG: alle Gesellschafter unbegrenzt (§ 126 HGB). KG: Kommanditist nur bis zur Haftsumme (§ 171 HGB). GbR: Gesellschafter persönlich (§ 721 BGB). Stiller Gesellschafter: haftet Dritten gegenüber nicht (§ 230 HGB)."
+        },
+        {
+          "vorne": "Geschenke an Geschäftspartner",
+          "hinten": "Abziehbar nur bis 50 € netto je Empfänger und Jahr (Freigrenze), einzeln aufgezeichnet (§ 4 Abs. 5 Nr. 1, Abs. 7 EStG). Darüber auch keine Vorsteuer. Pauschalsteuer für den Empfänger: 30 % (§ 37b EStG)."
+        },
+        {
+          "vorne": "Bewirtung von Geschäftsfreunden",
+          "hinten": "70 % der angemessenen Kosten sind Betriebsausgabe, 30 % nicht (§ 4 Abs. 5 Nr. 2 EStG). Die Vorsteuer ist voll abziehbar. Nachweis: maschinelle Rechnung, Ort, Tag, Teilnehmer, Anlass, Höhe."
+        },
+        {
+          "vorne": "Verpflegung und Fahrtkosten auf Reisen",
+          "hinten": "14 € bei mehr als 8 Stunden sowie An- und Abreisetag, 28 € je vollem Tag. Gestellte Mahlzeit: Frühstück − 5,60 €, Mittag- oder Abendessen − 11,20 € (§ 9 Abs. 4a EStG). Eigenes Auto: 0,30 € je km."
+        },
+        {
+          "vorne": "Betrieb verkaufen: Gewinn und Freibetrag",
+          "hinten": "Verkaufspreis − Verkaufskosten − Buchwert = Veräußerungsgewinn (§ 16 Abs. 2 EStG). Freibetrag 45.000 € ab 55 Jahren oder bei Berufsunfähigkeit, einmal im Leben, auf Antrag; er sinkt um den Betrag über 136.000 € (§ 16 Abs. 4 EStG)."
+        },
+        {
+          "vorne": "Freiberufler: Was ist anders?",
+          "hinten": "Einkünfte aus selbständiger Arbeit (§ 18 EStG), keine Gewerbesteuer, keine Buchführungspflicht, meist EÜR (§ 4 Abs. 3 EStG). Betriebsausgabenpauschale z. B. hauptberuflich schriftstellerisch 30 %, höchstens 3.600 € im Jahr."
+        }
+      ],
+      "quiz": [
+        {
+          "frage": "Wie viele Einkunftsarten kennt das Einkommensteuergesetz?",
+          "antworten": [
+            "Fünf",
+            "Vier",
+            "Zehn",
+            "Sieben"
+          ],
+          "richtig": 3,
+          "stufe": 1,
+          "erklaerung": "Land- und Forstwirtschaft, Gewerbebetrieb, selbständige Arbeit, nichtselbständige Arbeit, Kapitalvermögen, Vermietung und Verpachtung, sonstige Einkünfte, § 2 Abs. 1 EStG."
+        },
+        {
+          "frage": "Welche Einkunftsart gehört zu den Überschusseinkünften?",
+          "antworten": [
+            "Gewerbebetrieb",
+            "Vermietung und Verpachtung",
+            "Selbständige Arbeit",
+            "Land- und Forstwirtschaft"
+          ],
+          "richtig": 1,
+          "stufe": 1,
+          "erklaerung": "Überschusseinkünfte sind die Einkunftsarten 4 bis 7: Einnahmen minus Werbungskosten, § 2 Abs. 2 Nr. 2 EStG."
+        },
+        {
+          "frage": "Ein Steuerberater betreibt eine eigene Kanzlei. Welche Einkünfte hat er?",
+          "antworten": [
+            "Gewerbebetrieb mit Gewerbesteuer",
+            "Nichtselbständige Arbeit",
+            "Selbständige Arbeit, keine Gewerbesteuer",
+            "Sonstige Einkünfte"
+          ],
+          "richtig": 2,
+          "stufe": 2,
+          "erklaerung": "Steuerberater sind Katalogberufe nach § 18 Abs. 1 Nr. 1 EStG; Freiberufler zahlen keine Gewerbesteuer, § 2 GewStG."
+        },
+        {
+          "frage": "Wie ist ein Lottogewinn einkommensteuerlich einzuordnen?",
+          "antworten": [
+            "Steuerfrei nach § 3 EStG",
+            "Sonstige Einkünfte",
+            "Nicht steuerbar",
+            "Einkünfte aus Kapitalvermögen"
+          ],
+          "richtig": 2,
+          "stufe": 2,
+          "erklaerung": "Er passt in keine der sieben Einkunftsarten und ist deshalb nicht steuerbar, § 2 Abs. 1 EStG. Steuerfrei heißt etwas anderes: Die Einnahme gehört zu einer Einkunftsart, wird aber verschont."
+        },
+        {
+          "frage": "Einzelunternehmer, Gewerbeertrag 64.500 €, Hebesatz der Gemeinde 400 %. Wie hoch ist die Gewerbesteuer?",
+          "antworten": [
+            "9.030,00 €",
+            "1.400,00 €",
+            "2.580,00 €",
+            "5.600,00 €"
+          ],
+          "richtig": 3,
+          "stufe": 3,
+          "erklaerung": "64.500 € − 24.500 € Freibetrag = 40.000 € × 3,5 % = 1.400 € Messbetrag × 400 % = 5.600 €, § 11 GewStG."
+        },
+        {
+          "frage": "Messbetrag 1.400 €, Hebesatz 380 %. Um wie viel ermäßigt sich die Einkommensteuer nach § 35 EStG?",
+          "antworten": [
+            "5.600,00 €",
+            "5.320,00 €",
+            "1.400,00 €",
+            "0,00 €"
+          ],
+          "richtig": 1,
+          "stufe": 3,
+          "erklaerung": "Das 4-Fache des Messbetrags wären 5.600 €, höchstens aber die tatsächlich gezahlte Gewerbesteuer: 1.400 € × 380 % = 5.320 €."
+        },
+        {
+          "frage": "Ein Kunde bekommt ein Weihnachtsgeschenk für 55 € netto. Was gilt für die Betriebsausgabe?",
+          "antworten": [
+            "50 € sind abziehbar, 5 € nicht",
+            "Alles ist abziehbar",
+            "Nichts ist abziehbar, auch keine Vorsteuer",
+            "Nur die Vorsteuer ist abziehbar"
+          ],
+          "richtig": 2,
+          "stufe": 2,
+          "erklaerung": "Die 50-€-Grenze ist eine Freigrenze: Bei Überschreiten ist das ganze Geschenk nicht abziehbar, § 4 Abs. 5 Satz 1 Nr. 1 EStG, und es gibt keine Vorsteuer, § 15 Abs. 1a UStG."
+        },
+        {
+          "frage": "Geschäftsessen mit einem Mandanten, 300 € netto, alles angemessen und belegt. Wie viel ist Betriebsausgabe?",
+          "antworten": [
+            "210,00 €",
+            "300,00 €",
+            "90,00 €",
+            "150,00 €"
+          ],
+          "richtig": 0,
+          "stufe": 1,
+          "erklaerung": "70 % der angemessenen Kosten sind abziehbar, § 4 Abs. 5 Satz 1 Nr. 2 EStG. Die Vorsteuer ist trotzdem voll abziehbar, § 15 Abs. 1a Satz 2 UStG."
+        },
+        {
+          "frage": "Dreitägige Geschäftsreise, das Hotel stellt am 2. und 3. Tag das Frühstück. Wie hoch sind die Verpflegungspauschalen insgesamt?",
+          "antworten": [
+            "56,00 €",
+            "50,40 €",
+            "44,80 €",
+            "39,20 €"
+          ],
+          "richtig": 2,
+          "stufe": 3,
+          "erklaerung": "Anreisetag 14 €, voller Tag 28 € − 5,60 € = 22,40 €, Abreisetag 14 € − 5,60 € = 8,40 €, zusammen 44,80 €, § 9 Abs. 4a EStG."
+        },
+        {
+          "frage": "Auf einer Geschäftsreise fährt ein Arbeitnehmer 250 km mit dem eigenen Auto. Was kann er ansetzen?",
+          "antworten": [
+            "75,00 €",
+            "37,50 €",
+            "95,00 €",
+            "50,00 €"
+          ],
+          "richtig": 0,
+          "stufe": 2,
+          "erklaerung": "0,30 € je gefahrenem Kilometer: 250 km × 0,30 € = 75 €, § 9 Abs. 1 Satz 3 Nr. 4a EStG."
+        },
+        {
+          "frage": "Ein 58-jähriger Unternehmer verkauft seinen Betrieb mit 150.000 € Gewinn und beantragt den Freibetrag. Wie viel muss er versteuern?",
+          "antworten": [
+            "105.000,00 €",
+            "150.000,00 €",
+            "119.000,00 €",
+            "136.000,00 €"
+          ],
+          "richtig": 2,
+          "stufe": 3,
+          "erklaerung": "Freibetrag 45.000 € minus (150.000 € − 136.000 €) = 31.000 €. Steuerpflichtig: 150.000 € − 31.000 € = 119.000 €, § 16 Abs. 4 EStG."
+        },
+        {
+          "frage": "Bis zu welchem Nettopreis darf ein Wirtschaftsgut als geringwertiges Wirtschaftsgut sofort voll abgezogen werden?",
+          "antworten": [
+            "800 €",
+            "250 €",
+            "1.000 €",
+            "410 €"
+          ],
+          "richtig": 0,
+          "stufe": 2,
+          "erklaerung": "Geringwertige Wirtschaftsgüter bis 800 € netto sind sofort Betriebsausgabe, § 6 Abs. 2 EStG."
+        },
+        {
+          "frage": "Ein Kommanditist hat ein Kapitalkonto von 20.000 € und einen Verlustanteil von 35.000 €. Wie viel darf er sofort mit anderen Einkünften verrechnen?",
+          "antworten": [
+            "35.000,00 €",
+            "15.000,00 €",
+            "0,00 €",
+            "20.000,00 €"
+          ],
+          "richtig": 3,
+          "stufe": 3,
+          "erklaerung": "Nur bis zur Höhe seiner Einlage; die übrigen 15.000 € sind verrechenbar mit späteren Gewinnen aus dieser Beteiligung, § 15a EStG."
+        },
+        {
+          "frage": "Was gilt seit 2024 für die Gewinnverteilung in einer OHG ohne Regel im Gesellschaftsvertrag?",
+          "antworten": [
+            "4 % auf die Einlage, Rest nach Köpfen",
+            "Immer zu gleichen Teilen",
+            "Der Gewinn bleibt in der Gesellschaft",
+            "Nach den vereinbarten Beteiligungsverhältnissen, sonst nach dem Wert der Beiträge"
+          ],
+          "richtig": 3,
+          "stufe": 2,
+          "erklaerung": "Die alte Vier-Prozent-Regel ist seit 2024 entfallen, § 709 Abs. 3 BGB, § 120 HGB. Ältere Lehrbücher nennen sie noch."
+        },
+        {
+          "frage": "Ein hauptberuflicher Schriftsteller hat 20.000 € Einnahmen und nutzt die Betriebsausgabenpauschale. Wie hoch ist sein Gewinn?",
+          "antworten": [
+            "14.000,00 €",
+            "20.000,00 €",
+            "16.400,00 €",
+            "15.000,00 €"
+          ],
+          "richtig": 2,
+          "stufe": 3,
+          "erklaerung": "Pauschale 30 % = 6.000 €, aber höchstens 3.600 € im Jahr. Gewinn: 20.000 € − 3.600 € = 16.400 € (BMF-Schreiben vom 06.04.2023)."
+        },
+        {
+          "frage": "Was ist die Lohnsteuer?",
+          "antworten": [
+            "Eine eigene Steuer neben der Einkommensteuer",
+            "Eine Vorauszahlung auf die Einkommensteuer",
+            "Eine Steuer, die der Arbeitgeber selbst trägt",
+            "Ein Teil der Sozialversicherung"
+          ],
+          "richtig": 1,
+          "stufe": 1,
+          "erklaerung": "Der Arbeitgeber behält sie vom Lohn ein; bei der Veranlagung wird sie auf die Einkommensteuer angerechnet, §§ 38, 36 Abs. 2 EStG."
+        }
+      ],
       "raetsel": [],
       "paragrafen": [
         {
