@@ -1480,6 +1480,233 @@ window.LERN_DATEN = {
       }
     },
     {
+      "id": "lf7",
+      "nummer": 7,
+      "titel": "Finanzierung: Kredite prüfen und vergleichen",
+      "beschreibung": "Kreditvertrag, Kreditprüfung, Sicherheiten, Kontokorrent- und Lieferantenkredit mit Rechenwegen.",
+      "farbe": "#c2581f",
+      "lernziele": [
+        "Ich kann Auszahlung, Disagio und Effektivzins eines Darlehens berechnen.",
+        "Ich kann Kreditfähigkeit und Kreditwürdigkeit unterscheiden und Sicherheiten nennen.",
+        "Ich kann Kontokorrent- und Lieferantenkredit vergleichen und die Kosten berechnen."
+      ],
+      "themen": [],
+      "paragrafen": [
+        {
+          "gruppe": "Kreditvertrag, Kosten und Effektivzins",
+          "ref": "§ 488 BGB",
+          "text": "Im Darlehensvertrag stellt die Bank das Geld zur Verfügung. Du zahlst den vereinbarten Zins und bei Fälligkeit das Darlehen zurück."
+        },
+        {
+          "gruppe": "Kreditvertrag, Kosten und Effektivzins",
+          "ref": "§§ 491 ff., § 492 BGB, Art. 247 EGBGB",
+          "text": "Bei Verbraucherdarlehen gilt zusätzlich: Der Vertrag braucht Schriftform und bestimmte Pflichtangaben, zum Beispiel den Effektivzins."
+        },
+        {
+          "gruppe": "Kreditvertrag, Kosten und Effektivzins",
+          "ref": "Disagio (Damnum)",
+          "text": "Das Disagio ist ein Abschlag bei der Auszahlung. Du bekommst weniger Geld, zahlst aber den vollen Nennbetrag zurück. Beispiel: 10.000 € mit 5 % Disagio = 500 €, Auszahlung 9.500 €, Rückzahlung 10.000 €."
+        },
+        {
+          "gruppe": "Kreditvertrag, Kosten und Effektivzins",
+          "ref": "Nominalzins und Effektivzins",
+          "text": "Der Nominalzins ist der vereinbarte Zins auf den Darlehensbetrag. Der Effektivzins rechnet auch Disagio, Gebühren und die Auszahlungsbedingungen mit ein. Gegenüber Verbrauchern muss er angegeben werden (PAngV, § 492 BGB)."
+        },
+        {
+          "gruppe": "Kreditvertrag, Kosten und Effektivzins",
+          "ref": "Rechenweg Effektivzins (Festdarlehen)",
+          "text": "Beispiel: 100.000 €, Auszahlung 97 %, 10 Jahre, 7,5 %. Disagio 3.000 € : 10 = 300 € pro Jahr, Zinsen 7.500 €, Kosten pro Jahr 7.800 €. Nach der Formel des Arbeitsblatts: 7.800 × 100 : 100.000 = 7,8 %."
+        },
+        {
+          "gruppe": "Kreditvertrag, Kosten und Effektivzins",
+          "ref": "Genauere Näherung",
+          "text": "Genauer ist es, auf das Geld zu rechnen, das du wirklich bekommst: 7.800 × 100 : 97.000 = 8,04 %. Kläre mit deiner Lehrkraft, welche Formel in der Klausur gilt."
+        },
+        {
+          "gruppe": "Kreditvertrag, Kosten und Effektivzins",
+          "ref": "Rückzahlungsarten (§§ 488–490 BGB)",
+          "text": "Beim Fälligkeitsdarlehen zahlst du am Ende alles auf einmal und laufend nur Zinsen. Beim Abzahlungsdarlehen ist die Tilgung gleich, die Rate sinkt. Beim Annuitätendarlehen ist die Rate gleich, der Zinsanteil sinkt und der Tilgungsanteil steigt."
+        },
+        {
+          "gruppe": "Kreditvertrag, Kosten und Effektivzins",
+          "ref": "Kredite nach Fristigkeit",
+          "text": "Kurzfristige Kredite (Lieferantenkredit, Kontokorrentkredit) finanzieren das Umlaufvermögen. Langfristige Kredite (Darlehen, über 4 Jahre) finanzieren vor allem das Anlagevermögen. Die Grenzen sind je nach Lehrbuch verschieden, nimm die aus deinem Unterricht."
+        },
+        {
+          "gruppe": "Kreditprüfung und Kreditsicherheiten",
+          "ref": "§§ 2, 104 ff. BGB",
+          "text": "Kreditfähigkeit heißt: Kann der Vertrag wirksam geschlossen werden? Bei einer natürlichen Person braucht man dafür Geschäftsfähigkeit."
+        },
+        {
+          "gruppe": "Kreditprüfung und Kreditsicherheiten",
+          "ref": "§§ 1643, 1854 BGB",
+          "text": "Minderjährige brauchen für eine Kreditaufnahme zusätzlich zur Vertretung durch die Eltern die Genehmigung des Familiengerichts."
+        },
+        {
+          "gruppe": "Kreditprüfung und Kreditsicherheiten",
+          "ref": "§ 35 GmbHG",
+          "text": "Eine juristische Person wie die GmbH handelt durch ihren Geschäftsführer. Als Nachweis dient der Registerauszug."
+        },
+        {
+          "gruppe": "Kreditprüfung und Kreditsicherheiten",
+          "ref": "Kreditwürdigkeit",
+          "text": "Kreditwürdigkeit heißt: Ist mit der Rückzahlung zu rechnen? Geprüft werden die Vergangenheit (Jahresabschluss, BWA, Einkommensteuerbescheid, Vermögen, Kontoführung) und die Zukunft (Finanz- und Liquiditätsplan, Entwicklung)."
+        },
+        {
+          "gruppe": "Kreditprüfung und Kreditsicherheiten",
+          "ref": "§ 18 KWG, § 505a BGB",
+          "text": "Bei hohen Krediten muss der Kreditnehmer seine wirtschaftlichen Verhältnisse offenlegen (§ 18 KWG). Bei Verbraucherdarlehen muss die Bank die Kreditwürdigkeit prüfen (§ 505a BGB)."
+        },
+        {
+          "gruppe": "Kreditprüfung und Kreditsicherheiten",
+          "ref": "§§ 765 ff., § 766 BGB, §§ 349, 350 HGB",
+          "text": "Die Bürgschaft ist eine Personalsicherheit und braucht grundsätzlich die Schriftform. Für Kaufleute im Handelsgeschäft ist sie formfrei und selbstschuldnerisch."
+        },
+        {
+          "gruppe": "Kreditprüfung und Kreditsicherheiten",
+          "ref": "§ 449, §§ 929, 930, §§ 1204 ff., § 1191, § 1113 BGB",
+          "text": "Realsicherheiten sind Eigentumsvorbehalt, Sicherungsübereignung, Pfandrecht, Grundschuld und Hypothek. Sie schützen die Bank vor Verlusten, falls du nicht zahlen kannst."
+        },
+        {
+          "gruppe": "Kontokorrentkredit",
+          "ref": "§§ 355–357 HGB, § 488 BGB",
+          "text": "Beim Kontokorrentkredit darf der Kunde sein Girokonto bis zu einem Höchstbetrag (Kreditlinie) überziehen. Kontokorrent heißt „laufende Rechnung“: Ansprüche werden verrechnet und regelmäßig saldiert."
+        },
+        {
+          "gruppe": "Kontokorrentkredit",
+          "ref": "Rückzahlung",
+          "text": "Es gibt keine festen Raten. Eingehende Gutschriften verringern den Sollsaldo automatisch, danach kannst du die Linie wieder nutzen. Beispiel: Konto –4.000 €, Kunde überweist 3.000 €, neuer Stand –1.000 €."
+        },
+        {
+          "gruppe": "Kontokorrentkredit",
+          "ref": "Kosten",
+          "text": "Sollzinsen fallen nur für den genutzten Betrag und Zeitraum an. Dazu kommen Kredit- oder Bereitstellungsprovision, Überziehungsprovision, Umsatzprovision und Gebühren. Zinsen = Kapital × Zinssatz × Tage : (100 × 360)."
+        },
+        {
+          "gruppe": "Kontokorrentkredit",
+          "ref": "Zinsbeispiel",
+          "text": "5.000 € bei 10 % für 30 Tage: 5.000 × 10 × 30 : 36.000 = 41,67 €. Welche Entgelte erlaubt sind, hängt vom Vertrag und der AGB-Kontrolle ab (§§ 305 ff. BGB)."
+        },
+        {
+          "gruppe": "Kontokorrentkredit",
+          "ref": "Vor- und Nachteile",
+          "text": "Vorteile: flexibel, schnell verfügbar, meist nicht zweckgebunden, Zinsen nur für den genutzten Betrag. Nachteile: hohe Zinsen, Überziehungsprovision, die Bank kann kündigen, keine feste Tilgung. Er passt für kurze Engpässe, nicht für Anlagevermögen."
+        },
+        {
+          "gruppe": "Lieferantenkredit und Skonto",
+          "ref": "§ 433, § 271 BGB",
+          "text": "Beim Lieferantenkredit liefert der Lieferant sofort und räumt dir ein Zahlungsziel ein, zum Beispiel 30 Tage. Du bekommst die Ware also auf Kredit. Zurückgezahlt wird durch Bezahlen der Rechnung."
+        },
+        {
+          "gruppe": "Lieferantenkredit und Skonto",
+          "ref": "Skonto",
+          "text": "Die Skontofrist ist der Zeitraum, in dem du mit Abzug zahlen darfst. Skonto muss vereinbart sein. Danach zahlst du den vollen Betrag bis zum Zahlungsziel."
+        },
+        {
+          "gruppe": "Lieferantenkredit und Skonto",
+          "ref": "§ 286 Abs. 3 BGB",
+          "text": "Zahlungsverzug tritt spätestens 30 Tage nach Fälligkeit und Zugang der Rechnung ein, bei Verbrauchern nur mit Hinweis. Durch Mahnung oder Kalendertermin kann er früher eintreten."
+        },
+        {
+          "gruppe": "Lieferantenkredit und Skonto",
+          "ref": "§ 449 BGB",
+          "text": "Beim Eigentumsvorbehalt gehört dir die Ware erst nach vollständiger Zahlung. Bei Zahlungsverzug kann der Lieferant nach Rücktritt die Ware herausverlangen."
+        },
+        {
+          "gruppe": "Lieferantenkredit und Skonto",
+          "ref": "Kosten des Lieferantenkredits",
+          "text": "Die Kosten sind im Preis versteckt: Wer erst am Zahlungsziel zahlt, verzichtet auf den Skonto. Der entgangene Skonto ist der Preis für den Kredit. Beispiel 2 % in 10 Tagen, 30 Tage netto: Du finanzierst nur 30 – 10 = 20 Tage."
+        },
+        {
+          "gruppe": "Lieferantenkredit und Skonto",
+          "ref": "Effektivzins Lieferantenkredit",
+          "text": "Überschlag: Skontosatz × 360 : (Zahlungsziel – Skontofrist) = 2 × 360 : 20 = 36 % pro Jahr. Genauer: 2 : 98 × 360 : 20 × 100 = 36,73 %, weil du bei Skontozahlung nur 98 % finanzieren musst."
+        },
+        {
+          "gruppe": "Lieferantenkredit und Skonto",
+          "ref": "Entscheidung",
+          "text": "Der Bankkredit kostet 10 %, der Lieferantenkredit rund 36 %. Es lohnt sich, mit Skonto zu zahlen und dafür den Kontokorrentkredit zu nutzen."
+        },
+        {
+          "gruppe": "Lieferantenkredit und Skonto",
+          "ref": "Fall Schoki GmbH",
+          "text": "Rechnung 5.000 € netto, 2 % Skonto in 10 Tagen, Kontokorrent 10 %. Zahlung am Tag 10: Skonto 100 €, Zahlung 4.900 €, Zinsen 4.900 × 10 × 20 : 36.000 = 27,22 €. Vorteil: 100 – 27,22 = 72,78 €."
+        },
+        {
+          "gruppe": "Lieferantenkredit und Skonto",
+          "ref": "§ 17 Abs. 1 UStG",
+          "text": "Kommt Umsatzsteuer dazu (19 %), mindert der Skonto auch die Vorsteuer. Beispiel: Brutto 5.950 €, Skonto brutto 119 €, Zahlung 5.831 €, Zinsen 32,39 €. Die Vorsteuer sinkt um 19 €, der Vorteil beträgt 100 – 32,39 = 67,61 €."
+        }
+      ],
+      "karten": [],
+      "quiz": [],
+      "raetsel": [],
+      "themenInfo": {
+        "Kreditvertrag, Kosten und Effektivzins": {
+          "ueberblick": "Hier lernst du, was in einem Kreditvertrag stehen muss und wie du die echten Kosten ausrechnest. Entscheidend sind Nennbetrag, Auszahlung, Disagio, Nominal- und Effektivzins.",
+          "achten": [
+            "1. Disagio ausrechnen: Nennbetrag × Prozentsatz.",
+            "2. Auszahlung = Nennbetrag – Disagio.",
+            "3. Kosten pro Jahr = Zinsen + Disagio : Laufzeit.",
+            "4. Effektivzins = Kosten pro Jahr × 100 : Darlehensbetrag (oder genauer : Auszahlungsbetrag)."
+          ],
+          "fallen": [
+            "Das Disagio wird nicht auf 100.000 € aufgeschlagen, sondern abgezogen.",
+            "Zurückgezahlt wird immer der volle Nennbetrag.",
+            "Welche Effektivzins-Formel gilt, hängt vom Unterricht ab: nachfragen."
+          ],
+          "pruefung": "mittel",
+          "pruefungText": "Aus deinen Unterlagen vom 30.11.2026. Die Prüfungsrelevanz ist noch nicht bewertet.",
+          "quelle": "Unterlagen"
+        },
+        "Kreditprüfung und Kreditsicherheiten": {
+          "ueberblick": "Vor der Kreditvergabe prüft die Bank, ob der Vertrag wirksam geschlossen werden kann (Kreditfähigkeit) und ob mit der Rückzahlung zu rechnen ist (Kreditwürdigkeit). Sicherheiten schützen sie vor Verlusten.",
+          "achten": [
+            "Kreditfähigkeit: natürliche Person (Geschäftsfähigkeit), juristische Person (Rechtsfähigkeit und Vertretung).",
+            "Kreditwürdigkeit: materiell und persönlich in der Vergangenheit, dazu die Zukunft.",
+            "Sicherheiten ordnen: Personalsicherheit (Bürgschaft) oder Realsicherheit (Pfand, Grundschuld, Hypothek, Eigentumsvorbehalt, Sicherungsübereignung)."
+          ],
+          "fallen": [
+            "Planzahlen gehören zur zukunftsorientierten Analyse.",
+            "Die Bürgschaft braucht grundsätzlich Schriftform, außer bei Kaufleuten im Handelsgeschäft."
+          ],
+          "pruefung": "mittel",
+          "pruefungText": "Aus deinen Unterlagen vom 30.11.2026. Die Prüfungsrelevanz ist noch nicht bewertet.",
+          "quelle": "Unterlagen"
+        },
+        "Kontokorrentkredit": {
+          "ueberblick": "Der Kontokorrentkredit ist ein flexibler, kurzfristiger Kredit auf dem Girokonto bis zur Kreditlinie. Du zahlst Zinsen nur auf den genutzten Betrag, dafür sind sie hoch.",
+          "achten": [
+            "Zinsen = Kapital × Zinssatz × Tage : 36.000 (bei Zinssatz in Prozent).",
+            "Kostenarten nennen: Sollzinsen, Kredit- oder Bereitstellungsprovision, Überziehungsprovision, Umsatzprovision, Gebühren."
+          ],
+          "fallen": [
+            "Er ist für kurze Engpässe da, nicht für Anlagevermögen.",
+            "Auch ohne Nutzung können Kosten für die Bereitstellung der Linie anfallen."
+          ],
+          "pruefung": "mittel",
+          "pruefungText": "Aus deinen Unterlagen vom 30.11.2026. Die Prüfungsrelevanz ist noch nicht bewertet.",
+          "quelle": "Unterlagen"
+        },
+        "Lieferantenkredit und Skonto": {
+          "ueberblick": "Beim Lieferantenkredit lässt der Lieferant dich später zahlen. Der Kredit ist nicht gratis: Wer auf Skonto verzichtet, zahlt dafür einen sehr hohen Zinssatz.",
+          "achten": [
+            "1. Kreditzeitraum = Zahlungsziel – Skontofrist.",
+            "2. Effektivzins = Skontosatz × 360 : Kreditzeitraum.",
+            "3. Mit dem Bankzins vergleichen und die günstigere Variante wählen.",
+            "4. Bei Umsatzsteuer: Skonto mindert die Vorsteuer (§ 17 Abs. 1 UStG)."
+          ],
+          "fallen": [
+            "Es wird nur für die zusätzliche Zeit gerechnet, nicht für das ganze Zahlungsziel.",
+            "Der genaue Wert (36,73 %) weicht vom Überschlag (36 %) ab."
+          ],
+          "pruefung": "hoch",
+          "pruefungText": "Aus deinen Unterlagen vom 30.11.2026. Skonto und Effektivzins sind in Rechenaufgaben sehr beliebt.",
+          "quelle": "Unterlagen"
+        }
+      }
+    },
+    {
       "id": "lf8",
       "nummer": 8,
       "titel": "Gewinneinkünfte ermitteln",
@@ -2140,6 +2367,86 @@ window.LERN_DATEN = {
           "gruppe": "Reisekosten",
           "ref": "§ 12 Abs. 2 Nr. 10 und 11 UStG (Steuersätze)",
           "text": "7 % gelten für Bahn-Personenverkehr, Taxi bis 50 km und Übernachtungen. Das Frühstück wird mit 19 % besteuert."
+        },
+        {
+          "gruppe": "Selbständige Arbeit: Freiberufler (§ 18 EStG)",
+          "ref": "§ 2 Abs. 1 Nr. 3, § 18 EStG",
+          "text": "Freiberufler haben Einkünfte aus selbständiger Arbeit. Sie gehören zu den Gewinneinkünften (§ 2 Abs. 2 Nr. 1 EStG)."
+        },
+        {
+          "gruppe": "Selbständige Arbeit: Freiberufler (§ 18 EStG)",
+          "ref": "§ 18 Abs. 1 Nr. 1 EStG",
+          "text": "Zu den Freiberuflern zählen wissenschaftliche, künstlerische, schriftstellerische, unterrichtende und erzieherische Tätigkeiten sowie Katalogberufe wie Ärzte, Rechtsanwälte, Steuerberater, Architekten und Journalisten."
+        },
+        {
+          "gruppe": "Selbständige Arbeit: Freiberufler (§ 18 EStG)",
+          "ref": "§ 2 GewStG, § 141 AO",
+          "text": "Freiberufler zahlen keine Gewerbesteuer und dürfen in der Regel eine EÜR machen, unabhängig von Umsatz und Gewinn. Gewerbetreibende zahlen Gewerbesteuer und müssen ab bestimmten Grenzen Bücher führen."
+        },
+        {
+          "gruppe": "Selbständige Arbeit: Freiberufler (§ 18 EStG)",
+          "ref": "§ 4 Abs. 3, § 11, § 4 Abs. 4 EStG",
+          "text": "Die EÜR ist Betriebseinnahmen minus Betriebsausgaben. Es gilt das Zufluss- und Abflussprinzip. Betriebsausgaben sind Aufwendungen, die durch den Betrieb veranlasst sind. Maßgeblich ist das Kalenderjahr (§ 2 Abs. 7 EStG)."
+        },
+        {
+          "gruppe": "Selbständige Arbeit: Freiberufler (§ 18 EStG)",
+          "ref": "BMF-Schreiben vom 06.04.2023",
+          "text": "Statt Belege zu sammeln, darfst du Betriebsausgaben pauschal abziehen. Das ist eine Vereinfachungsregel der Finanzverwaltung, kein Gesetz. Hauptberuflich schriftstellerisch oder journalistisch: 30 % der Einnahmen, höchstens 3.600 € pro Jahr."
+        },
+        {
+          "gruppe": "Selbständige Arbeit: Freiberufler (§ 18 EStG)",
+          "ref": "Pauschale nebenberuflich",
+          "text": "Nebenberuflich wissenschaftlich, künstlerisch oder schriftstellerisch (auch Vorträge, Lehr- und Prüfungstätigkeit): 25 % der Einnahmen, höchstens 900 € pro Jahr für alle Tätigkeiten zusammen. Sie gilt nicht bei § 3 Nr. 26 EStG (Übungsleiterfreibetrag)."
+        },
+        {
+          "gruppe": "Selbständige Arbeit: Freiberufler (§ 18 EStG)",
+          "ref": "Beispiele Pauschale",
+          "text": "Hauptberuflich, Einnahmen 20.000 €: 30 % = 6.000 €, höchstens 3.600 €, Gewinn 16.400 €. Nebenberuflich, Einnahmen 2.800 €: 25 % = 700 €, Gewinn 2.100 €."
+        },
+        {
+          "gruppe": "Selbständige Arbeit: Freiberufler (§ 18 EStG)",
+          "ref": "Wahlrecht Pauschale",
+          "text": "Du nimmst entweder die Pauschale oder die tatsächlichen Ausgaben, nie beides zusammen. Am besten wählst du den höheren Betrag. Bei tatsächlichen Ausgaben von 5.000 € setzt du 5.000 € an, weil sie höher sind als 3.600 €."
+        },
+        {
+          "gruppe": "Selbständige Arbeit: Freiberufler (§ 18 EStG)",
+          "ref": "Kindertagespflege (§ 18 EStG)",
+          "text": "Selbständige Tagespflegepersonen erzielen Einkünfte nach § 18 EStG. Statt der tatsächlichen Ausgaben gilt je Kind eine Pauschale von 400 € im Monat bei 40 Wochenstunden. Bei weniger Stunden wird gekürzt: 400 € × Wochenstunden : 40."
+        },
+        {
+          "gruppe": "Selbständige Arbeit: Freiberufler (§ 18 EStG)",
+          "ref": "Beispiel Tagespflege",
+          "text": "Ein Kind mit 25 Stunden pro Woche: 400 × 25 : 40 = 250 € im Monat, im Jahr 3.000 €. Freihalteplätze zählen mit 50 € je Platz und Monat. Bei Betreuung im Haushalt der Eltern oder in unentgeltlich überlassenen Räumen gibt es keine Pauschale. Die Pauschale darf nicht höher sein als die Einnahmen."
+        },
+        {
+          "gruppe": "Selbständige Arbeit: Freiberufler (§ 18 EStG)",
+          "ref": "§ 18 Abs. 3, § 16 Abs. 2 EStG",
+          "text": "Der Gewinn aus dem Verkauf einer freiberuflichen Praxis gehört zu den Einkünften aus selbständiger Arbeit. Berechnung: Veräußerungspreis minus Veräußerungskosten minus Buchwert des Betriebsvermögens. Der Praxiswert (Mandantenstamm, Ruf) steckt im Preis und erhöht den Gewinn."
+        },
+        {
+          "gruppe": "Selbständige Arbeit: Freiberufler (§ 18 EStG)",
+          "ref": "R 4.5 Abs. 6 EStR",
+          "text": "Wer die EÜR nutzt, muss zum Verkaufszeitpunkt zur Bilanzierung übergehen. Der Übergangsgewinn gehört zum laufenden Gewinn. Beispiel: 200.000 – 5.000 – 45.000 = 150.000 € Veräußerungsgewinn."
+        },
+        {
+          "gruppe": "Selbständige Arbeit: Freiberufler (§ 18 EStG)",
+          "ref": "§ 16 Abs. 4 i. V. m. § 18 Abs. 3 EStG",
+          "text": "Der Freibetrag beträgt bis zu 45.000 €. Du brauchst dafür das 55. Lebensjahr oder dauernde Berufsunfähigkeit, einen Antrag, und er gilt nur einmal im Leben. Er wird um den Betrag gekürzt, um den der Gewinn 136.000 € übersteigt."
+        },
+        {
+          "gruppe": "Selbständige Arbeit: Freiberufler (§ 18 EStG)",
+          "ref": "Beispiele Freibetrag",
+          "text": "Gewinn 40.000 €: Freibetrag 40.000 €, steuerpflichtig 0 €. Gewinn 100.000 €: Freibetrag 45.000 €. Gewinn 150.000 €: 45.000 – 14.000 = 31.000 €, steuerpflichtig 119.000 €. Ab 181.000 € gibt es keinen Freibetrag mehr."
+        },
+        {
+          "gruppe": "Selbständige Arbeit: Freiberufler (§ 18 EStG)",
+          "ref": "§ 34 Abs. 1, Abs. 2 Nr. 1 EStG",
+          "text": "Veräußerungsgewinne sind außerordentliche Einkünfte, weil stille Reserven aus vielen Jahren auf einmal versteuert werden. Die Fünftelregelung mildert die Progression."
+        },
+        {
+          "gruppe": "Selbständige Arbeit: Freiberufler (§ 18 EStG)",
+          "ref": "§ 34 Abs. 3 EStG",
+          "text": "Auf Antrag gilt ein ermäßigter Steuersatz: ab 55 Jahren oder bei dauernder Berufsunfähigkeit, einmal im Leben, bis 5 Mio. €. Er beträgt 56 % des durchschnittlichen Steuersatzes, mindestens 14 %."
         }
       ],
       "registerId": "tmo7i73oqoibj79hwtql",
@@ -2318,6 +2625,25 @@ window.LERN_DATEN = {
           "pruefung": "hoch",
           "pruefungText": "Winter 2025 Rechnungswesen Niedersachsen: Geschäftsreise zur Messe mit Pkw, Übernachtung, Verpflegung, Nebenkosten – Berechnung, Buchung, Gewinnauswirkung. Entspricht den Aufgaben 10 und 11 deines NABA-Blatts.",
           "quelle": "Lernregister"
+        },
+        "Selbständige Arbeit: Freiberufler (§ 18 EStG)": {
+          "ueberblick": "Freiberufler (Ärzte, Steuerberater, Architekten, Journalisten) haben Einkünfte aus selbständiger Arbeit nach § 18 EStG. Du lernst die EÜR, Pauschalen für Schreiber und Tagesmütter und den Verkauf einer Praxis mit Freibetrag und § 34 EStG.",
+          "achten": [
+            "1. Prüfen: Katalogberuf oder ähnlicher Beruf nach § 18 Abs. 1 Nr. 1 EStG?",
+            "2. Gewinn per EÜR: Betriebseinnahmen minus Betriebsausgaben.",
+            "3. Pauschale oder tatsächliche Ausgaben, nie beides.",
+            "4. Praxisverkauf: Preis – Kosten – Buchwert, dann Freibetrag (45.000 €, Grenze 136.000 €).",
+            "Übungsfragen: 30 % × 9.000 € = 2.700 €; 400 € × 30 : 40 = 300 €; 45.000 – (160.000 – 136.000) = 21.000 €."
+          ],
+          "fallen": [
+            "Die Pauschalen kommen aus einem BMF-Schreiben, nicht aus dem Gesetz.",
+            "Der Freibetrag gilt nur auf Antrag und nur einmal im Leben.",
+            "Die Kürzung beginnt erst oberhalb von 136.000 € Gewinn.",
+            "Nach Vorgaben deiner Lehrkraft klären, wie „Kinder in Heimunterbringung“ gemeint ist."
+          ],
+          "pruefung": "hoch",
+          "pruefungText": "Aus deinen Unterlagen vom 30.11.2026 (Test morgen). Freibetrag und § 34 EStG sind typische Rechenaufgaben.",
+          "quelle": "Unterlagen"
         }
       }
     },
@@ -4181,6 +4507,178 @@ window.LERN_DATEN = {
           "pruefung": "gering",
           "pruefungText": "Zeugnisnoten und Instanzenzug werden eher als Kurzfragen in WiSo/Zwischenprüfung gefragt.",
           "quelle": "Lernregister"
+        }
+      }
+    },
+    {
+      "id": "deu",
+      "nummer": 91,
+      "kurz": "Deutsch",
+      "titel": "Deutsch: Briefe und E-Mails in der Kanzlei",
+      "beschreibung": "DIN 5008, Schreibregeln, Pflichtangaben und Mandantenschreiben.",
+      "farbe": "#4d7c0f",
+      "lernziele": [
+        "Ich kann einen Geschäftsbrief und eine E-Mail nach DIN 5008 aufbauen.",
+        "Ich kenne die wichtigsten Schreibregeln und Pflichtangaben.",
+        "Ich kann einen Termin bestätigen und Mandantenfragen schriftlich beantworten."
+      ],
+      "themen": [],
+      "paragrafen": [
+        {
+          "gruppe": "DIN 5008: Geschäftsbrief und E-Mail",
+          "ref": "DIN 5008 (Ausgabe 2020-03)",
+          "text": "Die DIN 5008 regelt Schreibweise und Gestaltung von Geschäftsbriefen. Sie ist kein Gesetz, aber der übliche Standard. Es gibt Form A (kleiner Briefkopf) und Form B (hoher Briefkopf)."
+        },
+        {
+          "gruppe": "DIN 5008: Geschäftsbrief und E-Mail",
+          "ref": "Maße Form A und Form B",
+          "text": "Briefkopf: Form A 27 mm, Form B 45 mm. Anschriftfeld ab Oberkante: 27 mm bzw. 45 mm. Informationsblock: 32 mm bzw. 50 mm. Falzmarken bei 87 und 192 mm bzw. 105 und 210 mm. Die Lochmarke liegt immer bei 148,5 mm."
+        },
+        {
+          "gruppe": "DIN 5008: Geschäftsbrief und E-Mail",
+          "ref": "Ränder und Felder",
+          "text": "Linker Rand 25 mm, rechter Rand mindestens 10 mm (üblich 20 mm). Das Anschriftfeld ist 85 × 45 mm groß und beginnt 20 mm vom linken Blattrand. Der Informationsblock beginnt 125 mm vom linken Blattrand. Die Schrift ist gut lesbar, im Text meist 11 bis 12 pt."
+        },
+        {
+          "gruppe": "DIN 5008: Geschäftsbrief und E-Mail",
+          "ref": "Aufbau von oben nach unten",
+          "text": "Briefkopf, Anschriftfeld (höchstens 6 Zeilen ohne Leerzeile), Informationsblock (Zeichen, Ansprechpartner, Telefon, E-Mail, Datum), Betreff, Anrede mit Komma, Text, „Mit freundlichen Grüßen“ ohne Komma, Firma und Unterschrift, Anlagen- und Verteilvermerk."
+        },
+        {
+          "gruppe": "DIN 5008: Geschäftsbrief und E-Mail",
+          "ref": "Betreff und Anrede",
+          "text": "Der Betreff steht ohne das Wort „Betreff“ und ohne Schlusspunkt, davor 2 Leerzeilen. Nach der Anrede („Sehr geehrte Frau Muster,“) folgt 1 Leerzeile. Absätze werden durch 1 Leerzeile getrennt."
+        },
+        {
+          "gruppe": "DIN 5008: Geschäftsbrief und E-Mail",
+          "ref": "Folgeseiten",
+          "text": "Folgeseiten werden nummeriert. Die Grußformel soll nicht allein auf der letzten Seite stehen."
+        },
+        {
+          "gruppe": "DIN 5008: Geschäftsbrief und E-Mail",
+          "ref": "E-Mail nach DIN 5008",
+          "text": "Eine geschäftliche E-Mail ist wie ein Brief aufgebaut, aber ohne Anschriftfeld und Falzmarken. An = Empfänger, Cc = zur Kenntnis (sichtbar), Bcc = verdeckt. Der Betreff ist kurz, aussagekräftig und wird immer ausgefüllt."
+        },
+        {
+          "gruppe": "DIN 5008: Geschäftsbrief und E-Mail",
+          "ref": "E-Mail: Text und Signatur",
+          "text": "Der Text steht linksbündig mit kurzen Absätzen und ohne manuelle Silbentrennung. Die Signatur enthält Name, Funktion, Firma, Anschrift, Telefon, E-Mail, Web und Pflichtangaben. Anlagen werden im Text erwähnt, zum Beispiel als PDF."
+        },
+        {
+          "gruppe": "DIN 5008: Geschäftsbrief und E-Mail",
+          "ref": "§ 57 StBerG, § 203 StGB",
+          "text": "Steuerberater unterliegen der Verschwiegenheit. Vertrauliches sendest du nur verschlüsselt. Bei mehreren Empfängern, die sich nicht kennen, nutzt du Bcc (Datenschutz)."
+        },
+        {
+          "gruppe": "Schreibregeln und Pflichtangaben",
+          "ref": "Datum und Uhrzeit",
+          "text": "Datum: 2026-11-30, 30.11.2026 oder 30. November 2026. Uhrzeit: 08:30 Uhr oder 8 Uhr."
+        },
+        {
+          "gruppe": "Schreibregeln und Pflichtangaben",
+          "ref": "Telefon, Geld, IBAN",
+          "text": "Telefon: 0421 123456-12 oder +49 421 123456-12. Geldbetrag: 1.250,00 € oder 1 250,00 EUR. IBAN in Viererblöcken: DE12 3456 7890 1234 5678 90. Postfach in Zweiergruppen von rechts: Postfach 10 12 34."
+        },
+        {
+          "gruppe": "Schreibregeln und Pflichtangaben",
+          "ref": "Prozent, Paragraf, Abkürzungen",
+          "text": "Prozent mit Leerzeichen: 19 %, aber „eine 19%ige Steuer“. Paragrafen: § 15 Abs. 1 UStG, §§ 4 ff. EStG. Abkürzungen mit Leerzeichen: z. B., d. h., u. a.; „usw.“ ohne."
+        },
+        {
+          "gruppe": "Schreibregeln und Pflichtangaben",
+          "ref": "Striche und Satzzeichen",
+          "text": "Bindestrich ohne Leerzeichen: USt-Voranmeldung. Gedankenstrich oder „bis“: 8–12 Uhr oder 8 – 12 Uhr. Schrägstrich ohne Leerzeichen: 2025/2026. Nach Satzzeichen folgt ein Leerzeichen, davor keines. Klammern und Anführungszeichen stehen ohne Innenabstand."
+        },
+        {
+          "gruppe": "Schreibregeln und Pflichtangaben",
+          "ref": "§ 37a HGB, §§ 125, 177a HGB",
+          "text": "Pflichtangaben gelten für Geschäftsbriefe jeder Form, auch für geschäftliche E-Mails. Der e. K. nennt Firma, Rechtsformzusatz, Ort, Registergericht und HR-Nummer. OHG und KG nennen Rechtsform, Sitz, Registergericht und Nummer."
+        },
+        {
+          "gruppe": "Schreibregeln und Pflichtangaben",
+          "ref": "§ 35a GmbHG, § 80 AktG",
+          "text": "Die GmbH nennt Rechtsform, Sitz, Registergericht, Nummer und alle Geschäftsführer. Die AG nennt zusätzlich den Vorstand mit Vorsitzendem und den Aufsichtsratsvorsitzenden."
+        },
+        {
+          "gruppe": "Schreibregeln und Pflichtangaben",
+          "ref": "§ 126 BGB",
+          "text": "Eine Unterschrift ist nötig, wo Schriftform gesetzlich verlangt wird. Die Merkliste vor dem Absenden: Anschrift (höchstens 6 Zeilen), Datum, Betreff, Leerzeilen, Unterschrift, Pflichtangaben, Anlagen."
+        },
+        {
+          "gruppe": "Mandantenschreiben: Beispiele",
+          "ref": "Terminbestätigung",
+          "text": "Eine Terminbestätigung nennt Datum, Uhrzeit und Ort, bestätigt die telefonische Vereinbarung und erinnert an die mitzubringenden Unterlagen. Beispiel: letzter Einkommensteuerbescheid und Kaufvertrag über das Grundstück. Am Ende bittest du um rechtzeitige Absage."
+        },
+        {
+          "gruppe": "Mandantenschreiben: Beispiele",
+          "ref": "Beispiel: Absender und Gruß",
+          "text": "In der Kanzlei unterschreibst du zum Beispiel mit „i. A. N. Müller, Steuerfachangestellter“ und nennst darunter die Kanzlei mit Anschrift, Telefon und E-Mail. Der Betreff lautet etwa „Bestätigung unseres Gesprächstermins am 28. Oktober 2026“."
+        },
+        {
+          "gruppe": "Mandantenschreiben: Beispiele",
+          "ref": "§ 2 Abs. 1, § 20 EStG",
+          "text": "Einen Lottogewinn musst du in der Einkommensteuererklärung nicht angeben. Er gehört zu keiner der sieben Einkunftsarten. Zinsen aus angelegtem Geld sind dagegen Einkünfte aus Kapitalvermögen."
+        },
+        {
+          "gruppe": "Mandantenschreiben: Beispiele",
+          "ref": "§ 12 Nr. 1 EStG",
+          "text": "Die Tilgung eines Bauspardarlehens wirkt sich beim selbst genutzten Haus nicht auf die Einkommensteuer aus: Es sind weder Werbungskosten noch Sonderausgaben. Eine Ausnahme kann bei einem zertifizierten Riester-Darlehen gelten."
+        },
+        {
+          "gruppe": "Mandantenschreiben: Beispiele",
+          "ref": "E-Mail an Mandanten",
+          "text": "Beantworte die gestellten Fragen der Reihe nach und nummeriert, in einfacher Sprache und mit der Rechtsgrundlage. Alles Weitere bietest du für ein persönliches Gespräch an und schließt freundlich mit der Bitte um Rückmeldung."
+        }
+      ],
+      "karten": [],
+      "quiz": [],
+      "raetsel": [],
+      "themenInfo": {
+        "DIN 5008: Geschäftsbrief und E-Mail": {
+          "ueberblick": "Die DIN 5008 sagt, wie Geschäftsbriefe und E-Mails aussehen: Maße, Felder und Aufbau von oben nach unten. Sie ist kein Gesetz, aber der Standard in jeder Kanzlei.",
+          "achten": [
+            "Form A (Briefkopf 27 mm) und Form B (45 mm) unterscheiden.",
+            "Reihenfolge: Briefkopf, Anschrift, Informationsblock, Betreff, Anrede, Text, Gruß, Unterschrift, Anlagen.",
+            "Betreff ohne das Wort „Betreff“ und ohne Punkt; nach der Anrede ein Komma."
+          ],
+          "fallen": [
+            "Nach „Mit freundlichen Grüßen“ steht kein Komma.",
+            "Bei der E-Mail gibt es kein Anschriftfeld und keine Falzmarken.",
+            "Vertrauliches nie unverschlüsselt senden."
+          ],
+          "pruefung": "hoch",
+          "pruefungText": "In Klausuren zu Geschäftsbriefen wird die Gestaltung nach DIN 5008 häufig verlangt.",
+          "quelle": "Unterlagen"
+        },
+        "Schreibregeln und Pflichtangaben": {
+          "ueberblick": "Hier geht es um die richtige Schreibweise von Datum, Geld, IBAN, Prozent und Paragrafen und um die gesetzlichen Pflichtangaben auf Geschäftsbriefen.",
+          "achten": [
+            "Prozent immer mit Leerzeichen: 19 %.",
+            "IBAN in Viererblöcken, Postfach in Zweiergruppen von rechts.",
+            "Pflichtangaben nach Rechtsform: e. K. (§ 37a HGB), OHG/KG, GmbH (§ 35a GmbHG), AG (§ 80 AktG)."
+          ],
+          "fallen": [
+            "Die Pflichtangaben stammen aus dem Gesetz, nicht aus der DIN.",
+            "Auch E-Mails brauchen die Pflichtangaben."
+          ],
+          "pruefung": "mittel",
+          "pruefungText": "Aus deinen Unterlagen vom 30.11.2026. Die Prüfungsrelevanz ist noch nicht bewertet.",
+          "quelle": "Unterlagen"
+        },
+        "Mandantenschreiben: Beispiele": {
+          "ueberblick": "Zwei Musterbeispiele aus der Kanzlei: eine Terminbestätigung und eine E-Mail, die Mandantenfragen zu Lottogewinn und Bauspardarlehen beantwortet.",
+          "achten": [
+            "Termin bestätigen: Datum, Uhrzeit, Ort, mitzubringende Unterlagen, Bitte um Absage.",
+            "Fragen nummeriert beantworten und die Rechtsgrundlage nennen.",
+            "Höflich schließen und ein Gespräch anbieten."
+          ],
+          "fallen": [
+            "Nicht jede Einnahme ist steuerbar: Ein Lottogewinn gehört zu keiner Einkunftsart.",
+            "Die Tilgung eines Darlehens für das selbst genutzte Haus ist steuerlich meist unbeachtlich."
+          ],
+          "pruefung": "mittel",
+          "pruefungText": "Aus deinen Unterlagen vom 30.11.2026. Die Prüfungsrelevanz ist noch nicht bewertet.",
+          "quelle": "Unterlagen"
         }
       }
     }
