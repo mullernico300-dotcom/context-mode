@@ -969,3 +969,8 @@ li.unter { margin-left: 18px; list-style: circle; }
 .pr-dialog-box { width: min(420px, 100%); padding: 20px; display: grid; gap: 16px; }
 .pr-dialog-box p { font-weight: 600; line-height: 1.45; }
 .pr-dialog-knoepfe { display: flex; justify-content: flex-end; gap: 8px; flex-wrap: wrap; }
+
+/* Hinweise im Prüfungssimulator */
+.pr-hinweise { display: grid; gap: 8px; margin: 12px 0; justify-items: start; }
+.pr-hinweis { margin: 0; padding: 9px 12px; border-radius: 12px; border-left: 3px solid #f59e0b; background: #fff7ed; line-height: 1.5; }
+.pr-hinweis-chip { background: #fef3c7; color: #92400e; }

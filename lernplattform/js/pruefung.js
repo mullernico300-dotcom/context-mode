@@ -149,7 +149,8 @@
         <h2>3. Wie viele Aufgaben?</h2>
         <div class="pr-zeile">
           <select id="prAnzahl" aria-label="Anzahl der Aufgaben">
-            <option value="alle">Alle Aufgaben der gewählten Bereiche</option>
+            <option value="pruefung" selected>Wie in der echten Prüfung (je Bereich ein zufälliger Satz mit rund 100 Punkten)</option>
+            <option value="alle">Alle Aufgaben der gewählten Bereiche (dauert ein Vielfaches)</option>
             <option value="15">15 zufällige Aufgaben</option>
             <option value="10">10 zufällige Aufgaben</option>
             <option value="5">5 zufällige Aufgaben</option>
@@ -198,10 +199,20 @@
       el('#prGespraechBox').hidden = art !== 'ap';
       info();
     }
+    /* Ein Prüfungssatz je Bereich: zufällige Aufgaben, bis rund 100 Punkte erreicht sind (100 Punkte = Prüfungszeit des Bereichs) */
+    function pruefungssatz(bs) {
+      const ids = [];
+      bs.forEach((b) => {
+        let summe = 0;
+        mischen(F().filter((q) => q.bereich === b)).forEach((q) => { if (summe + q.punkte <= 100) { ids.push(q.id); summe += q.punkte; } });
+      });
+      return ids;
+    }
     function auswahl() {
       const bs = [...app.querySelectorAll('#prBereiche input:checked')].map((i) => i.value);
       let fr = F().filter((q) => bs.includes(q.bereich));
       const n = el('#prAnzahl').value;
+      if (n === 'pruefung') return pruefungssatz(bs);
       if (n !== 'alle') {
         fr = mischen(fr).slice(0, Number(n));
         fr.sort((a, b) => bs.indexOf(a.bereich) - bs.indexOf(b.bereich));
@@ -211,10 +222,13 @@
     function info() {
       const bs = [...app.querySelectorAll('#prBereiche input:checked')].map((i) => i.value);
       const fr = F().filter((q) => bs.includes(q.bereich));
-      const n = el('#prAnzahl').value === 'alle' ? fr.length : Math.min(fr.length, Number(el('#prAnzahl').value));
-      const min = el('#prAnzahl').value === 'alle' ? gesamtMinuten(fr.map((q) => q.id)) : null;
+      const wahl = el('#prAnzahl').value;
+      const n = wahl === 'alle' ? fr.length : Math.min(fr.length, Number(wahl));
+      const min = wahl === 'alle' ? gesamtMinuten(fr.map((q) => q.id)) : null;
+      const pruefMin = bs.reduce((s, b) => s + ((B()[b] || {}).minuten || 0), 0);
       el('#prInfo').textContent = !bs.length ? 'Wähle mindestens einen Bereich.'
-        : `${n} Aufgaben` + (min ? ` · Bearbeitungszeit ${min} Min.` : ' · Zeit wird nach den Punkten der gezogenen Aufgaben berechnet') + (el('#prUhr').checked ? '' : ' · ohne Zeitlimit');
+        : (wahl === 'pruefung' ? `Je Bereich ein zufälliger Aufgabensatz mit rund 100 Punkten · Bearbeitungszeit etwa ${pruefMin} Min. wie in der Prüfung`
+          : `${n} Aufgaben` + (min ? ` · Bearbeitungszeit ${min} Min.` : ' · Zeit wird nach den Punkten der gezogenen Aufgaben berechnet')) + (el('#prUhr').checked ? '' : ' · ohne Zeitlimit');
       el('#prStart').disabled = !bs.length;
     }
     app.querySelectorAll('.pr-art').forEach((k) => k.addEventListener('click', () => { art = k.dataset.art; bereiche(); }));
@@ -269,7 +283,7 @@
     const el = (sel) => app.querySelector(sel);
     function speichere() {
       const st = lade(); if (!st[slot]) return;
-      st[slot].antworten = lauf.antworten; st[slot].pos = pos; sichere(st);
+      st[slot].antworten = lauf.antworten; st[slot].pos = pos; st[slot].hinweise = lauf.hinweise || {}; sichere(st);
     }
     function nummern() {
       if (!el('#prNummern')) return; // Ansicht schon gewechselt (Pause, Abgabe)
@@ -290,6 +304,7 @@
         <p class="pr-meta"><span class="chip">${String(q.punkte).replace('.', ',')} Punkte</span><span class="chip">≈ ${Math.round(minutenFuer(q))} Min.</span></p>
         <div class="pr-sachverhalt"><h3>Sachverhalt</h3>${text(q.sachverhalt)}</div>
         <div class="pr-frage"><h3>Aufgabe</h3>${text(q.aufgabe)}</div>
+        <div class="pr-hinweise" id="prHinweise" hidden></div>
         <label class="pr-antwort-label" for="prAntwort">Deine Antwort – mit Begründung, Rechenweg und Rechtsgrundlagen</label>
         <textarea id="prAntwort" class="pr-antwort" rows="12" spellcheck="true" placeholder="Schreib so, wie du es in der Prüfung aufschreiben würdest …">${esc(lauf.antworten[id] || '')}</textarea>
         <p class="klein" id="prZeichen"></p>`;
@@ -302,10 +317,24 @@
       });
       ta.addEventListener('blur', () => { speichere(); nummern(); });
       zaehle();
+      hinweise(q);
       el('#prZurueck').disabled = pos === 0;
       el('#prZurueck').hidden = lauf.ids.length === 1;
       el('#prVor').textContent = pos === lauf.ids.length - 1 ? 'Abgeben ✓' : 'Weiter →';
       nummern();
+    }
+    /* Hinweise nacheinander aufdecken: erst ein leichter Denkanstoß, dann der Weg – nie die Lösung selbst */
+    function hinweise(q) {
+      const box = el('#prHinweise'); if (!box) return;
+      const alle = q.hinweise || [];
+      if (!alle.length) { box.hidden = true; return; }
+      lauf.hinweise = lauf.hinweise || {};
+      const n = Math.min(lauf.hinweise[q.id] || 0, alle.length);
+      box.hidden = false;
+      box.innerHTML = alle.slice(0, n).map((h, i) => `<p class="pr-hinweis"><b>💡 Hinweis ${i + 1}:</b> ${esc(h)}</p>`).join('')
+        + (n < alle.length ? `<button type="button" class="btn klein-btn" id="prHinweisKnopf">💡 ${n ? 'Noch ein Hinweis' : 'Hinweis anzeigen'} (${n + 1}/${alle.length})</button>` : '');
+      const k = el('#prHinweisKnopf');
+      if (k) k.addEventListener('click', () => { lauf.antworten[q.id] = el('#prAntwort').value; lauf.hinweise[q.id] = n + 1; speichere(); hinweise(q); });
     }
     function gehe(i) { lauf.antworten[lauf.ids[pos]] = el('#prAntwort').value; pos = i; speichere(); aufgabe(); window.scrollTo({ top: 0, behavior: 'smooth' }); }
     async function abgeben(auto) {
@@ -383,7 +412,7 @@
       ${fragen.map((q, i) => `
       <article class="glas block pr-loesung" id="prL-${esc(q.id)}">
         <p class="eyebrow">Aufgabe ${i + 1} · ${esc(kurzName(q.bereich))}</p>
-        <h2>${esc(q.thema)} <span class="chip pr-qpunkte" data-qp="${esc(q.id)}"></span></h2>
+        <h2>${esc(q.thema)} <span class="chip pr-qpunkte" data-qp="${esc(q.id)}"></span>${(lauf.hinweise || {})[q.id] ? ` <span class="chip pr-hinweis-chip" title="Beim Bearbeiten aufgedeckte Hinweise">💡 ${lauf.hinweise[q.id]} ${lauf.hinweise[q.id] === 1 ? 'Hinweis' : 'Hinweise'}</span>` : ''}</h2>
         <details><summary>Sachverhalt und Aufgabe</summary>${text(q.sachverhalt)}<div class="pr-frage">${text(q.aufgabe)}</div></details>
         <div class="pr-zwei">
           <div class="pr-deine"><h3>Deine Antwort</h3>${(lauf.antworten[q.id] || '').trim() ? `<div class="pr-antwort-zeigen">${esc(lauf.antworten[q.id])}</div>` : '<p class="klein">Keine Antwort abgegeben.</p>'}</div>

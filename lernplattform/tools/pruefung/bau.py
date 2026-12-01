@@ -1,9 +1,17 @@
-import runpy, json, sys
-z=runpy.run_path('fragen_zp.py')['ZP']; a=runpy.run_path('fragen_ap.py')['AP']
+import runpy, json, sys, os
+H=os.path.dirname(os.path.abspath(__file__))
+def lade(datei, name, leer):
+    pfad=os.path.join(H, datei)
+    return runpy.run_path(pfad)[name] if os.path.exists(pfad) else leer
+z=lade('fragen_zp.py','ZP',[])+lade('fragen_zp2.py','ZP2',[]); a=lade('fragen_ap.py','AP',[])+lade('fragen_ap2.py','AP2',[])
+HINWEISE=lade('hinweise.py','HINWEISE',{})
+ids=[q['id'] for q in z+a]; assert len(ids)==len(set(ids)), 'doppelte Aufgaben-id'
+assert not set(HINWEISE)-set(ids), ('Hinweise ohne Aufgabe', set(HINWEISE)-set(ids))
 alle=[]
 for q in z+a:
     assert sum(p for p,_ in q['schema'])==q['punkte'], q['id']
     q=dict(q); q['pruefung']='zp' if q['id'].startswith('zp') else 'ap'
+    if q['id'] in HINWEISE: q['hinweise']=HINWEISE[q['id']]
     q['schema']=[[p,k] for p,k in q['schema']]
     alle.append(q)
 bereiche = {

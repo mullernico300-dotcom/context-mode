@@ -509,3 +509,11 @@
 :root[data-theme="dark"] .ul-pruefen {
   color: #fbbf24;
 }
+:root[data-theme="dark"] .pr-hinweis {
+  background: rgba(245, 158, 11, 0.14);
+  color: var(--text);
+}
+:root[data-theme="dark"] .pr-hinweis-chip {
+  background: rgba(245, 158, 11, 0.16);
+  color: #fcd34d;
+}
