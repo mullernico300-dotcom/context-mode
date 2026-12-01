@@ -1175,3 +1175,129 @@ A: wahl: *Ja, weil der Betrag 800 Euro nicht übersteigt | Nein, ein Rechnungsab
 S: Steuerlich darf der Posten wegfallen, wenn die einzelne Ausgabe höchstens 800 Euro beträgt.
 S: Das Wahlrecht muss dann aber einheitlich für alle solchen Fälle gelten.
 R: § 5 Abs. 5 Satz 2 EStG
+
+# ---- LF 5 Sozialversicherung (Rechtsstand 2026, Werte wie in js/data.js) ----
+
+@ lf5 | Die fünf Zweige
+F: Ein Malerbetrieb fragt, wer den Beitrag zur gesetzlichen Unfallversicherung für seine Mitarbeiter zahlt. Was antwortest du?
+D: Träger = Berufsgenossenschaft; Zweig = Unfallversicherung
+A: wahl: Der Arbeitnehmer allein | Arbeitgeber und Arbeitnehmer je zur Hälfte | *Der Arbeitgeber allein
+S: Die Unfallversicherung ist eine Ausnahme unter den fünf Zweigen.
+S: Ihren Beitrag zahlt allein der Unternehmer an die Berufsgenossenschaft. | Arbeitnehmeranteil = 0 €
+R: § 150 Abs. 1 SGB VII
+
+@ lf5 | Die fünf Zweige
+F: Der Arbeitgeber von Frau Brandt ist pleite und hat drei Monatslöhne nicht gezahlt. Welcher Zweig der Sozialversicherung springt mit Insolvenzgeld ein?
+D: Offene Löhne = 3 Monate
+A: wahl: Krankenversicherung | *Arbeitsförderung | Rentenversicherung
+S: Insolvenzgeld gehört zu den Leistungen der Arbeitsförderung.
+S: Zuständig ist die Bundesagentur für Arbeit, die auch Arbeitslosengeld und Kurzarbeitergeld zahlt. | Träger = Bundesagentur für Arbeit
+R: SGB III
+
+@ lf5 | Die fünf Zweige
+F: Herr Wendt ist bei der AOK versichert. An wen überweist sein Arbeitgeber den Gesamtsozialversicherungsbeitrag?
+D: Krankenkasse = AOK
+A: wahl: An die Deutsche Rentenversicherung | *An die Krankenkasse des Arbeitnehmers | An das Finanzamt
+S: Einzugsstelle ist immer die Krankenkasse des Arbeitnehmers.
+S: Sie verteilt das Geld an Pflege-, Renten- und Arbeitslosenversicherung weiter. | Einzugsstelle = AOK
+R: § 28h Abs. 1 SGB IV; § 28d SGB IV
+
+@ lf5 | Die fünf Zweige
+F: Ein Betrieb zahlt die Löhne für den März. Bis wann müssen die Sozialversicherungsbeiträge für März spätestens bei der Krankenkasse sein?
+D: Beschäftigungsmonat = März
+A: wahl: Bis zum 15. April | *Bis zum drittletzten Bankarbeitstag im März | Bis zum letzten Tag im April
+S: Die Beiträge sind schon in dem Monat fällig, in dem gearbeitet wird.
+S: Stichtag ist der drittletzte Bankarbeitstag dieses Monats. | Fällig = drittletzter Bankarbeitstag im März
+R: § 23 Abs. 1 Satz 2 SGB IV
+
+@ lf5 | Die fünf Zweige
+F: Ein Arbeitgeber zieht den Beitrag zur Rentenversicherung nicht vom Lohn ab, sondern zahlt ihn ganz allein. Muss er das?
+D: Beitragssatz = 18,6 %
+A: wahl: Ja, der Arbeitgeber trägt ihn allein | *Nein, beide tragen ihn je zur Hälfte
+S: Der Rentenversicherungsbeitrag wird geteilt. | 18,6 % ÷ 2 = 9,3 %
+S: Der Arbeitgeber schuldet zwar den ganzen Beitrag, zieht aber den Arbeitnehmeranteil vom Lohn ab.
+R: § 168 Abs. 1 Nr. 1 SGB VI; § 28g SGB IV
+
+@ lf5 | Beiträge berechnen
+F: Lea verdient 3.000 Euro brutto im Monat. Wie hoch ist ihr Arbeitnehmeranteil zur Rentenversicherung?
+D: Brutto = 3.000 €; Beitragssatz = 18,6 %
+A: 279 €
+S: Der Arbeitnehmer trägt die Hälfte des Beitragssatzes. | 18,6 % ÷ 2 = 9,3 %
+S: Dieser Satz wird auf das Bruttoentgelt angewendet. | 3.000 € × 9,3 % = 279 €
+R: § 158 SGB VI; § 168 Abs. 1 Nr. 1 SGB VI
+
+@ lf5 | Beiträge berechnen
+F: Lea verdient 3.000 Euro brutto. Ihre Krankenkasse erhebt den durchschnittlichen Zusatzbeitrag von 2,9 Prozent. Wie hoch ist ihr Arbeitnehmeranteil zur Krankenversicherung?
+D: Brutto = 3.000 €; Allgemeiner Satz = 14,6 %; Zusatzbeitrag = 2,9 %
+A: 262,50 €
+S: Vom allgemeinen Beitragssatz zahlt der Arbeitnehmer die Hälfte. | 14,6 % ÷ 2 = 7,3 %
+S: Auch der Zusatzbeitrag wird geteilt. | 2,9 % ÷ 2 = 1,45 %
+S: Zusammen sind das 8,75 Prozent vom Brutto. | 3.000 € × 8,75 % = 262,50 €
+R: § 241 SGB V; § 249 Abs. 1 SGB V
+
+@ lf5 | Beiträge berechnen
+F: Tim ist 28 Jahre alt, hat keine Kinder und verdient 3.000 Euro brutto. Wie hoch ist sein Arbeitnehmeranteil zur Pflegeversicherung?
+D: Brutto = 3.000 €; Alter = 28; Kinder = 0
+A: 72 €
+S: Der normale Arbeitnehmeranteil beträgt 1,8 Prozent.
+S: Kinderlose ab 23 Jahren zahlen 0,6 Prozent Zuschlag allein. | 1,8 % + 0,6 % = 2,4 %
+S: Das ergibt bei 3.000 Euro brutto: | 3.000 € × 2,4 % = 72 €
+R: § 55 Abs. 3 SGB XI; § 58 Abs. 1 SGB XI
+
+@ lf5 | Beiträge berechnen
+F: Frau Yilmaz hat zwei Kinder unter 25 Jahren und verdient 4.000 Euro brutto. Wie hoch ist ihr Arbeitnehmeranteil zur Pflegeversicherung?
+D: Brutto = 4.000 €; Kinder unter 25 = 2
+A: 62 €
+S: Ab dem zweiten Kind sinkt der Arbeitnehmeranteil um 0,25 Prozent je Kind. | 1,8 % − 0,25 % = 1,55 %
+S: Das ergibt: | 4.000 € × 1,55 % = 62 €
+R: § 55 Abs. 3 SGB XI
+
+@ lf5 | Beiträge berechnen
+F: Herr Peters verdient 7.000 Euro brutto im Monat. Seine Krankenkasse erhebt 2,9 Prozent Zusatzbeitrag. Wie hoch ist sein Arbeitnehmeranteil zur Krankenversicherung?
+D: Brutto = 7.000 €; BBG Kranken = 5.812,50 €; Satz Arbeitnehmer = 8,75 %
+A: 508,59 €
+S: In der Krankenversicherung zählt das Gehalt nur bis zur Beitragsbemessungsgrenze. | Bemessung = 5.812,50 €
+S: Der Arbeitnehmeranteil beträgt 7,3 plus 1,45, also 8,75 Prozent. | 5.812,50 € × 8,75 % = 508,59 €
+R: § 223 Abs. 3 SGB V; § 241 SGB V
+
+@ lf5 | Beiträge berechnen
+F: Frau Lorenz verdient 9.000 Euro brutto im Monat. Wie hoch ist ihr Arbeitnehmeranteil zur Rentenversicherung?
+D: Brutto = 9.000 €; BBG Rente = 8.450 €
+A: 785,85 €
+S: Der Verdienst liegt über der Beitragsbemessungsgrenze der Rentenversicherung. | Bemessung = 8.450 €
+S: Darauf zahlt sie 9,3 Prozent. | 8.450 € × 9,3 % = 785,85 €
+R: § 159 SGB VI; § 168 Abs. 1 Nr. 1 SGB VI
+
+@ lf5 | Beiträge berechnen
+F: Jonas ist 30, kinderlos und verdient 3.000 Euro brutto. Seine Krankenkasse nimmt 2,9 Prozent Zusatzbeitrag. Wie viel Sozialversicherung zieht der Arbeitgeber insgesamt von seinem Lohn ab?
+D: Kranken = 8,75 %; Pflege = 2,4 %; Rente = 9,3 %; Arbeitslosen = 1,3 %
+A: 652,50 €
+S: Krankenversicherung: | 3.000 € × 8,75 % = 262,50 €
+S: Pflegeversicherung mit Kinderlosenzuschlag: | 3.000 € × 2,4 % = 72 €
+S: Rentenversicherung: | 3.000 € × 9,3 % = 279 €
+S: Arbeitslosenversicherung: | 3.000 € × 1,3 % = 39 €
+S: Zusammen ergibt das den Arbeitnehmeranteil. | Summe = 652,50 €
+R: § 28d SGB IV; § 28g SGB IV
+
+@ lf5 | Beiträge berechnen
+F: Eine Steuerkanzlei hat 35 Arbeitnehmer, keiner davon ist Azubi. Muss sie die Umlage U1 für die Entgeltfortzahlung bei Krankheit zahlen?
+D: Arbeitnehmer = 35; Grenze U1 = 30
+A: wahl: Ja | *Nein
+S: Die Umlage U1 zahlen nur Arbeitgeber mit bis zu 30 Arbeitnehmern. | 35 > 30
+S: Die Umlage U2 für Mutterschaft zahlt die Kanzlei trotzdem, denn die zahlen alle Arbeitgeber.
+R: § 1 AAG; § 7 AAG
+
+@ lf5 | Beiträge berechnen
+F: Die Auszubildende Mia bekommt 1.000 Euro Ausbildungsvergütung. Wie hoch ist die Insolvenzgeldumlage, die der Arbeitgeber für sie zahlt?
+D: Vergütung = 1.000 €; Umlage U3 = 0,15 %
+A: 1,50 €
+S: Die Insolvenzgeldumlage gilt auch für Auszubildende und wird allein vom Arbeitgeber gezahlt. | 1.000 € × 0,15 % = 1,50 €
+R: §§ 358, 360 SGB III
+
+@ lf5 | Beiträge berechnen
+F: Herr Krüger verdient regelmäßig 6.000 Euro brutto im Monat. Ist er in der gesetzlichen Krankenversicherung versicherungspflichtig?
+D: Monatsgehalt = 6.000 €; Pflichtgrenze = 77.400 € im Jahr
+A: wahl: *Ja | Nein
+S: Entscheidend ist das Jahresentgelt. | 6.000 € × 12 = 72.000 €
+S: Das liegt unter der Versicherungspflichtgrenze, also bleibt er pflichtversichert. | 72.000 € < 77.400 €
+R: § 6 Abs. 6 SGB V

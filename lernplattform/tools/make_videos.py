@@ -41,7 +41,9 @@ GESETZE = [
     ('LStR', 'Lohnsteuer-Richtlinien'), ('EStR', 'Einkommensteuer-Richtlinien'), ('DSGVO', 'Datenschutz-Grundverordnung'),
     ('GewO', 'Gewerbeordnung'), ('TVG', 'Tarifvertragsgesetz'), ('BBiG', 'Berufsbildungsgesetz'),
     ('UStG', 'Umsatzsteuergesetz'), ('EStG', 'Einkommensteuergesetz'), ('AGG', 'Allgemeines Gleichbehandlungsgesetz'),
-    ('SGB IX', 'Sozialgesetzbuch neun'), ('SGB V', 'Sozialgesetzbuch fünf'), ('SGB III', 'Sozialgesetzbuch drei'),
+    ('SGB XI', 'Sozialgesetzbuch elf'), ('SGB IX', 'Sozialgesetzbuch neun'), ('SGB VII', 'Sozialgesetzbuch sieben'),
+    ('SGB VI', 'Sozialgesetzbuch sechs'), ('SGB IV', 'Sozialgesetzbuch vier'), ('SGB III', 'Sozialgesetzbuch drei'),
+    ('SGB V', 'Sozialgesetzbuch fünf'), ('AAG', 'Aufwendungsausgleichsgesetz'),
     ('StGB', 'Strafgesetzbuch'), ('HGB', 'Handelsgesetzbuch'), ('BGB', 'Bürgerliches Gesetzbuch'),
     ('AO', 'Abgabenordnung'), ('GG', 'Grundgesetz'),
 ]
