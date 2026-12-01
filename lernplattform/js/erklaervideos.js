@@ -271,5 +271,35 @@ window.ERKLAERVIDEOS = [
   "sek": 108.4,
   "datei": "/_blob/f50667ddaa6a97bac62617d0175040de",
   "poster": "videos/erklaer/sk-mutterschutz.jpg"
+ },
+ {
+  "id": "lf8-euer",
+  "lf": "lf8",
+  "thema": "Gewinnermittlung nach § 4 Abs. 3 EStG (EÜR): Grundlagen",
+  "titel": "Die Einnahmen-Überschuss-Rechnung: Zufluss, Anlagegüter und Umsatzsteuer",
+  "datum": "2026-12-01",
+  "sek": 201.9,
+  "datei": "/_blob/c503a7a07e4d10f2f6a0ad8aae106c7f",
+  "poster": "videos/erklaer/lf8-euer.jpg"
+ },
+ {
+  "id": "lf7-lieferantenkredit",
+  "lf": "lf7",
+  "thema": "Lieferantenkredit und Skonto",
+  "titel": "Lieferantenkredit und Skonto: Warum 2 % so teuer sind",
+  "datum": "2026-12-01",
+  "sek": 152.9,
+  "datei": "/_blob/0876d51b28686a2a5b95357509ef4449",
+  "poster": "videos/erklaer/lf7-lieferantenkredit.jpg"
+ },
+ {
+  "id": "lf2-gewinnermittlung",
+  "lf": "lf2",
+  "thema": "Gewinnermittlungsarten und Betriebsvermögensvergleich",
+  "titel": "Gewinnermittlungsarten: EÜR oder Betriebsvermögensvergleich?",
+  "datum": "2026-12-01",
+  "sek": 166.0,
+  "datei": "/_blob/7305e0eb9ab763c727bdf331da180f90",
+  "poster": "videos/erklaer/lf2-gewinnermittlung.jpg"
  }
 ];
