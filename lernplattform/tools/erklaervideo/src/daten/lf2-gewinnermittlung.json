@@ -1,0 +1,343 @@
+{
+ "lf": "lf2",
+ "kapitel": "LF 2 · Gewinnermittlung",
+ "farbe": "#14b8a6",
+ "stil": "premium",
+ "id": "lf2-gewinnermittlung",
+ "thema": "Gewinnermittlungsarten und Betriebsvermögensvergleich",
+ "titel": "Welche Methode?",
+ "kartentitel": "Gewinnermittlungsarten: EÜR oder Betriebsvermögensvergleich?",
+ "musik": "lf2-gewinnermittlung/musik.wav",
+ "szenen": [
+  {
+   "typ": "intro",
+   "daten": {
+    "kicker": "LF 2 · Gewinnermittlung",
+    "titel": "Welche Methode?",
+    "untertitel": "EÜR oder Betriebsvermögensvergleich",
+    "betrag": 800000,
+    "betragLabel": "Umsatzgrenze",
+    "satzBetrag": 1,
+    "satzTeilen": 2,
+    "personen": [
+     {
+      "name": "Händler",
+      "icon": "🏪"
+     },
+     {
+      "name": "Architekt",
+      "icon": "📐"
+     }
+    ]
+   },
+   "saetze": [
+    "Jeder Unternehmer muss seinen Gewinn ermitteln. Aber nicht jeder auf dieselbe Art.",
+    "Ein Getränkehändler mit großem Umsatz muss Bücher führen. Ein Architekt darf es einfacher machen.",
+    "Wir klären, wer welche Methode nutzt und wie der Betriebsvermögensvergleich rechnet."
+   ],
+   "ton": "lf2-gewinnermittlung/s01.wav",
+   "zeiten": [
+    {
+     "start": 0.6,
+     "dauer": 4.098
+    },
+    {
+     "start": 5.148,
+     "dauer": 5.166
+    },
+    {
+     "start": 10.765,
+     "dauer": 4.586
+    }
+   ],
+   "dauer": 16.251
+  },
+  {
+   "typ": "sortieren",
+   "daten": {
+    "ueberschrift": "Bücher oder EÜR?",
+    "ja": "Bücher",
+    "nein": "EÜR",
+    "karten": [
+     {
+      "text": "Kaufmann im Handelsregister",
+      "icon": "🏪",
+      "ja": true,
+      "satz": 1
+     },
+     {
+      "text": "Gewerbe mit 900.000 € Umsatz",
+      "icon": "📈",
+      "ja": true,
+      "satz": 2
+     },
+     {
+      "text": "Freiberufler, 6,3 Mio. € Umsatz",
+      "icon": "🩺",
+      "ja": false,
+      "satz": 3
+     },
+     {
+      "text": "Architekt mit freiwilligen Büchern",
+      "icon": "📐",
+      "ja": true,
+      "satz": 4
+     }
+    ]
+   },
+   "saetze": [
+    "Sortieren wir: Wer muss Bücher führen, wer darf die Einnahmen-Überschuss-Rechnung machen?",
+    "Der eingetragene Kaufmann muss nach Handelsrecht Bücher führen und bilanzieren.",
+    "Ein Gewerbetreibender über 800.000 Euro Umsatz oder 80.000 Euro Gewinn wird nach Paragraf 141 Abgabenordnung buchführungspflichtig, ab dem Jahr nach der Mitteilung des Finanzamts.",
+    "Ein Freiberufler ist weder Kaufmann noch Gewerbetreibender. Selbst bei 6,3 Millionen Euro Umsatz darf er die EÜR machen.",
+    "Führt ein Architekt freiwillig Bücher, ermittelt er den Gewinn aber durch Betriebsvermögensvergleich."
+   ],
+   "ton": "lf2-gewinnermittlung/s02.wav",
+   "zeiten": [
+    {
+     "start": 0.6,
+     "dauer": 4.69
+    },
+    {
+     "start": 5.74,
+     "dauer": 4.331
+    },
+    {
+     "start": 10.521,
+     "dauer": 12.272
+    },
+    {
+     "start": 23.243,
+     "dauer": 7.314
+    },
+    {
+     "start": 31.007,
+     "dauer": 5.166
+    }
+   ],
+   "dauer": 37.073
+  },
+  {
+   "typ": "formel",
+   "daten": {
+    "ueberschrift": "Der Betriebsvermögensvergleich",
+    "ref": "§ 4 Abs. 1 Satz 1 EStG",
+    "zeilen": [
+     {
+      "zeichen": "BV",
+      "text": "Betriebsvermögen am Jahresende",
+      "info": "Vermögen − Schulden"
+     },
+     {
+      "zeichen": "−",
+      "text": "Betriebsvermögen am Vorjahresende",
+      "info": "Vergleich zum Vorjahr"
+     },
+     {
+      "zeichen": "+",
+      "text": "Entnahmen",
+      "info": "privat herausgenommen"
+     },
+     {
+      "zeichen": "−",
+      "text": "Einlagen",
+      "info": "privat hineingegeben"
+     },
+     {
+      "zeichen": "=",
+      "text": "Gewinn",
+      "info": "oder Verlust"
+     }
+    ]
+   },
+   "saetze": [
+    "So rechnet der Betriebsvermögensvergleich.",
+    "Man nimmt das Betriebsvermögen am Jahresende, also Vermögen minus Schulden.",
+    "Davon zieht man das Betriebsvermögen am Ende des Vorjahres ab.",
+    "Entnahmen werden hinzugerechnet, denn das Geld wurde im Betrieb verdient und nur privat ausgegeben.",
+    "Einlagen werden abgezogen, denn sie stammen nicht aus dem Betrieb. Das Ergebnis ist der Gewinn oder Verlust."
+   ],
+   "ton": "lf2-gewinnermittlung/s03.wav",
+   "zeiten": [
+    {
+     "start": 0.6,
+     "dauer": 2.206
+    },
+    {
+     "start": 3.256,
+     "dauer": 4.191
+    },
+    {
+     "start": 7.897,
+     "dauer": 3.518
+    },
+    {
+     "start": 11.865,
+     "dauer": 5.306
+    },
+    {
+     "start": 17.621,
+     "dauer": 5.933
+    }
+   ],
+   "dauer": 24.453
+  },
+  {
+   "typ": "stapel",
+   "daten": {
+    "ueberschrift": "Beispiel mit negativem Vorjahr",
+    "icon": "🧮",
+    "zeilen": [
+     {
+      "text": "Betriebsvermögen 31.12.2026",
+      "wert": "25.000 €",
+      "satz": 1
+     },
+     {
+      "text": "− Vorjahr (−20.000 €)",
+      "wert": "+20.000 €",
+      "satz": 1
+     },
+     {
+      "text": "+ Entnahmen",
+      "wert": "+10.000 €",
+      "satz": 2
+     },
+     {
+      "text": "− Einlagen",
+      "wert": "−15.000 €",
+      "satz": 2
+     },
+     {
+      "text": "= Gewinn",
+      "wert": "40.000 €",
+      "ergebnis": true,
+      "satz": 3
+     }
+    ]
+   },
+   "saetze": [
+    "Ein Beispiel mit einer Falle.",
+    "Ende 2026 beträgt das Betriebsvermögen 25.000 Euro, Ende 2025 waren es minus 20.000 Euro. Minus mal minus ergibt plus: 25.000 minus minus 20.000 sind 45.000 Euro.",
+    "Dazu 10.000 Euro Entnahmen, abzüglich 15.000 Euro Einlagen.",
+    "Der Gewinn beträgt 40.000 Euro."
+   ],
+   "ton": "lf2-gewinnermittlung/s04.wav",
+   "zeiten": [
+    {
+     "start": 0.6,
+     "dauer": 1.521
+    },
+    {
+     "start": 2.571,
+     "dauer": 17.206
+    },
+    {
+     "start": 20.227,
+     "dauer": 4.957
+    },
+    {
+     "start": 25.634,
+     "dauer": 2.183
+    }
+   ],
+   "dauer": 28.717
+  },
+  {
+   "typ": "quiz",
+   "daten": {
+    "frage": "BV Ende 2026 −30.000 €, Ende 2025 60.000 €, Entnahmen 100.000 €, Einlagen 5.000 €. Ergebnis?",
+    "optionen": [
+     "5.000 € Gewinn",
+     "95.000 € Gewinn",
+     "90.000 € Verlust"
+    ],
+    "richtig": 0,
+    "satzDenken": 1,
+    "satzLoesung": 2,
+    "erklaerung": {
+     "text": "§ 4 Abs. 1 Satz 1 EStG",
+     "satz": 3
+    },
+    "stempel": {
+     "index": 2,
+     "text": "Entnahmen vergessen",
+     "satz": 3
+    }
+   },
+   "saetze": [
+    "Kurzes Quiz. Betriebsvermögen Ende 2026 minus 30.000 Euro, Ende 2025 plus 60.000 Euro, Entnahmen 100.000 Euro, Einlagen 5.000 Euro. Was kommt heraus?",
+    "[pause 5]",
+    "Richtig ist A: 5.000 Euro Gewinn.",
+    "Minus 30.000 minus 60.000 sind minus 90.000. Plus 100.000 Entnahmen, minus 5.000 Einlagen ergibt 5.000 Euro. Ohne die Entnahmen sähe es nach Verlust aus."
+   ],
+   "ton": "lf2-gewinnermittlung/s05.wav",
+   "zeiten": [
+    {
+     "start": 0.6,
+     "dauer": 14.048
+    },
+    {
+     "start": 15.098,
+     "dauer": 5.0
+    },
+    {
+     "start": 20.548,
+     "dauer": 2.601
+    },
+    {
+     "start": 23.599,
+     "dauer": 12.156
+    }
+   ],
+   "dauer": 36.654
+  },
+  {
+   "typ": "merke",
+   "daten": {
+    "ueberschrift": "Das nimmst du mit",
+    "punkte": [
+     {
+      "text": "Kaufleute und große Gewerbe: Bücher und Bilanz",
+      "satz": 0
+     },
+     {
+      "text": "Freiberufler ohne Bücher: EÜR, egal wie groß",
+      "satz": 0
+     },
+     {
+      "text": "BV Ende − BV Vorjahr + Entnahmen − Einlagen",
+      "satz": 1
+     },
+     {
+      "text": "Bei negativem Vorjahr: minus mal minus",
+      "satz": 1
+     }
+    ],
+    "aufruf": "Jetzt üben: LF 2 → Gewinnermittlung"
+   },
+   "saetze": [
+    "Zusammengefasst: Kaufleute und große Gewerbebetriebe führen Bücher und vergleichen das Betriebsvermögen. Freiberufler ohne Bücher machen die EÜR, egal wie groß sie sind.",
+    "Beim Vergleich gilt: Ende minus Vorjahr, plus Entnahmen, minus Einlagen. Und Vorsicht bei negativen Werten.",
+    "Im Lernfeld 2 findest du dazu Übungen aus dem Unterricht."
+   ],
+   "ton": "lf2-gewinnermittlung/s06.wav",
+   "zeiten": [
+    {
+     "start": 0.6,
+     "dauer": 10.077
+    },
+    {
+     "start": 11.127,
+     "dauer": 6.594
+    },
+    {
+     "start": 18.172,
+     "dauer": 3.738
+    }
+   ],
+   "dauer": 22.81
+  }
+ ],
+ "dauer": 165.959
+}
