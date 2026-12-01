@@ -21,6 +21,11 @@ Ein Modell kann Claude nicht selbst wechseln. Der Nutzer stellt es mit `/model` 
 | Änderungen am App-Code, Umbau | sehr hoch | Opus 5.5 |
 | Gesamtprüfung eines Testpakets vor Veröffentlichung | sehr hoch | Fable 5.2 |
 
+## Alle Fächer (Nutzerentscheidung 1.12.)
+
+- Prüfungen, Ergänzungen (Quizfragen, Karten, Aufgaben, Nachlesen) und Berichte betreffen immer **alle** Fächer: LF 1 bis 3, LF 5, 6, 7, 8, 10, Sozialkunde, Deutsch und jedes neu hinzukommende Lernfeld, nicht nur einzelne.
+- Ausgenommen sind die Seminare und die Steuerfachangestellten-Zeitung. Dafür gibt der Nutzer ausdrücklich Bescheid.
+
 ## Kostenregeln
 
 - Tests und Videos entstehen nur für Themen, zu denen ein Test eingetragen wurde.
