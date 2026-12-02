@@ -9,7 +9,7 @@ window.ERKLAERVIDEOS = [
   "titel": "OHG, KG, GbR: Wer haftet und wer bekommt wie viel Gewinn?",
   "datum": "2026-11-25",
   "sek": 244.2,
-  "datei": "/_blob/776734d8ef91b9cc528ae70602fda48e",
+  "datei": "/_blob/75f6ab8790ca976ce0a2adb4e4c53451",
   "poster": "videos/erklaer/lf8-gewinnverteilung.jpg"
  },
  {
@@ -19,7 +19,7 @@ window.ERKLAERVIDEOS = [
   "titel": "Die sieben Einkunftsarten und das Rechenschema",
   "datum": "2026-11-25",
   "sek": 120.8,
-  "datei": "/_blob/8c643a8a0a5d85401c66aeb57c08ce51",
+  "datei": "/_blob/b323b0027c2493e1d3d6a5333b3a344f",
   "poster": "videos/erklaer/lf8-grundbegriffe.jpg"
  },
  {
@@ -29,7 +29,7 @@ window.ERKLAERVIDEOS = [
   "titel": "Wann liegt ein Gewerbebetrieb vor?",
   "datum": "2026-11-25",
   "sek": 119.5,
-  "datei": "/_blob/6186e7479d4a4237e79987d8530c6465",
+  "datei": "/_blob/6ca5d6faaadc03b6f5b19111ce1c15d2",
   "poster": "videos/erklaer/lf8-gewerbebetrieb.jpg"
  },
  {
@@ -39,7 +39,7 @@ window.ERKLAERVIDEOS = [
   "titel": "Betriebsausgaben, Werbungskosten oder privat?",
   "datum": "2026-11-25",
   "sek": 102.0,
-  "datei": "/_blob/39bfdf8be9af22840b4aeaaad10cb18f",
+  "datei": "/_blob/e3568e98a997c4210d368df0a4a0e7ca",
   "poster": "videos/erklaer/lf8-betriebsausgaben.jpg"
  },
  {
@@ -49,7 +49,7 @@ window.ERKLAERVIDEOS = [
   "titel": "Betrieb verkaufen: Gewinn und Freibetrag",
   "datum": "2026-11-25",
   "sek": 116.7,
-  "datei": "/_blob/ac015cf9392028fb857c257810b5d46c",
+  "datei": "/_blob/15d0ef09f59847a099e4f1737adc5403",
   "poster": "videos/erklaer/lf8-betrieb-verkaufen.jpg"
  },
  {
@@ -59,7 +59,7 @@ window.ERKLAERVIDEOS = [
   "titel": "Geschenke an Geschäftsfreunde: die 50-Euro-Freigrenze",
   "datum": "2026-11-25",
   "sek": 117.9,
-  "datei": "/_blob/d04355a308175a5869e1bb9164a5e42c",
+  "datei": "/_blob/a18febbb6f0027e655f941ecaed11ff9",
   "poster": "videos/erklaer/lf8-geschenke.jpg"
  },
  {
@@ -69,7 +69,7 @@ window.ERKLAERVIDEOS = [
   "titel": "Reisekosten: Verpflegungspauschalen, Kürzung und Fahrtkosten",
   "datum": "2026-11-25",
   "sek": 113.2,
-  "datei": "/_blob/c95a2c44f3e8208b9b0bf93b233be7c0",
+  "datei": "/_blob/f75751ea8ef128f86ebf6cb0d54d98aa",
   "poster": "videos/erklaer/lf8-reisekosten.jpg"
  },
  {
@@ -79,7 +79,7 @@ window.ERKLAERVIDEOS = [
   "titel": "Bewirtung von Geschäftsfreunden: 70 Prozent und volle Vorsteuer",
   "datum": "2026-11-25",
   "sek": 106.7,
-  "datei": "/_blob/4ee6db5348f6138a55bfdbc4b5bf1ad6",
+  "datei": "/_blob/a14ff3eb62dd803edae864b7e6a621f8",
   "poster": "videos/erklaer/lf8-bewirtung.jpg"
  },
  {
@@ -89,7 +89,7 @@ window.ERKLAERVIDEOS = [
   "titel": "Rechtsgeschäfte: Geschäftsfähigkeit, Form und Anfechtung",
   "datum": "2026-11-25",
   "sek": 101.7,
-  "datei": "/_blob/565c99808a89f6de2fdde1441e742b25",
+  "datei": "/_blob/33b3338c1db92e796e14f0f306132522",
   "poster": "videos/erklaer/sk-rechtsgeschaefte.jpg"
  },
  {
@@ -99,7 +99,7 @@ window.ERKLAERVIDEOS = [
   "titel": "Personen, Sachen und Eigentum: die Grundbegriffe",
   "datum": "2026-11-25",
   "sek": 99.2,
-  "datei": "/_blob/1d58416679a0b6a1bb81293a3ccc407a",
+  "datei": "/_blob/9090014584878e7dbb83ec5153bdfa6b",
   "poster": "videos/erklaer/sk-recht-personen.jpg"
  },
  {
@@ -109,7 +109,7 @@ window.ERKLAERVIDEOS = [
   "titel": "Kündigung: Form, Fristen und Kündigungsschutz",
   "datum": "2026-11-25",
   "sek": 105.0,
-  "datei": "/_blob/ffcce395e0845d6654d3327e35bb4536",
+  "datei": "/_blob/43465929c3019e68bda43bdc81405a80",
   "poster": "videos/erklaer/sk-kuendigung.jpg"
  },
  {
@@ -129,7 +129,7 @@ window.ERKLAERVIDEOS = [
   "titel": "Einkauf aus dem EU-Ausland: der innergemeinschaftliche Erwerb",
   "datum": "2026-11-25",
   "sek": 122.2,
-  "datei": "/_blob/deca372b5d9a7d2980890179b9bdab58",
+  "datei": "/_blob/3e23039659dca376e84d924ec301449e",
   "poster": "videos/erklaer/lf6-ige.jpg"
  },
  {
@@ -139,7 +139,7 @@ window.ERKLAERVIDEOS = [
   "titel": "Einkauf aus dem Drittland: die Einfuhrumsatzsteuer",
   "datum": "2026-11-25",
   "sek": 119.6,
-  "datei": "/_blob/9e8bbe0c373b1e0a16ff73e8ce362340",
+  "datei": "/_blob/3664f78a5318c0f046cbcaca877db0eb",
   "poster": "videos/erklaer/lf6-einfuhr.jpg"
  },
  {
@@ -149,7 +149,7 @@ window.ERKLAERVIDEOS = [
   "titel": "Wer muss in Deutschland Einkommensteuer zahlen?",
   "datum": "2026-11-25",
   "sek": 122.8,
-  "datei": "/_blob/1069f5998eab894fded36d3977256325",
+  "datei": "/_blob/6f18bb809db6560dc887b58689a0081c",
   "poster": "videos/erklaer/lf6-steuerpflicht.jpg"
  },
  {
@@ -159,7 +159,7 @@ window.ERKLAERVIDEOS = [
   "titel": "Ehepaare, Pflicht zur Steuererklärung und Fristen",
   "datum": "2026-11-25",
   "sek": 138.5,
-  "datei": "/_blob/271908e6aaa649488587b98b7869d57c",
+  "datei": "/_blob/4394619360b4313db1e12ea35dd0843e",
   "poster": "videos/erklaer/lf6-ehepaare-fristen.jpg"
  },
  {
@@ -169,7 +169,7 @@ window.ERKLAERVIDEOS = [
   "titel": "Grundlagen: Wer bilanziert und was gehört zum Jahresabschluss?",
   "datum": "2026-11-25",
   "sek": 132.1,
-  "datei": "/_blob/c54ef06cfc3c620c0b0727e93be67ac5",
+  "datei": "/_blob/acfb122ccb8cfd067608068e43ab8f32",
   "poster": "videos/erklaer/lf10-grundlagen.jpg"
  },
  {
@@ -179,7 +179,7 @@ window.ERKLAERVIDEOS = [
   "titel": "Ansatz- und Bewertungsgrundsätze: die Regeln aus § 252 HGB",
   "datum": "2026-11-25",
   "sek": 134.9,
-  "datei": "/_blob/12f577fc09973af62d3ab4f73b226ebd",
+  "datei": "/_blob/47ef3c52b042d9ec8ed761b7a020656f",
   "poster": "videos/erklaer/lf10-ansatz-bewertung.jpg"
  },
  {
@@ -189,7 +189,7 @@ window.ERKLAERVIDEOS = [
   "titel": "Anschaffungskosten: Rabatt, Skonto und Nebenkosten",
   "datum": "2026-11-25",
   "sek": 117.5,
-  "datei": "/_blob/c635a4cecb2177294ed8cf7a71267824",
+  "datei": "/_blob/e597107baf57c4066914ea7fedd069e5",
   "poster": "videos/erklaer/lf10-anschaffungskosten.jpg"
  },
  {
@@ -199,7 +199,7 @@ window.ERKLAERVIDEOS = [
   "titel": "Herstellungskosten: Wertuntergrenze, Wertobergrenze und Eigenleistung",
   "datum": "2026-11-25",
   "sek": 130.5,
-  "datei": "/_blob/9a7865d23f0acfbaf262c7f36171198c",
+  "datei": "/_blob/a202ddc2619741cbed73543c918f1295",
   "poster": "videos/erklaer/lf10-herstellungskosten.jpg"
  },
  {
@@ -209,7 +209,7 @@ window.ERKLAERVIDEOS = [
   "titel": "Abschreibung, Teilwert und Zuschreibung: dauerhaft oder nicht?",
   "datum": "2026-11-25",
   "sek": 138.8,
-  "datei": "/_blob/d5d9846c446028db34fd953fedbc6fff",
+  "datei": "/_blob/3e8eb4615b1c2c63029213f42daa918c",
   "poster": "videos/erklaer/lf10-teilwert.jpg"
  },
  {
@@ -219,7 +219,7 @@ window.ERKLAERVIDEOS = [
   "titel": "Zeitliche Abgrenzung: ARAP, PRAP und sonstige Verbindlichkeiten",
   "datum": "2026-11-25",
   "sek": 128.1,
-  "datei": "/_blob/1796c7b01c5ab32b5753c6c2c05c3533",
+  "datei": "/_blob/31fb215f7c3b0dc840efe5368579dbd2",
   "poster": "videos/erklaer/lf10-zeitliche-abgrenzung.jpg"
  },
  {
@@ -229,7 +229,7 @@ window.ERKLAERVIDEOS = [
   "titel": "Die fünf Zweige der Sozialversicherung: wer zahlt, wer kassiert?",
   "datum": "2026-11-25",
   "sek": 114.7,
-  "datei": "/_blob/ee00e9f218ae54472896860c5e89e51f",
+  "datei": "/_blob/4b0f399308872661c65dd42ba7510ed0",
   "poster": "videos/erklaer/lf5-zweige.jpg"
  },
  {
@@ -239,7 +239,7 @@ window.ERKLAERVIDEOS = [
   "titel": "Sozialversicherungsbeiträge 2026: Sätze und Grenzen",
   "datum": "2026-11-25",
   "sek": 153.4,
-  "datei": "/_blob/0d5b91a55606807ad099cf1fa9ac074a",
+  "datei": "/_blob/656001b6995001102047e3358f01c935",
   "poster": "videos/erklaer/lf5-beitraege.jpg"
  },
  {
@@ -249,7 +249,7 @@ window.ERKLAERVIDEOS = [
   "titel": "Bewerbung: Rangfolge im Arbeitsrecht und erlaubte Fragen",
   "datum": "2026-11-25",
   "sek": 115.9,
-  "datei": "/_blob/eb22cc46a874747e8b67451c070f0e81",
+  "datei": "/_blob/30d187b764fa8d044b96a48f7c05a10c",
   "poster": "videos/erklaer/sk-bewerbung.jpg"
  },
  {
@@ -259,7 +259,7 @@ window.ERKLAERVIDEOS = [
   "titel": "Arbeitsvertrag: Form, Befristung, Rechte und Pflichten",
   "datum": "2026-11-25",
   "sek": 103.9,
-  "datei": "/_blob/6e8ab29237d8ca01cbd7868c6013652e",
+  "datei": "/_blob/e481007155a42982de0c9ab0f5576bcd",
   "poster": "videos/erklaer/sk-arbeitsvertrag.jpg"
  },
  {
@@ -279,7 +279,7 @@ window.ERKLAERVIDEOS = [
   "titel": "Die Einnahmen-Überschuss-Rechnung: Zufluss, Anlagegüter und Umsatzsteuer",
   "datum": "2026-12-01",
   "sek": 201.9,
-  "datei": "/_blob/c503a7a07e4d10f2f6a0ad8aae106c7f",
+  "datei": "/_blob/9cec733a1df75d66996518fd652cc6cf",
   "poster": "videos/erklaer/lf8-euer.jpg"
  },
  {
@@ -289,7 +289,7 @@ window.ERKLAERVIDEOS = [
   "titel": "Lieferantenkredit und Skonto: Warum 2 % so teuer sind",
   "datum": "2026-12-01",
   "sek": 152.9,
-  "datei": "/_blob/0876d51b28686a2a5b95357509ef4449",
+  "datei": "/_blob/b1e14fa40cbd46cf4303f7cb95091b6e",
   "poster": "videos/erklaer/lf7-lieferantenkredit.jpg"
  },
  {
@@ -299,7 +299,7 @@ window.ERKLAERVIDEOS = [
   "titel": "Gewinnermittlungsarten: EÜR oder Betriebsvermögensvergleich?",
   "datum": "2026-12-01",
   "sek": 166.0,
-  "datei": "/_blob/7305e0eb9ab763c727bdf331da180f90",
+  "datei": "/_blob/6d2a92192998acf14bb6525ca816587b",
   "poster": "videos/erklaer/lf2-gewinnermittlung.jpg"
  }
 ];
