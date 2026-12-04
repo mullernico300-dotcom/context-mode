@@ -1053,6 +1053,61 @@ window.LERN_DATEN = {
      "gruppe": "Beiträge berechnen: Grenzen und Beitragssätze 2026",
      "ref": "§§ 358, 360 SGB III",
      "text": "Die Insolvenzgeldumlage (U3) zahlt nur der Arbeitgeber. 2026 beträgt sie 0,15 % des rentenversicherungspflichtigen Entgelts, auch für Auszubildende."
+    },
+    {
+     "gruppe": "Entgeltabrechnung: Schema, Arbeitgeberanteil und Buchung",
+     "ref": "§ 19 EStG, § 2 LStDV",
+     "text": "Arbeitslohn ist alles, was ein Arbeitnehmer für seine Arbeit bekommt: Gehalt, Zulagen und Sachbezüge. Davon gehen Steuern und Sozialversicherung ab."
+    },
+    {
+     "gruppe": "Entgeltabrechnung: Schema, Arbeitgeberanteil und Buchung",
+     "ref": "§ 14 SGB IV",
+     "text": "Arbeitsentgelt in der Sozialversicherung sind alle laufenden und einmaligen Einnahmen aus der Beschäftigung. Steuerfreie oder beitragsfreie Teile können dazu führen, dass Steuer-Brutto und SV-Brutto verschieden hoch sind."
+    },
+    {
+     "gruppe": "Entgeltabrechnung: Schema, Arbeitgeberanteil und Buchung",
+     "ref": "§§ 38, 38a, 39b EStG",
+     "text": "Der Arbeitgeber behält die Lohnsteuer vom Lohn ein. Ihre Höhe hängt vom Brutto und der Steuerklasse ab. In Steuerklasse III ist sie wegen des Splittingtarifs deutlich niedriger als in Klasse I."
+    },
+    {
+     "gruppe": "Entgeltabrechnung: Schema, Arbeitgeberanteil und Buchung",
+     "ref": "§§ 3, 4 SolzG",
+     "text": "Solidaritätszuschlag fällt erst an, wenn die Lohnsteuer über der Freigrenze liegt. Im Monat waren das 2025 1.662,50 € Lohnsteuer in Steuerklasse I und 3.325 € in Steuerklasse III. Normale Gehälter zahlen deshalb meist keinen Soli."
+    },
+    {
+     "gruppe": "Entgeltabrechnung: Schema, Arbeitgeberanteil und Buchung",
+     "ref": "§ 51a EStG, Kirchensteuergesetz des Landes",
+     "text": "Kirchensteuer zahlen nur Kirchenmitglieder. In Niedersachsen beträgt sie 9 % der Lohnsteuer; der Betrag wird auf volle Cent abgerundet."
+    },
+    {
+     "gruppe": "Entgeltabrechnung: Schema, Arbeitgeberanteil und Buchung",
+     "ref": "§ 108 GewO",
+     "text": "Der Arbeitnehmer bekommt eine Abrechnung in Textform. Sie zeigt Brutto, die einzelnen Abzüge und den Auszahlungsbetrag."
+    },
+    {
+     "gruppe": "Entgeltabrechnung: Schema, Arbeitgeberanteil und Buchung",
+     "ref": "§ 249 SGB V, § 58 SGB XI, § 168 SGB VI, § 346 SGB III",
+     "text": "Der Arbeitgeberanteil ist in KV (inkl. halbem Zusatzbeitrag), RV und AV genauso hoch wie der Arbeitnehmeranteil. In der PV zahlt der Arbeitgeber immer 1,8 % (außer in Sachsen): Den Kinderlosenzuschlag trägt nur der Arbeitnehmer, den Kinderabschlag bekommt nur der Arbeitnehmer."
+    },
+    {
+     "gruppe": "Entgeltabrechnung: Schema, Arbeitgeberanteil und Buchung",
+     "ref": "§ 3 Nr. 62 EStG",
+     "text": "Der gesetzliche Arbeitgeberanteil zur Sozialversicherung ist steuerfrei. Er steht nicht im Brutto, ist aber für den Betrieb zusätzlicher Personalaufwand."
+    },
+    {
+     "gruppe": "Entgeltabrechnung: Schema, Arbeitgeberanteil und Buchung",
+     "ref": "§ 41a EStG",
+     "text": "Lohn- und Kirchensteuer meldet der Arbeitgeber bis zum 10. des Folgemonats an und führt sie ans Finanzamt ab (bei monatlicher Anmeldung)."
+    },
+    {
+     "gruppe": "Entgeltabrechnung: Schema, Arbeitgeberanteil und Buchung",
+     "ref": "§ 4 Abs. 4 EStG",
+     "text": "Bruttogehalt und Arbeitgeberanteil sind Betriebsausgaben. Der gesamte Personalaufwand eines Arbeitnehmers ist also Brutto plus Arbeitgeberanteil."
+    },
+    {
+     "gruppe": "Entgeltabrechnung: Schema, Arbeitgeberanteil und Buchung",
+     "ref": "Verrechnungsmethode (SKR 03 / SKR 04)",
+     "text": "Gebucht wird über Verrechnungskonten: 1. SV-Vorauszahlung: 1759 (3759) an Bank. 2. Gehälter 4120 (6020) an Lohn- und Gehaltsverrechnung 1755 (3790). 3. 1755 an Verbindlichkeiten Lohn- und Kirchensteuer 1741 (3730). 4. 1755 an 1759 (AN-Anteil SV). 5. Gesetzliche soziale Aufwendungen 4130 (6110) an 1759 (AG-Anteil). 6. 1755 an Verbindlichkeiten Lohn und Gehalt 1740 (3720). 7. Netto: 1740 an Bank. 8. Steuern: 1741 an Bank. Am Ende sind 1755, 1759, 1740 und 1741 ausgeglichen."
     }
    ],
    "karten": [
@@ -1095,6 +1150,26 @@ window.LERN_DATEN = {
     {
      "vorne": "Was sind die Umlagen U1, U2 und U3?",
      "hinten": "U1: Entgeltfortzahlung bei Krankheit (nur Betriebe bis 30 Arbeitnehmer). U2: Mutterschaft (alle Arbeitgeber). U3: Insolvenzgeld (0,15 % 2026). Alle zahlt der Arbeitgeber allein."
+    },
+    {
+     "vorne": "Berechnungsschema der Entgeltabrechnung?",
+     "hinten": "Brutto (+ sonstige Bezüge) − Lohnsteuer − Soli − Kirchensteuer − AN-Anteile KV, PV, RV, AV = Netto; +/− sonstige Bezüge und Abzüge = Auszahlungsbetrag."
+    },
+    {
+     "vorne": "Worin unterscheiden sich AN- und AG-Anteil zur Sozialversicherung?",
+     "hinten": "KV (inkl. halbem Zusatzbeitrag), RV und AV gleich hoch. PV: AG immer 1,8 % (außer Sachsen); Kinderlosenzuschlag zahlt nur der AN, den Kinderabschlag bekommt nur der AN."
+    },
+    {
+     "vorne": "Buchungen bei der Verrechnungsmethode (SKR 03)?",
+     "hinten": "1759 an Bank (SV-Vorauszahlung) · 4120 an 1755 (Brutto) · 1755 an 1741 (Steuern) · 1755 an 1759 (AN-Anteil) · 4130 an 1759 (AG-Anteil) · 1755 an 1740 (Netto) · 1740 an Bank · 1741 an Bank."
+    },
+    {
+     "vorne": "Wie hoch ist der Personalaufwand für einen Arbeitnehmer?",
+     "hinten": "Bruttogehalt + Arbeitgeberanteil zur Sozialversicherung (beides Betriebsausgaben, § 4 Abs. 4 EStG). Bei Jessie Mayers: 3.600 € + 761,40 € = 4.361,40 €."
+    },
+    {
+     "vorne": "Fälligkeit SV-Beiträge und Lohnsteuer?",
+     "hinten": "SV: drittletzter Bankarbeitstag des Beschäftigungsmonats (§ 23 SGB IV). Lohn- und Kirchensteuer: Anmeldung und Zahlung bis zum 10. des Folgemonats (§ 41a EStG)."
     }
    ],
    "quiz": [
@@ -1289,6 +1364,90 @@ window.LERN_DATEN = {
      "richtig": 0,
      "stufe": 3,
      "erklaerung": "Die Umlagen U1 bis U3 trägt der Arbeitgeber allein, §§ 358, 360 SGB III."
+    },
+    {
+     "frage": "Was kommt im Berechnungsschema direkt nach dem Abzug von Steuern und Sozialversicherung?",
+     "antworten": [
+      "Das Nettoentgelt",
+      "Der Auszahlungsbetrag",
+      "Das sozialversicherungspflichtige Brutto",
+      "Der Arbeitgeberanteil"
+     ],
+     "richtig": 0,
+     "stufe": 1,
+     "erklaerung": "Brutto − Steuern − AN-Anteile SV = Nettoentgelt. Erst danach kommen sonstige Abzüge wie VWL oder Vorschuss, dann der Auszahlungsbetrag."
+    },
+    {
+     "frage": "Jessie (23, kinderlos) verdient 3.600 € brutto. Wie hoch ist ihr Arbeitnehmeranteil zur Pflegeversicherung?",
+     "antworten": [
+      "64,80 €",
+      "55,80 €",
+      "86,40 €",
+      "108,00 €"
+     ],
+     "richtig": 2,
+     "stufe": 2,
+     "erklaerung": "1,8 % + 0,6 % Kinderlosenzuschlag = 2,4 %; 3.600 € × 2,4 % = 86,40 €. Den Zuschlag zahlt sie allein (§ 58 Abs. 1 SGB XI)."
+    },
+    {
+     "frage": "Wie hoch ist der Arbeitgeberanteil zur Pflegeversicherung bei 3.600 € Brutto für eine kinderlose 23-Jährige (nicht in Sachsen)?",
+     "antworten": [
+      "86,40 €",
+      "64,80 €",
+      "43,20 €",
+      "75,60 €"
+     ],
+     "richtig": 1,
+     "stufe": 2,
+     "erklaerung": "Der Arbeitgeber zahlt immer 1,8 %: 3.600 € × 1,8 % = 64,80 €. Der Zuschlag von 0,6 % betrifft nur den Arbeitnehmer."
+    },
+    {
+     "frage": "Marcello hat zwei Kinder (15 und 18). Welcher PV-Satz gilt für seinen Arbeitnehmeranteil?",
+     "antworten": [
+      "1,8 %",
+      "1,30 %",
+      "1,55 %",
+      "2,4 %"
+     ],
+     "richtig": 2,
+     "stufe": 2,
+     "erklaerung": "Ab dem zweiten Kind unter 25 sinkt der AN-Anteil um 0,25 Prozentpunkte je Kind: 1,8 % − 0,25 % = 1,55 % (§ 55 Abs. 3 SGB XI)."
+    },
+    {
+     "frage": "Wie wird der Arbeitgeberanteil zur Sozialversicherung gebucht (SKR 03)?",
+     "antworten": [
+      "Gehälter 4120 an Lohn- und Gehaltsverrechnung 1755",
+      "Lohn- und Gehaltsverrechnung 1755 an Voraussichtliche Beitragsschuld SV 1759",
+      "Voraussichtliche Beitragsschuld SV 1759 an Bank 1200",
+      "Gesetzliche soziale Aufwendungen 4130 an Voraussichtliche Beitragsschuld SV 1759"
+     ],
+     "richtig": 3,
+     "stufe": 2,
+     "erklaerung": "Der AG-Anteil ist zusätzlicher Aufwand: 4130 (6110) an 1759 (3759). 1755 an 1759 ist dagegen der Arbeitnehmeranteil."
+    },
+    {
+     "frage": "Wann muss der Arbeitgeber die SV-Beiträge für November 2025 spätestens zahlen?",
+     "antworten": [
+      "Am 10.12.2025",
+      "Am 15.12.2025",
+      "Am 30.11.2025",
+      "Am 26.11.2025, dem drittletzten Bankarbeitstag"
+     ],
+     "richtig": 3,
+     "stufe": 2,
+     "erklaerung": "SV-Beiträge sind am drittletzten Bankarbeitstag des Beschäftigungsmonats fällig (§ 23 Abs. 1 SGB IV). Die Lohnsteuer folgt bis zum 10. des Folgemonats (§ 41a EStG)."
+    },
+    {
+     "frage": "Ist der gesetzliche Arbeitgeberanteil zur Sozialversicherung beim Arbeitnehmer steuerpflichtig?",
+     "antworten": [
+      "Ja, er gehört zum Arbeitslohn",
+      "Nur der Anteil zur Rentenversicherung",
+      "Nur über der Beitragsbemessungsgrenze",
+      "Nein, er ist steuerfrei nach § 3 Nr. 62 EStG"
+     ],
+     "richtig": 3,
+     "stufe": 2,
+     "erklaerung": "Der gesetzliche AG-Anteil ist steuerfrei (§ 3 Nr. 62 EStG). Für den Betrieb ist er trotzdem Betriebsausgabe."
     }
    ],
    "raetsel": [],
@@ -1328,6 +1487,58 @@ window.LERN_DATEN = {
      "pruefung": "hoch",
      "pruefungText": "Entgeltabrechnung ist Teil des Abschlussprüfungsbereichs „Finanzbuchhaltungen, Entgeltabrechnungen und Jahresabschlüsse“ (§ 15 StFachAngAusbV). Typisch: Beiträge mit BBG berechnen, AN- und AG-Anteil trennen und die Abrechnung buchen. Die Werte des Prüfungsjahres stehen meist im Aufgabentext.",
      "quelle": "Lernregister"
+    },
+    "Entgeltabrechnung: Schema, Arbeitgeberanteil und Buchung": {
+     "ueberblick": "Die Entgeltabrechnung führt vom Brutto zum Auszahlungsbetrag: Brutto minus Lohnsteuer, Soli und Kirchensteuer minus Arbeitnehmeranteile zur KV, PV, RV und AV ergibt das Netto; danach kommen sonstige Abzüge wie VWL oder Vorschuss. Den Arbeitgeberanteil zahlt der Betrieb zusätzlich, er ist steuerfrei und Personalaufwand. Gebucht wird meist mit der Verrechnungsmethode über das Konto Lohn- und Gehaltsverrechnung.",
+     "achten": [
+      "1. Erst die Steuern abziehen (Lohnsteuer, Soli nur über der Freigrenze, Kirchensteuer nur für Mitglieder).",
+      "2. SV-Zweige einzeln rechnen und auf Cent runden: KV 7,3 % + halber Zusatzbeitrag, PV nach Alter und Kinderzahl, RV 9,3 %, AV 1,3 %.",
+      "3. Beitragsbemessungsgrenzen prüfen, bevor du rechnest.",
+      "4. Arbeitgeberanteil getrennt rechnen: in der PV immer 1,8 % (außer Sachsen).",
+      "5. Buchen: Vorauszahlung SV (1759 an Bank), Brutto an 1755, Steuern und AN-Anteil aus 1755 heraus, AG-Anteil 4130 an 1759, Netto über 1740 an Bank, Steuern über 1741 an Bank."
+     ],
+     "fallen": [
+      "Kinderlosenzuschlag und Kinderabschlag gelten nur für den Arbeitnehmer; der AG-Anteil zur PV bleibt 1,8 %.",
+      "Der Kinderlosenzuschlag gilt erst nach Vollendung des 23. Lebensjahres; der Kinderabschlag nur für Kinder unter 25 und erst ab dem zweiten Kind.",
+      "Der AG-Anteil steht nicht im Brutto und nicht auf der Abrechnung als Abzug – er ist zusätzlicher Aufwand (4130/6110).",
+      "Die SV-Beiträge sind schon am drittletzten Bankarbeitstag des laufenden Monats fällig, die Lohnsteuer erst am 10. des Folgemonats.",
+      "Die Aufgabe rechnet mit Werten 2025 (BBG KV/PV 5.512,50 €, RV/AV 8.050 €). Für 2026 gelten 5.812,50 € und 8.450 €; die Beitragssätze sind gleich."
+     ],
+     "pruefung": "hoch",
+     "pruefungText": "Entgeltabrechnung mit Buchung ist ein Standardteil der Abschlussprüfung im Bereich „Finanzbuchhaltungen, Entgeltabrechnungen und Jahresabschlüsse“ (§ 15 StFachAngAusbV): Netto berechnen, AG-Anteil ermitteln und die Buchungssätze bilden.",
+     "quelle": "Unterlagen (Lösung Entgeltabrechnung Lernjob 1 bis 3)",
+     "loesungen": [
+      {
+       "titel": "Lernjob 1 a): Berechnungsschema der Entgeltabrechnung",
+       "aufgabe": "Notieren Sie das Berechnungsschema für Entgeltabrechnungen (nur die Begriffe in der richtigen Reihenfolge).",
+       "loesung": "- Bruttogehalt / Bruttolohn\n- + sonstige Bezüge (Zulagen, Sachbezüge, VWL-Zuschuss des Arbeitgebers)\n- = steuer- und sozialversicherungspflichtiges Brutto\n- − Lohnsteuer, − Solidaritätszuschlag, − Kirchensteuer\n- − Kranken-, Pflege-, Renten- und Arbeitslosenversicherung (Arbeitnehmeranteile)\n- = Nettoentgelt\n- +/− sonstige Bezüge und Abzüge (VWL-Sparrate, Vorschuss, Sachbezüge)\n- = Auszahlungsbetrag",
+       "hinweis": "Bereits erhaltene Sachbezüge stehen im Brutto und werden beim Auszahlungsbetrag wieder abgezogen."
+      },
+      {
+       "titel": "Lernjob 1 b): Entgeltabrechnung Jessie Mayers (November 2025)",
+       "aufgabe": "Jessie Mayers, 23 Jahre, ledig, keine Kinder. Brutto 3.600 €, Lohnsteuer 428,75 €, Kirchensteuer 38,58 €, Zusatzbeitrag 2,9 %. Erstellen Sie die Entgeltabrechnung.",
+       "loesung": "- Brutto 3.600,00 €\n- − Lohnsteuer 428,75 €, − Soli 0,00 € (unter der Freigrenze), − Kirchensteuer 38,58 € = Steuern 467,33 €\n- − KV 3.600 € × 8,75 % = 315,00 €\n- − PV 3.600 € × 2,4 % (1,8 % + 0,6 % Kinderlosenzuschlag) = 86,40 €\n- − RV 3.600 € × 9,3 % = 334,80 €\n- − AV 3.600 € × 1,3 % = 46,80 €\n- = SV gesamt 783,00 €\n- **Netto = Auszahlung 2.349,67 €**",
+       "hinweis": "Jessie hat das 23. Lebensjahr vollendet und ist kinderlos, deshalb zahlt sie den PV-Zuschlag. Die Bemessungsgrenzen 2025 (KV/PV 5.512,50 €, RV/AV 8.050 €) sind nicht erreicht."
+      },
+      {
+       "titel": "Lernjob 1 b): Entgeltabrechnung Marcello Ricoh (November 2025)",
+       "aufgabe": "Marcello Ricoh, 40 Jahre, verheiratet, Steuerklasse III, zwei Kinder (15 und 18). Brutto 4.000 €, Lohnsteuer 210 €, keine Kirchensteuer, Zusatzbeitrag 2,9 %. Erstellen Sie die Entgeltabrechnung.",
+       "loesung": "- Brutto 4.000,00 €\n- − Lohnsteuer 210,00 €, Soli und Kirchensteuer 0,00 €\n- − KV 4.000 € × 8,75 % = 350,00 €\n- − PV 4.000 € × 1,55 % (1,8 % − 0,25 % für das zweite Kind) = 62,00 €\n- − RV 4.000 € × 9,3 % = 372,00 €\n- − AV 4.000 € × 1,3 % = 52,00 €\n- = SV gesamt 836,00 €\n- **Netto = Auszahlung 2.954,00 €**",
+       "hinweis": "Beide Kinder sind unter 25, also gilt ab dem zweiten Kind der Abschlag von 0,25 Prozentpunkten. Die Lohnsteuer ist trotz höherem Brutto niedriger, weil Klasse III den Splittingtarif berücksichtigt."
+      },
+      {
+       "titel": "Lernjob 2: Arbeitgeberanteil zur Sozialversicherung",
+       "aufgabe": "Berechnen Sie den Arbeitgeberanteil für Jessie Mayers und Marcello Ricoh und den Arbeitgeberanteil gesamt.",
+       "loesung": "- Mayers: KV 315,00 € + PV 3.600 € × 1,8 % = 64,80 € + RV 334,80 € + AV 46,80 € = **761,40 €**\n- Ricoh: KV 350,00 € + PV 4.000 € × 1,8 % = 72,00 € + RV 372,00 € + AV 52,00 € = **846,00 €**\n- Gesamt: 761,40 € + 846,00 € = **1.607,40 €**",
+       "hinweis": "Der AG-Anteil weicht nur in der PV vom AN-Anteil ab: Zuschlag und Kinderabschlag betreffen allein den Arbeitnehmer. Umlagen (U1, U2, U3) waren nicht gefragt."
+      },
+      {
+       "titel": "Lernjob 3: Buchungen Jessie Mayers (Verrechnungsmethode)",
+       "aufgabe": "Buchen Sie die Entgeltabrechnung von Jessie Mayers mit der Verrechnungsmethode einschließlich der Zahlungen (SKR 03, in Klammern SKR 04).",
+       "loesung": "- 1. bis 26.11.: Voraussichtliche Beitragsschuld SV 1759 (3759) an Bank 1200 (1800) 1.544,40 €\n- 2. Gehälter 4120 (6020) an Lohn- und Gehaltsverrechnung 1755 (3790) 3.600,00 €\n- 3. 1755 (3790) an Verbindlichkeiten Lohn- und Kirchensteuer 1741 (3730) 467,33 €\n- 4. 1755 (3790) an 1759 (3759) 783,00 € (AN-Anteil)\n- 5. Gesetzliche soziale Aufwendungen 4130 (6110) an 1759 (3759) 761,40 € (AG-Anteil)\n- 6. 1755 (3790) an Verbindlichkeiten Lohn und Gehalt 1740 (3720) 2.349,67 €\n- 7. 1740 (3720) an Bank 2.349,67 €\n- 8. bis 10.12.: 1741 (3730) an Bank 467,33 €",
+       "hinweis": "Für Marcello Ricoh genauso: Vorauszahlung 1.682,00 €, Steuern 210,00 €, AN-Anteil 836,00 €, AG-Anteil 846,00 €, Netto 2.954,00 €. Kontrolle: Aufwand = Brutto + AG-Anteil; 1755, 1759, 1740 und 1741 sind am Ende ausgeglichen. Der 26.11.2025 war der drittletzte Bankarbeitstag im November."
+      }
+     ]
     }
    }
   },
@@ -1384,6 +1595,30 @@ window.LERN_DATEN = {
     {
      "vorne": "Abgabepflicht und Fristen",
      "hinten": "Pflicht z. B. bei mehr als 410 € Nebeneinkünften oder Lohnersatz, Steuerklasse VI, III/V (§ 46 EStG). Frist ohne Berater 31. Juli des Folgejahres, mit Berater Ende Februar des übernächsten Jahres (§ 149 AO). Freiwillig: vier Jahre Zeit."
+    },
+    {
+     "vorne": "Drittland nach § 1 Abs. 2a UStG?",
+     "hinten": "Alles, was nicht zum Gemeinschaftsgebiet gehört. Das Gemeinschaftsgebiet sind Inland und übrige EU-Staaten. Norwegen ist Drittland, auch wenn es zum EWR gehört."
+    },
+    {
+     "vorne": "Ausfuhrlieferung: Wer befördert?",
+     "hinten": "Nr. 1: Der Unternehmer befördert oder versendet selbst in das Drittland (§ 6 Abs. 1 S. 1 Nr. 1 UStG). Nr. 2: Der Abnehmer tut es, und er ist ausländischer Unternehmer (§ 6 Abs. 1 S. 1 Nr. 2, Abs. 2 S. 1 Nr. 1 UStG)."
+    },
+    {
+     "vorne": "Steuerfrei? Welche Vorschrift?",
+     "hinten": "§ 4 Nr. 1 Buchst. a UStG. Die Lieferung ist steuerbar, aber steuerfrei. Die Einfuhr wird im Bestimmungsland besteuert."
+    },
+    {
+     "vorne": "Welcher Nachweis für die Ausfuhrlieferung?",
+     "hinten": "Belegnachweis: Ausgangsvermerk der Zollbehörde (§ 6 Abs. 4 UStG, §§ 8–11 UStDV). Buchnachweis: § 13 UStDV. Eine Aktennotiz reicht nicht."
+    },
+    {
+     "vorne": "Vorsteuer aus Eingangsrechnungen bei Ausfuhr?",
+     "hinten": "Voll abziehbar. § 15 Abs. 3 Nr. 1 Buchst. a UStG hebt den Ausschluss nach § 15 Abs. 2 S. 1 Nr. 1 UStG für § 4 Nr. 1 bis 7 UStG auf."
+    },
+    {
+     "vorne": "Ohne Ausgangsvermerk: was passiert?",
+     "hinten": "Die Steuerbefreiung wird grundsätzlich versagt, die Lieferung ist mit 19 % steuerpflichtig (§ 6 Abs. 4 UStG). Nur wenn objektiv feststeht, dass die Voraussetzungen erfüllt sind, kann die Befreiung ausnahmsweise bleiben."
     }
    ],
    "quiz": [
@@ -1566,6 +1801,90 @@ window.LERN_DATEN = {
      "richtig": 3,
      "stufe": 2,
      "erklaerung": "Pflichtveranlagung bei Nebeneinkünften oder Lohnersatzleistungen über 410 €, § 46 Abs. 2 Nr. 1 EStG. Bis 820 € hilft der Härteausgleich."
+    },
+    {
+     "frage": "Schneider aus Hamburg liefert mit eigenem Fahrzeug an die Harkon AS in Oslo. Wo liegt nach § 3 Abs. 6 UStG der Ort der Lieferung?",
+     "antworten": [
+      "Oslo, dort endet die Beförderung",
+      "Hamburg, dort beginnt die Beförderung",
+      "Norwegen, weil der Abnehmer dort ansässig ist",
+      "Hamburg, weil der Kunde dort bestellt hat"
+     ],
+     "richtig": 1,
+     "stufe": 2,
+     "erklaerung": "§ 3 Abs. 6 S. 1 UStG: Befördert der Lieferer selbst, liegt der Ort dort, wo die Beförderung beginnt. Das ist Hamburg."
+    },
+    {
+     "frage": "Gehört Norwegen zum umsatzsteuerlichen Gemeinschaftsgebiet?",
+     "antworten": [
+      "Ja, weil Norwegen zum EWR gehört",
+      "Nein, Norwegen ist ein Drittland, weil es kein EU-Staat ist",
+      "Ja, weil Norwegen zum Schengen-Raum gehört",
+      "Nein, nur Helgoland und Büsingen sind Drittland"
+     ],
+     "richtig": 1,
+     "stufe": 1,
+     "erklaerung": "§ 1 Abs. 2a S. 1 und 3 UStG: Zum Gemeinschaftsgebiet gehören Inland und übrige EU-Staaten. Der EWR zählt dafür nicht."
+    },
+    {
+     "frage": "Schneider befördert eine Lieferung mit eigenem Fahrzeug nach Oslo. Welche Befreiung greift?",
+     "antworten": [
+      "Innergemeinschaftliche Lieferung nach § 6a UStG",
+      "Ermäßigter Steuersatz nach § 12 Abs. 2 UStG",
+      "Ausfuhrlieferung nach § 4 Nr. 1 Buchst. a i. V. m. § 6 Abs. 1 S. 1 Nr. 1 UStG",
+      "Keine Befreiung, weil der Abnehmer ein Unternehmer ist"
+     ],
+     "richtig": 2,
+     "stufe": 2,
+     "erklaerung": "§ 6 Abs. 1 S. 1 Nr. 1 UStG: Befördert der Unternehmer selbst in ein Drittland, ist es eine Ausfuhrlieferung. Sie ist nach § 4 Nr. 1 Buchst. a UStG steuerfrei."
+    },
+    {
+     "frage": "Harkon AS holt die Ware in Hamburg mit eigener Luftfracht ab. Welcher Nachweis ist für die Steuerfreiheit zentral?",
+     "antworten": [
+      "Eine Aktennotiz, dass die Ware nach Norwegen gelangt ist",
+      "Eine Bestätigung der Hausbank des Abnehmers",
+      "Der Vermerk „Steuerfrei“ auf der Rechnung allein",
+      "Der Ausgangsvermerk der Zollbehörde als Belegnachweis"
+     ],
+     "richtig": 3,
+     "stufe": 2,
+     "erklaerung": "§ 6 Abs. 4 UStG, §§ 8–11 UStDV: Der Belegnachweis ist der Ausgangsvermerk der Zollbehörde. Eine Aktennotiz reicht nicht."
+    },
+    {
+     "frage": "Schneider stellt Harkon AS 10.000 € netto in Rechnung und weist 19 % USt aus, obwohl die Lieferung steuerfrei ist. Wie viel USt schuldet er dem Finanzamt bis zur Berichtigung?",
+     "antworten": [
+      "0 €, weil der Kunde im Ausland sitzt",
+      "950 €, weil die Hälfte steuerfrei ist",
+      "1.900 €, nach § 14c Abs. 1 UStG",
+      "2.000 €, weil 20 % USt gelten"
+     ],
+     "richtig": 2,
+     "stufe": 3,
+     "erklaerung": "§ 14c Abs. 1 UStG: Wer unrichtig USt ausweist, schuldet sie. 19 % von 10.000 € sind 1.900 €."
+    },
+    {
+     "frage": "Welche Vorsteuer darf Schneider aus Eingangsrechnungen für Ersatzteile abziehen, die er für die steuerfreie Ausfuhr einkauft?",
+     "antworten": [
+      "Die volle Vorsteuer, weil der Ausschluss für steuerfreie Umsätze nach § 4 Nr. 1 bis 7 UStG nicht greift",
+      "Keine, weil die Ausfuhr steuerfrei ist",
+      "Nur die Hälfte der Vorsteuer",
+      "Nur, wenn der Abnehmer ein Privatmann ist"
+     ],
+     "richtig": 0,
+     "stufe": 2,
+     "erklaerung": "§ 15 Abs. 3 Nr. 1 Buchst. a UStG: Der Ausschluss nach § 15 Abs. 2 UStG gilt nicht für Umsätze nach § 4 Nr. 1 bis 7 UStG."
+    },
+    {
+     "frage": "Welcher Hinweis gehört bei einer steuerfreien Ausfuhrlieferung in die Rechnung?",
+     "antworten": [
+      "Der Satz „Steuerschuldnerschaft des Leistungsempfängers“",
+      "Die Angabe „Kleinunternehmer nach § 19 UStG“",
+      "Die Angabe von 7 % USt",
+      "Ein Hinweis auf die Steuerbefreiung, z. B. „Steuerfreie Ausfuhrlieferung gemäß § 4 Nr. 1 Buchst. a i. V. m. § 6 UStG“"
+     ],
+     "richtig": 3,
+     "stufe": 1,
+     "erklaerung": "§ 14 Abs. 4 S. 1 Nr. 8 UStG: Die Rechnung muss auf die Steuerbefreiung hinweisen. Die übrigen Pflichtangaben gelten weiter."
     }
    ],
    "raetsel": [],
@@ -1784,6 +2103,66 @@ window.LERN_DATEN = {
      "gruppe": "Ehepaare, Pflicht zur Steuererklärung und Fristen",
      "ref": "§ 169, § 170 AO",
      "text": "Nach vier Jahren darf das Finanzamt die Steuer nicht mehr festsetzen (Festsetzungsfrist). Die Frist beginnt am Ende des Jahres, in dem die Steuer entstanden ist."
+    },
+    {
+     "gruppe": "Ausfuhrlieferung in ein Drittland (Fall Schneider)",
+     "ref": "§ 1 Abs. 1 Nr. 1 UStG",
+     "text": "Die Lieferung im Inland gegen Entgelt ist steuerbar. Schneider verkauft Ersatzteile an Harkon AS in Oslo, also ist das ein steuerbarer Umsatz. Steuerbar heißt aber nur, dass das UStG gilt; ob Steuer anfällt, wird danach geprüft."
+    },
+    {
+     "gruppe": "Ausfuhrlieferung in ein Drittland (Fall Schneider)",
+     "ref": "§ 1 Abs. 2a UStG",
+     "text": "Zum Gemeinschaftsgebiet gehören das Inland und die übrigen EU-Staaten. Alles andere ist Drittland. Norwegen liegt im EWR, ist aber kein EU-Staat, also ist es Drittland."
+    },
+    {
+     "gruppe": "Ausfuhrlieferung in ein Drittland (Fall Schneider)",
+     "ref": "§ 3 Abs. 6 S. 1 und 3 UStG",
+     "text": "Der Ort der Lieferung liegt dort, wo die Beförderung beginnt. Bei Schneider ist das Hamburg. Das gilt auch, wenn der Abnehmer die Ware abholt oder die Versendung beauftragt."
+    },
+    {
+     "gruppe": "Ausfuhrlieferung in ein Drittland (Fall Schneider)",
+     "ref": "§ 6 Abs. 1 S. 1 Nr. 1 UStG",
+     "text": "Befördert der Unternehmer die Ware selbst in das Drittland, ist es eine Ausfuhrlieferung. Beispiel: Schneider fährt die Ersatzteile mit dem eigenen Fahrzeug nach Oslo."
+    },
+    {
+     "gruppe": "Ausfuhrlieferung in ein Drittland (Fall Schneider)",
+     "ref": "§ 6 Abs. 1 S. 1 Nr. 2 und Abs. 2 S. 1 Nr. 1 UStG",
+     "text": "Ist der Abnehmer selbst für die Beförderung zuständig, ist es auch eine Ausfuhrlieferung. Dann muss der Abnehmer aber ein ausländischer Unternehmer sein. Beispiel: Die Harkon AS holt die Ware per Luftfracht in Hamburg ab."
+    },
+    {
+     "gruppe": "Ausfuhrlieferung in ein Drittland (Fall Schneider)",
+     "ref": "§ 4 Nr. 1 Buchst. a UStG",
+     "text": "Ausfuhrlieferungen sind steuerfrei. Die Lieferung ist also steuerbar, aber nicht steuerpflichtig. Die Einfuhr wird dann im Bestimmungsland Norwegen besteuert."
+    },
+    {
+     "gruppe": "Ausfuhrlieferung in ein Drittland (Fall Schneider)",
+     "ref": "§ 6 Abs. 3a UStG",
+     "text": "Die Sonderregel für Waren im persönlichen Reisegepäck gilt nur für Nicht-Unternehmer. Herr Harkon kauft für sein Unternehmen, daher gelten die Mindestgrenze und die Frist von 3 Monaten nicht."
+    },
+    {
+     "gruppe": "Ausfuhrlieferung in ein Drittland (Fall Schneider)",
+     "ref": "§ 6 Abs. 4 UStG; §§ 8–11 UStDV",
+     "text": "Schneider muss die Ausfuhr nachweisen. Der Belegnachweis ist in der Regel der elektronische Ausgangsvermerk der Zollbehörde. Eine selbst geschriebene Aktennotiz reicht nicht."
+    },
+    {
+     "gruppe": "Ausfuhrlieferung in ein Drittland (Fall Schneider)",
+     "ref": "§ 13 UStDV",
+     "text": "Zusätzlich braucht Schneider den Buchnachweis in der Buchführung. Dazu gehören Menge und Art der Ware, Name und Anschrift des Abnehmers, Tag der Lieferung und das Entgelt. Beispiel: Ersatzteile für 10.000 € netto an Harkon AS."
+    },
+    {
+     "gruppe": "Ausfuhrlieferung in ein Drittland (Fall Schneider)",
+     "ref": "§ 14 Abs. 2 S. 1 Nr. 2 und Abs. 4 S. 1 Nr. 8 UStG",
+     "text": "Schneider muss eine Rechnung stellen, weil er an ein anderes Unternehmen liefert. Die Rechnung weist keine USt aus, sondern enthält einen Hinweis auf die Steuerbefreiung. Beispiel: „Steuerfreie Ausfuhrlieferung gemäß § 4 Nr. 1 Buchst. a i. V. m. § 6 UStG“."
+    },
+    {
+     "gruppe": "Ausfuhrlieferung in ein Drittland (Fall Schneider)",
+     "ref": "§ 14c Abs. 1 UStG",
+     "text": "Wer trotzdem USt ausweist, schuldet sie dem Finanzamt, bis die Rechnung berichtigt ist. Beispiel: 19 % von 10.000 € sind 1.900 €. Harkon AS kann daraus keine Vorsteuer ziehen."
+    },
+    {
+     "gruppe": "Ausfuhrlieferung in ein Drittland (Fall Schneider)",
+     "ref": "§ 15 Abs. 2 S. 1 Nr. 1 und Abs. 3 Nr. 1 Buchst. a UStG",
+     "text": "Schneider darf die Vorsteuer aus Eingangsrechnungen für Ersatzteile voll abziehen. Der Ausschluss für Waren, die für steuerfreie Umsätze genutzt werden, gilt hier nicht. Grund: Die Ausfuhrlieferung fällt unter § 4 Nr. 1 bis 7 UStG."
     }
    ],
    "registerId": "iq1aemufhjk50450ky6x",
@@ -1858,6 +2237,25 @@ window.LERN_DATEN = {
      "pruefung": "hoch",
      "pruefungText": "Veranlagungsart, Tarif und Erklärungspflicht gehören in jeden Veranlagungsfall; Westfalen-Lippe Sommer 2026: „Veranlagung von Eheleuten“ und „Steuererklärungspflicht“ als eigene Teilaufgaben.",
      "quelle": "Lernregister"
+    },
+    "Ausfuhrlieferung in ein Drittland (Fall Schneider)": {
+     "ueberblick": "Verkauft ein deutscher Unternehmer an einen ausländischen Unternehmer in ein Drittland, ist die Lieferung steuerbar, aber steuerfrei. Die Steuerfreiheit hängt davon ab, dass die Ausfuhr nachweisbar ist. Dafür wird das Prüfschema in drei Schritten angewendet.",
+     "achten": [
+      "1. Steuerbar? § 1 Abs. 1 Nr. 1 UStG, der Ort nach § 3 Abs. 6 UStG (Beginn der Beförderung).",
+      "2. Wohin? Übriges Gemeinschaftsgebiet (EU) oder Drittland (§ 1 Abs. 2a UStG). Norwegen ist Drittland.",
+      "3. Steuerfrei? Ausfuhrlieferung nach § 6 UStG, steuerfrei nach § 4 Nr. 1 Buchst. a UStG, mit Nachweis nach § 6 Abs. 4 UStG.",
+      "Beim Abholfall durch den Abnehmer den Ausgangsvermerk der Zollbehörde sichern. Ohne ihn trägt Schneider die 19 % USt."
+     ],
+     "fallen": [
+      "Eine selbst geschriebene Aktennotiz ersetzt den Ausfuhrnachweis nicht. Nötig sind Ausgangsvermerk der Zollbehörde und Buchnachweis.",
+      "Norwegen gehört zum EWR, aber nicht zur EU. Deshalb ist es Drittland und nicht „übriges Gemeinschaftsgebiet“.",
+      "Ohne Nachweis gilt die Lieferung als steuerpflichtig, mit 19 % USt.",
+      "Wer trotz Steuerfreiheit USt in der Rechnung ausweist, schuldet sie dem Finanzamt (§ 14c Abs. 1 UStG).",
+      "Die Reisegepäck-Regel (§ 6 Abs. 3a UStG) gilt nicht für Unternehmer wie Herrn Harkon."
+     ],
+     "pruefung": "hoch",
+     "pruefungText": "Auslandsumsätze mit Prüfschema, Ort der Lieferung und Nachweis sind typische Klausuraufgaben in LF 6.",
+     "quelle": "Unterlagen"
     }
    }
   },
@@ -2018,211 +2416,401 @@ window.LERN_DATEN = {
      "gruppe": "Lieferantenkredit und Skonto",
      "ref": "§ 17 Abs. 1 UStG",
      "text": "Kommt Umsatzsteuer dazu (19 %), mindert der Skonto auch die Vorsteuer. Beispiel: Brutto 5.950 €, Skonto brutto 119 €, Zahlung 5.831 €, Zinsen 32,39 €. Die Vorsteuer sinkt um 19 €, der Vorteil beträgt 100 – 32,39 = 67,61 €."
+    },
+    {
+     "gruppe": "Kreditprüfung und Kreditsicherheiten",
+     "ref": "§ 765 ff. BGB",
+     "text": "Bei der Bürgschaft verspricht ein Bürge der Bank, für die Schuld des Kreditnehmers einzustehen, wenn dieser nicht zahlt. Sie ist eine Personalsicherheit: Ein Mensch haftet zusätzlich. Wie viel sie wert ist, hängt davon ab, ob der Bürge selbst zahlen kann."
+    },
+    {
+     "gruppe": "Kreditprüfung und Kreditsicherheiten",
+     "ref": "§ 766 BGB",
+     "text": "Die Bürgschaftserklärung braucht Schriftform; die elektronische Form ist ausgeschlossen. So soll der Bürge vor übereilten Zusagen geschützt werden."
+    },
+    {
+     "gruppe": "Kreditprüfung und Kreditsicherheiten",
+     "ref": "§ 349, § 350 HGB",
+     "text": "Ist der Bürge Kaufmann und bürgt er im Rahmen seines Handelsgeschäfts, braucht die Bürgschaft keine Form. Sie ist dann immer selbstschuldnerisch."
+    },
+    {
+     "gruppe": "Kreditprüfung und Kreditsicherheiten",
+     "ref": "§ 771, § 773 BGB",
+     "text": "Der Ausfallbürge darf die Zahlung verweigern, bis die Bank erfolglos beim Kreditnehmer vollstreckt hat (Einrede der Vorausklage). Der selbstschuldnerische Bürge zahlt sofort, wenn der Kreditnehmer nicht zahlt. Banken verlangen fast immer die selbstschuldnerische Bürgschaft."
+    },
+    {
+     "gruppe": "Kreditprüfung und Kreditsicherheiten",
+     "ref": "§ 774 BGB",
+     "text": "Zahlt der Bürge, geht die Forderung der Bank gegen den Kreditnehmer auf ihn über. Er kann sich das Geld dann vom Kreditnehmer zurückholen."
+    },
+    {
+     "gruppe": "Kreditprüfung und Kreditsicherheiten",
+     "ref": "§ 767 BGB",
+     "text": "Die Bürgschaft hängt von der Hauptschuld ab (Akzessorietät). Ist der Kredit getilgt, erlischt auch die Bürgschaft."
+    },
+    {
+     "gruppe": "Kreditprüfung und Kreditsicherheiten",
+     "ref": "§ 398 BGB",
+     "text": "Bei der Zession tritt der Kreditnehmer eine Forderung an die Bank ab. Die Bank wird neue Gläubigerin, und der Kunde, der zahlen muss, braucht nicht zuzustimmen. Eine Form ist gesetzlich nicht vorgeschrieben; Banken verlangen meist Schriftform."
+    },
+    {
+     "gruppe": "Kreditprüfung und Kreditsicherheiten",
+     "ref": "Globalzession und Mantelzession",
+     "text": "Bei der Globalzession gehen alle gegenwärtigen und künftigen Forderungen gegen eine Kundengruppe sofort auf die Bank über. Bei der Mantelzession reicht der Kunde Listen ein; erst dann gehen die Forderungen über. Die Globalzession ist für die Bank sicherer und einfacher zu verwalten."
+    },
+    {
+     "gruppe": "Kreditprüfung und Kreditsicherheiten",
+     "ref": "§ 407 BGB",
+     "text": "Bei der stillen Zession erfährt der Drittschuldner nichts und zahlt an den Kreditnehmer. Bei der offenen Zession wird er informiert und zahlt nur noch an die Bank. Die meisten Zessionen sind still; offen werden sie oft erst bei Problemen."
+    },
+    {
+     "gruppe": "Kreditprüfung und Kreditsicherheiten",
+     "ref": "§ 929, § 930 BGB",
+     "text": "Bei der Sicherungsübereignung wird die Bank Eigentümerin, der Kreditnehmer bleibt Besitzer. Die Übergabe wird durch ein Besitzkonstitut ersetzt (§ 930 BGB). So kann der Kreditnehmer z. B. einen LKW oder eine Maschine weiter nutzen."
+    },
+    {
+     "gruppe": "Kreditprüfung und Kreditsicherheiten",
+     "ref": "§ 932 BGB, § 51 Nr. 1 InsO",
+     "text": "Gefahr: Verkauft der Kreditnehmer die Sache an einen gutgläubigen Dritten, kann dieser Eigentum erwerben (§ 932 BGB). Schutz für die Bank: Fahrzeugbrief einbehalten, Sache kennzeichnen und Versicherung abtreten lassen. Im Insolvenzfall hat die Bank ein Recht auf abgesonderte Befriedigung (§ 51 Nr. 1 InsO)."
+    },
+    {
+     "gruppe": "Kreditprüfung und Kreditsicherheiten",
+     "ref": "§ 1205, § 1228 BGB",
+     "text": "Beim Lombardkredit werden Wertpapiere verpfändet (Faustpfand). Der Kreditnehmer bleibt Eigentümer, die Bank wird Besitzerin. Zahlt der Kreditnehmer nicht, darf die Bank die Papiere verkaufen."
+    },
+    {
+     "gruppe": "Kreditprüfung und Kreditsicherheiten",
+     "ref": "§ 1113 BGB, § 1191 BGB",
+     "text": "Die Hypothek ist an eine bestimmte Forderung gebunden und sinkt mit der Tilgung. Die Grundschuld hängt nicht an einer Forderung und bleibt in voller Höhe bestehen. Beide werden im Grundbuch, Abteilung III, eingetragen (§ 873 BGB)."
+    },
+    {
+     "gruppe": "Kreditprüfung und Kreditsicherheiten",
+     "ref": "§ 879 BGB",
+     "text": "Bei der Zwangsversteigerung wird nach dem Rang verteilt, nicht nach der Höhe des Kredits. Beispiel: Bei einem Erlös von 140.000 € bekommen Bank A (80.000 €, Rang 1) und Bank B (50.000 €, Rang 2) voll Geld. Bank C (40.000 €, Rang 3) erhält nur noch 10.000 €; Bank D (Rang 4) geht leer aus."
     }
    ],
    "karten": [
-     {
-       "vorne": "Was ist ein Disagio?",
-       "hinten": "Ein Abschlag bei der Auszahlung: Du bekommst weniger, zahlst aber den vollen Nennbetrag zurück. 10.000 € mit 5 % Disagio: Auszahlung 9.500 €, Rückzahlung 10.000 €."
-     },
-     {
-       "vorne": "Nominalzins oder Effektivzins?",
-       "hinten": "Nominalzins: vereinbarter Zins auf den Darlehensbetrag. Effektivzins: rechnet Disagio, Gebühren und Auszahlung ein. Überschlag: (Zinsen + Disagio : Laufzeit) × 100 : Darlehensbetrag (genauer : Auszahlungsbetrag)."
-     },
-     {
-       "vorne": "Die drei Rückzahlungsarten",
-       "hinten": "Fälligkeitsdarlehen: laufend Zinsen, am Ende alles. Abzahlungsdarlehen: gleiche Tilgung, sinkende Rate. Annuitätendarlehen: gleiche Rate, Zinsanteil sinkt, Tilgung steigt."
-     },
-     {
-       "vorne": "Kreditfähigkeit und Kreditwürdigkeit",
-       "hinten": "Kreditfähigkeit: Kann der Vertrag wirksam geschlossen werden (Geschäftsfähigkeit, bei GmbH Vertretung durch den Geschäftsführer)? Kreditwürdigkeit: Ist mit Rückzahlung zu rechnen (Jahresabschluss, BWA, Liquiditätsplan)?"
-     },
-     {
-       "vorne": "Kreditsicherheiten",
-       "hinten": "Personalsicherheit: Bürgschaft (schriftlich, § 766 BGB). Realsicherheiten: Eigentumsvorbehalt, Sicherungsübereignung, Pfandrecht, Grundschuld, Hypothek."
-     },
-     {
-       "vorne": "Kontokorrentkredit",
-       "hinten": "Überziehen des Girokontos bis zur Kreditlinie, Gutschriften mindern den Saldo, keine festen Raten. Zinsen = Kapital × Zinssatz × Tage : 36.000. Teuer, aber flexibel; nur für kurze Engpässe."
-     },
-     {
-       "vorne": "Lieferantenkredit: Was kostet er?",
-       "hinten": "Der entgangene Skonto. Überschlag: Skontosatz × 360 : (Zahlungsziel − Skontofrist). Bei 2 % in 10 Tagen, 30 Tage netto: 2 × 360 : 20 = 36 % im Jahr."
-     },
-     {
-       "vorne": "Skonto und Vorsteuer",
-       "hinten": "Wird mit Skonto gezahlt, sinkt das Entgelt und damit auch die Vorsteuer (§ 17 Abs. 1 UStG). Beispiel: Brutto 5.950 €, Skonto brutto 119 €, die Vorsteuer sinkt um 19 €."
-     }
+    {
+     "vorne": "Was ist ein Disagio?",
+     "hinten": "Ein Abschlag bei der Auszahlung: Du bekommst weniger, zahlst aber den vollen Nennbetrag zurück. 10.000 € mit 5 % Disagio: Auszahlung 9.500 €, Rückzahlung 10.000 €."
+    },
+    {
+     "vorne": "Nominalzins oder Effektivzins?",
+     "hinten": "Nominalzins: vereinbarter Zins auf den Darlehensbetrag. Effektivzins: rechnet Disagio, Gebühren und Auszahlung ein. Überschlag: (Zinsen + Disagio : Laufzeit) × 100 : Darlehensbetrag (genauer : Auszahlungsbetrag)."
+    },
+    {
+     "vorne": "Die drei Rückzahlungsarten",
+     "hinten": "Fälligkeitsdarlehen: laufend Zinsen, am Ende alles. Abzahlungsdarlehen: gleiche Tilgung, sinkende Rate. Annuitätendarlehen: gleiche Rate, Zinsanteil sinkt, Tilgung steigt."
+    },
+    {
+     "vorne": "Kreditfähigkeit und Kreditwürdigkeit",
+     "hinten": "Kreditfähigkeit: Kann der Vertrag wirksam geschlossen werden (Geschäftsfähigkeit, bei GmbH Vertretung durch den Geschäftsführer)? Kreditwürdigkeit: Ist mit Rückzahlung zu rechnen (Jahresabschluss, BWA, Liquiditätsplan)?"
+    },
+    {
+     "vorne": "Kreditsicherheiten",
+     "hinten": "Personalsicherheit: Bürgschaft (schriftlich, § 766 BGB). Realsicherheiten: Eigentumsvorbehalt, Sicherungsübereignung, Pfandrecht, Grundschuld, Hypothek."
+    },
+    {
+     "vorne": "Kontokorrentkredit",
+     "hinten": "Überziehen des Girokontos bis zur Kreditlinie, Gutschriften mindern den Saldo, keine festen Raten. Zinsen = Kapital × Zinssatz × Tage : 36.000. Teuer, aber flexibel; nur für kurze Engpässe."
+    },
+    {
+     "vorne": "Lieferantenkredit: Was kostet er?",
+     "hinten": "Der entgangene Skonto. Überschlag: Skontosatz × 360 : (Zahlungsziel − Skontofrist). Bei 2 % in 10 Tagen, 30 Tage netto: 2 × 360 : 20 = 36 % im Jahr."
+    },
+    {
+     "vorne": "Skonto und Vorsteuer",
+     "hinten": "Wird mit Skonto gezahlt, sinkt das Entgelt und damit auch die Vorsteuer (§ 17 Abs. 1 UStG). Beispiel: Brutto 5.950 €, Skonto brutto 119 €, die Vorsteuer sinkt um 19 €."
+    },
+    {
+     "vorne": "Was ist eine Zession?",
+     "hinten": "Die Abtretung einer Forderung durch Vertrag (§ 398 BGB). Der alte Gläubiger (Zedent) gibt die Forderung an die Bank (Zessionar). Der Kunde, der zahlen muss, heißt Drittschuldner."
+    },
+    {
+     "vorne": "Stille oder offene Zession?",
+     "hinten": "Still: Der Drittschuldner erfährt nichts und zahlt weiter an den Kreditnehmer (§ 407 BGB). Offen: Er zahlt nur noch an die Bank. Die meisten Zessionen sind still."
+    },
+    {
+     "vorne": "Wer ist bei der Sicherungsübereignung Eigentümer?",
+     "hinten": "Die Bank, treuhänderisch. Der Kreditnehmer bleibt Besitzer und darf den LKW oder die Maschine weiter nutzen (§ 930 BGB, Besitzkonstitut). Beim Lombardkredit ist es umgekehrt."
+    },
+    {
+     "vorne": "Lombardkredit: Was wird verpfändet?",
+     "hinten": "Wertpapiere, z. B. Aktien. Der Kreditnehmer bleibt Eigentümer, die Bank wird Besitzerin (Faustpfand, § 1205 BGB). Bei Aktien gibt es meist bis 60 % des Werts als Kredit."
+    },
+    {
+     "vorne": "Was ist die Einrede der Vorausklage?",
+     "hinten": "Der Ausfallbürge darf die Zahlung verweigern, bis die Bank erfolglos beim Hauptschuldner vollstreckt hat (§ 771 BGB). Der selbstschuldnerische Bürge hat diese Einrede nicht."
+    },
+    {
+     "vorne": "Grundschuld oder Hypothek: Was bleibt nach der Tilgung?",
+     "hinten": "Bei der Grundschuld bleibt das Recht in voller Höhe bestehen und kann für neue Kredite genutzt werden (§ 1192 BGB). Die Hypothek sinkt mit der Tilgung (§ 1113 BGB)."
+    }
    ],
    "quiz": [
-     {
-       "frage": "Ein Darlehen über 20.000 € wird mit 4 % Disagio ausgezahlt. Wie viel bekommst du ausgezahlt?",
-       "antworten": [
-         "20.000,00 €",
-         "20.800,00 €",
-         "19.200,00 €",
-         "19.600,00 €"
-       ],
-       "richtig": 2,
-       "stufe": 2,
-       "erklaerung": "Disagio 4 % von 20.000 € = 800 €. Auszahlung 19.200 €, zurückgezahlt werden trotzdem 20.000 €."
-     },
-     {
-       "frage": "Was rechnet der Effektivzins eines Kredits zusätzlich zum Nominalzins ein?",
-       "antworten": [
-         "Nur die Tilgung",
-         "Die Inflation",
-         "Die Steuerersparnis",
-         "Disagio, Gebühren und Auszahlungsbedingungen"
-       ],
-       "richtig": 3,
-       "stufe": 1,
-       "erklaerung": "Der Effektivzins zeigt die tatsächlichen Kosten und muss Verbrauchern genannt werden (§ 492 BGB, PAngV)."
-     },
-     {
-       "frage": "Festdarlehen 50.000 €, Auszahlung 98 %, Laufzeit 5 Jahre, Nominalzins 6 %. Wie hoch ist der Effektivzins nach der Formel des Arbeitsblatts (bezogen auf den Darlehensbetrag)?",
-       "antworten": [
-         "6,00 %",
-         "7,00 %",
-         "6,40 %",
-         "8,00 %"
-       ],
-       "richtig": 2,
-       "stufe": 3,
-       "erklaerung": "Disagio 1.000 € : 5 = 200 € im Jahr, Zinsen 3.000 €, Kosten 3.200 €. 3.200 × 100 : 50.000 = 6,4 %."
-     },
-     {
-       "frage": "Bei welchem Darlehen bleibt die Rate gleich, während der Zinsanteil sinkt und der Tilgungsanteil steigt?",
-       "antworten": [
-         "Abzahlungsdarlehen",
-         "Fälligkeitsdarlehen",
-         "Kontokorrentkredit",
-         "Annuitätendarlehen"
-       ],
-       "richtig": 3,
-       "stufe": 2,
-       "erklaerung": "Beim Annuitätendarlehen ist die Rate (Annuität) konstant, die Anteile verschieben sich mit der Zeit."
-     },
-     {
-       "frage": "Bei welchem Darlehen ist die Tilgung jedes Jahr gleich und die Rate sinkt?",
-       "antworten": [
-         "Abzahlungsdarlehen",
-         "Annuitätendarlehen",
-         "Fälligkeitsdarlehen",
-         "Lieferantenkredit"
-       ],
-       "richtig": 0,
-       "stufe": 2,
-       "erklaerung": "Gleiche Tilgung, sinkende Zinsen, deshalb sinkende Rate. Beim Fälligkeitsdarlehen wird am Ende alles auf einmal getilgt."
-     },
-     {
-       "frage": "Die Bank fragt: „Kann der Kreditvertrag mit diesem Kunden überhaupt wirksam geschlossen werden?“ Was prüft sie?",
-       "antworten": [
-         "Die Kreditwürdigkeit",
-         "Die Kreditsicherheit",
-         "Den Effektivzins",
-         "Die Kreditfähigkeit"
-       ],
-       "richtig": 3,
-       "stufe": 1,
-       "erklaerung": "Kreditfähigkeit heißt Geschäftsfähigkeit (natürliche Person) bzw. Rechtsfähigkeit und Vertretung (juristische Person), §§ 2, 104 ff. BGB."
-     },
-     {
-       "frage": "Ein 17-Jähriger möchte einen Kredit aufnehmen. Was braucht er?",
-       "antworten": [
-         "Die Eltern als Vertreter und die Genehmigung des Familiengerichts",
-         "Nur die Unterschrift eines Elternteils",
-         "Nichts, ab 16 ist man kreditfähig",
-         "Eine Bürgschaft der Berufsschule"
-       ],
-       "richtig": 0,
-       "stufe": 2,
-       "erklaerung": "Für Kredite Minderjähriger ist zusätzlich die Genehmigung des Familiengerichts nötig, §§ 1643, 1854 BGB."
-     },
-     {
-       "frage": "Welche Form braucht eine Bürgschaft grundsätzlich?",
-       "antworten": [
-         "Notarielle Beurkundung",
-         "Schriftform; für Kaufleute im Handelsgeschäft ist sie formfrei",
-         "Keine, sie ist immer formfrei",
-         "Eintragung im Grundbuch"
-       ],
-       "richtig": 1,
-       "stufe": 2,
-       "erklaerung": "§ 766 BGB verlangt die Schriftform; Kaufleute bürgen formfrei und selbstschuldnerisch, §§ 349, 350 HGB."
-     },
-     {
-       "frage": "Welche Kreditsicherheit ist eine Personalsicherheit?",
-       "antworten": [
-         "Grundschuld",
-         "Sicherungsübereignung",
-         "Bürgschaft",
-         "Eigentumsvorbehalt"
-       ],
-       "richtig": 2,
-       "stufe": 1,
-       "erklaerung": "Bei der Bürgschaft haftet eine Person. Grundschuld, Sicherungsübereignung und Eigentumsvorbehalt sind Realsicherheiten."
-     },
-     {
-       "frage": "Kontokorrentkredit: 8.000 € für 45 Tage zu 12 % Sollzins. Wie hoch sind die Zinsen?",
-       "antworten": [
-         "120,00 €",
-         "960,00 €",
-         "80,00 €",
-         "1.200,00 €"
-       ],
-       "richtig": 0,
-       "stufe": 3,
-       "erklaerung": "Zinsen = Kapital × Zinssatz × Tage : 36.000 = 8.000 × 12 × 45 : 36.000 = 120 €."
-     },
-     {
-       "frage": "Lieferant bietet 3 % Skonto bei Zahlung in 14 Tagen, sonst 45 Tage netto. Wie hoch ist der Jahreszins des Lieferantenkredits im Überschlag?",
-       "antworten": [
-         "34,84 %",
-         "24,00 %",
-         "77,14 %",
-         "3,00 %"
-       ],
-       "richtig": 0,
-       "stufe": 3,
-       "erklaerung": "Kreditzeitraum 45 − 14 = 31 Tage. 3 × 360 : 31 = 34,84 % pro Jahr."
-     },
-     {
-       "frage": "Lieferantenkredit rund 36 % gegen Kontokorrentkredit 10 %. Was ist sinnvoll?",
-       "antworten": [
-         "Mit Skonto zahlen und notfalls den Kontokorrentkredit nutzen",
-         "Immer erst am Zahlungsziel zahlen",
-         "Einen langfristigen Bankkredit aufnehmen",
-         "Gar nicht zahlen, bis gemahnt wird"
-       ],
-       "richtig": 0,
-       "stufe": 1,
-       "erklaerung": "Der entgangene Skonto ist teurer als der Bankzins. Deshalb Skonto ziehen, auch wenn dafür das Konto kurz überzogen wird."
-     },
-     {
-       "frage": "Wann tritt Zahlungsverzug spätestens ein, wenn nichts anderes vereinbart ist?",
-       "antworten": [
-         "Sofort mit Zugang der Rechnung",
-         "30 Tage nach Fälligkeit und Zugang der Rechnung",
-         "Nach der dritten Mahnung",
-         "Nach 90 Tagen"
-       ],
-       "richtig": 1,
-       "stufe": 2,
-       "erklaerung": "§ 286 Abs. 3 BGB; bei Verbrauchern nur, wenn die Rechnung darauf hinweist. Mahnung oder Kalendertermin können ihn früher auslösen."
-     },
-     {
-       "frage": "Was bedeutet ein Eigentumsvorbehalt bei einer Lieferung auf Ziel?",
-       "antworten": [
-         "Der Käufer darf die Ware nicht benutzen",
-         "Die Ware gehört dem Käufer erst nach vollständiger Zahlung",
-         "Der Lieferant muss Skonto gewähren",
-         "Die Ware ist sofort Eigentum des Käufers"
-       ],
-       "richtig": 1,
-       "stufe": 1,
-       "erklaerung": "§ 449 BGB: Der Lieferant bleibt bis zur vollständigen Zahlung Eigentümer und kann die Ware nach Rücktritt herausverlangen."
-     }
+    {
+     "frage": "Ein Darlehen über 20.000 € wird mit 4 % Disagio ausgezahlt. Wie viel bekommst du ausgezahlt?",
+     "antworten": [
+      "20.000,00 €",
+      "20.800,00 €",
+      "19.200,00 €",
+      "19.600,00 €"
+     ],
+     "richtig": 2,
+     "stufe": 2,
+     "erklaerung": "Disagio 4 % von 20.000 € = 800 €. Auszahlung 19.200 €, zurückgezahlt werden trotzdem 20.000 €."
+    },
+    {
+     "frage": "Was rechnet der Effektivzins eines Kredits zusätzlich zum Nominalzins ein?",
+     "antworten": [
+      "Nur die Tilgung",
+      "Die Inflation",
+      "Die Steuerersparnis",
+      "Disagio, Gebühren und Auszahlungsbedingungen"
+     ],
+     "richtig": 3,
+     "stufe": 1,
+     "erklaerung": "Der Effektivzins zeigt die tatsächlichen Kosten und muss Verbrauchern genannt werden (§ 492 BGB, PAngV)."
+    },
+    {
+     "frage": "Festdarlehen 50.000 €, Auszahlung 98 %, Laufzeit 5 Jahre, Nominalzins 6 %. Wie hoch ist der Effektivzins nach der Formel des Arbeitsblatts (bezogen auf den Darlehensbetrag)?",
+     "antworten": [
+      "6,00 %",
+      "7,00 %",
+      "6,40 %",
+      "8,00 %"
+     ],
+     "richtig": 2,
+     "stufe": 3,
+     "erklaerung": "Disagio 1.000 € : 5 = 200 € im Jahr, Zinsen 3.000 €, Kosten 3.200 €. 3.200 × 100 : 50.000 = 6,4 %."
+    },
+    {
+     "frage": "Bei welchem Darlehen bleibt die Rate gleich, während der Zinsanteil sinkt und der Tilgungsanteil steigt?",
+     "antworten": [
+      "Abzahlungsdarlehen",
+      "Fälligkeitsdarlehen",
+      "Kontokorrentkredit",
+      "Annuitätendarlehen"
+     ],
+     "richtig": 3,
+     "stufe": 2,
+     "erklaerung": "Beim Annuitätendarlehen ist die Rate (Annuität) konstant, die Anteile verschieben sich mit der Zeit."
+    },
+    {
+     "frage": "Bei welchem Darlehen ist die Tilgung jedes Jahr gleich und die Rate sinkt?",
+     "antworten": [
+      "Abzahlungsdarlehen",
+      "Annuitätendarlehen",
+      "Fälligkeitsdarlehen",
+      "Lieferantenkredit"
+     ],
+     "richtig": 0,
+     "stufe": 2,
+     "erklaerung": "Gleiche Tilgung, sinkende Zinsen, deshalb sinkende Rate. Beim Fälligkeitsdarlehen wird am Ende alles auf einmal getilgt."
+    },
+    {
+     "frage": "Die Bank fragt: „Kann der Kreditvertrag mit diesem Kunden überhaupt wirksam geschlossen werden?“ Was prüft sie?",
+     "antworten": [
+      "Die Kreditwürdigkeit",
+      "Die Kreditsicherheit",
+      "Den Effektivzins",
+      "Die Kreditfähigkeit"
+     ],
+     "richtig": 3,
+     "stufe": 1,
+     "erklaerung": "Kreditfähigkeit heißt Geschäftsfähigkeit (natürliche Person) bzw. Rechtsfähigkeit und Vertretung (juristische Person), §§ 2, 104 ff. BGB."
+    },
+    {
+     "frage": "Ein 17-Jähriger möchte einen Kredit aufnehmen. Was braucht er?",
+     "antworten": [
+      "Die Eltern als Vertreter und die Genehmigung des Familiengerichts",
+      "Nur die Unterschrift eines Elternteils",
+      "Nichts, ab 16 ist man kreditfähig",
+      "Eine Bürgschaft der Berufsschule"
+     ],
+     "richtig": 0,
+     "stufe": 2,
+     "erklaerung": "Für Kredite Minderjähriger ist zusätzlich die Genehmigung des Familiengerichts nötig, §§ 1643, 1854 BGB."
+    },
+    {
+     "frage": "Welche Form braucht eine Bürgschaft grundsätzlich?",
+     "antworten": [
+      "Notarielle Beurkundung",
+      "Schriftform; für Kaufleute im Handelsgeschäft ist sie formfrei",
+      "Keine, sie ist immer formfrei",
+      "Eintragung im Grundbuch"
+     ],
+     "richtig": 1,
+     "stufe": 2,
+     "erklaerung": "§ 766 BGB verlangt die Schriftform; Kaufleute bürgen formfrei und selbstschuldnerisch, §§ 349, 350 HGB."
+    },
+    {
+     "frage": "Welche Kreditsicherheit ist eine Personalsicherheit?",
+     "antworten": [
+      "Grundschuld",
+      "Sicherungsübereignung",
+      "Bürgschaft",
+      "Eigentumsvorbehalt"
+     ],
+     "richtig": 2,
+     "stufe": 1,
+     "erklaerung": "Bei der Bürgschaft haftet eine Person. Grundschuld, Sicherungsübereignung und Eigentumsvorbehalt sind Realsicherheiten."
+    },
+    {
+     "frage": "Kontokorrentkredit: 8.000 € für 45 Tage zu 12 % Sollzins. Wie hoch sind die Zinsen?",
+     "antworten": [
+      "120,00 €",
+      "960,00 €",
+      "80,00 €",
+      "1.200,00 €"
+     ],
+     "richtig": 0,
+     "stufe": 3,
+     "erklaerung": "Zinsen = Kapital × Zinssatz × Tage : 36.000 = 8.000 × 12 × 45 : 36.000 = 120 €."
+    },
+    {
+     "frage": "Lieferant bietet 3 % Skonto bei Zahlung in 14 Tagen, sonst 45 Tage netto. Wie hoch ist der Jahreszins des Lieferantenkredits im Überschlag?",
+     "antworten": [
+      "34,84 %",
+      "24,00 %",
+      "77,14 %",
+      "3,00 %"
+     ],
+     "richtig": 0,
+     "stufe": 3,
+     "erklaerung": "Kreditzeitraum 45 − 14 = 31 Tage. 3 × 360 : 31 = 34,84 % pro Jahr."
+    },
+    {
+     "frage": "Lieferantenkredit rund 36 % gegen Kontokorrentkredit 10 %. Was ist sinnvoll?",
+     "antworten": [
+      "Mit Skonto zahlen und notfalls den Kontokorrentkredit nutzen",
+      "Immer erst am Zahlungsziel zahlen",
+      "Einen langfristigen Bankkredit aufnehmen",
+      "Gar nicht zahlen, bis gemahnt wird"
+     ],
+     "richtig": 0,
+     "stufe": 1,
+     "erklaerung": "Der entgangene Skonto ist teurer als der Bankzins. Deshalb Skonto ziehen, auch wenn dafür das Konto kurz überzogen wird."
+    },
+    {
+     "frage": "Wann tritt Zahlungsverzug spätestens ein, wenn nichts anderes vereinbart ist?",
+     "antworten": [
+      "Sofort mit Zugang der Rechnung",
+      "30 Tage nach Fälligkeit und Zugang der Rechnung",
+      "Nach der dritten Mahnung",
+      "Nach 90 Tagen"
+     ],
+     "richtig": 1,
+     "stufe": 2,
+     "erklaerung": "§ 286 Abs. 3 BGB; bei Verbrauchern nur, wenn die Rechnung darauf hinweist. Mahnung oder Kalendertermin können ihn früher auslösen."
+    },
+    {
+     "frage": "Was bedeutet ein Eigentumsvorbehalt bei einer Lieferung auf Ziel?",
+     "antworten": [
+      "Der Käufer darf die Ware nicht benutzen",
+      "Die Ware gehört dem Käufer erst nach vollständiger Zahlung",
+      "Der Lieferant muss Skonto gewähren",
+      "Die Ware ist sofort Eigentum des Käufers"
+     ],
+     "richtig": 1,
+     "stufe": 1,
+     "erklaerung": "§ 449 BGB: Der Lieferant bleibt bis zur vollständigen Zahlung Eigentümer und kann die Ware nach Rücktritt herausverlangen."
+    },
+    {
+     "frage": "Bei der Zession (Abtretung): Wie heißt der Gläubiger, der seine Forderung abgibt?",
+     "antworten": [
+      "Zessionar",
+      "Drittschuldner",
+      "Zedent",
+      "Bürge"
+     ],
+     "richtig": 2,
+     "stufe": 1,
+     "erklaerung": "Zedent ist der Abgebende (z. B. Firma X). Zessionar ist der neue Gläubiger, hier die Bank (§ 398 BGB)."
+    },
+    {
+     "frage": "Die Bank will, dass der Drittschuldner von der Abtretung nichts erfährt. Welche Zession passt?",
+     "antworten": [
+      "Offene Zession",
+      "Globalzession",
+      "Mantelzession",
+      "Stille Zession"
+     ],
+     "richtig": 3,
+     "stufe": 1,
+     "erklaerung": "Bei der stillen Zession zahlt der Drittschuldner weiter an den Kreditnehmer (§ 407 BGB). Bei der offenen Zession wird er informiert und zahlt an die Bank."
+    },
+    {
+     "frage": "Bei einer Sicherungsübereignung eines LKW: Wer wird Eigentümer, wer bleibt Besitzer?",
+     "antworten": [
+      "Bank: Eigentümerin, Kreditnehmer: Besitzer",
+      "Kreditnehmer: Eigentümer, Bank: Besitzerin",
+      "Beide sind Eigentümer",
+      "Die Bank wird Besitzerin und Eigentümerin"
+     ],
+     "richtig": 0,
+     "stufe": 2,
+     "erklaerung": "Die Bank wird treuhänderisch Eigentümerin, der Kreditnehmer bleibt Besitzer und darf den LKW nutzen (Besitzkonstitut, § 930 BGB)."
+    },
+    {
+     "frage": "Lombardkredit mit Aktien: Bis zu welcher Beleihungsgrenze gibt die Bank meist Kredit?",
+     "antworten": [
+      "40 %",
+      "60 %",
+      "80 %",
+      "100 %"
+     ],
+     "richtig": 1,
+     "stufe": 1,
+     "erklaerung": "Aktien schwanken im Kurs, deshalb gibt es meist 60 % des Werts. Bei festverzinslichen Wertpapieren liegt die Grenze oft bei 80 %."
+    },
+    {
+     "frage": "Ein Bürge soll erst zahlen, wenn die Bank erfolglos beim Kreditnehmer vollstreckt hat. Wie heißt dieses Recht?",
+     "antworten": [
+      "Schriftformeinrede",
+      "Zessionsrecht",
+      "Eigentumsvorbehalt",
+      "Einrede der Vorausklage"
+     ],
+     "richtig": 3,
+     "stufe": 2,
+     "erklaerung": "Die Einrede der Vorausklage (§ 771 BGB) hat der Ausfallbürge. Der selbstschuldnerische Bürge hat sie nicht."
+    },
+    {
+     "frage": "Versteigerungserlös 140.000 €. Bank A (80.000 €, Rang 1), Bank B (50.000 €, Rang 2), Bank C (40.000 €, Rang 3). Wie viel bekommt Bank C?",
+     "antworten": [
+      "40.000 €",
+      "10.000 €",
+      "30.000 €",
+      "0 €"
+     ],
+     "richtig": 1,
+     "stufe": 3,
+     "erklaerung": "A bekommt 80.000 € und B 50.000 €. Für C bleiben 10.000 € übrig; der Rest von 30.000 € ist Ausfall (Rangprinzip, § 879 BGB)."
+    },
+    {
+     "frage": "Warum nutzen Unternehmen oft die Sicherungsübereignung statt der Verpfändung?",
+     "antworten": [
+      "Die Bank muss die Sache lagern und versichern",
+      "Die Sache gehört der Bank und darf nicht genutzt werden",
+      "Die Sache bleibt im Betrieb und kann weiter genutzt werden",
+      "Die Sicherung gilt nur für Grundstücke"
+     ],
+     "richtig": 2,
+     "stufe": 2,
+     "erklaerung": "Bei der Verpfändung muss die Sache an die Bank übergeben werden (§ 1205 BGB). Bei der Sicherungsübereignung bleibt sie beim Kreditnehmer, der damit Geld verdienen kann."
+    },
+    {
+     "frage": "Was unterscheidet die Hypothek von der Grundschuld?",
+     "antworten": [
+      "Die Hypothek ist an eine Forderung gebunden und sinkt mit der Tilgung",
+      "Die Grundschuld ist an eine Forderung gebunden und sinkt mit der Tilgung",
+      "Die Hypothek bleibt nach der Tilgung in voller Höhe bestehen",
+      "Die Grundschuld wird nur im Grundbuch Abteilung I eingetragen"
+     ],
+     "richtig": 0,
+     "stufe": 2,
+     "erklaerung": "Die Hypothek ist akzessorisch (§ 1113 BGB) und folgt der Restschuld. Die Grundschuld hängt nicht an einer Forderung und bleibt in voller Höhe bestehen (§ 1192 BGB)."
+    }
    ],
    "raetsel": [],
    "themenInfo": {
@@ -2248,14 +2836,18 @@ window.LERN_DATEN = {
      "achten": [
       "Kreditfähigkeit: natürliche Person (Geschäftsfähigkeit), juristische Person (Rechtsfähigkeit und Vertretung).",
       "Kreditwürdigkeit: materiell und persönlich in der Vergangenheit, dazu die Zukunft.",
-      "Sicherheiten ordnen: Personalsicherheit (Bürgschaft) oder Realsicherheit (Pfand, Grundschuld, Hypothek, Eigentumsvorbehalt, Sicherungsübereignung)."
+      "Sicherheiten ordnen: Personalsicherheit (Bürgschaft) oder Realsicherheit (Pfand, Grundschuld, Hypothek, Eigentumsvorbehalt, Sicherungsübereignung).",
+      "Zession: Zedent gibt ab, Zessionar (Bank) erhält, Drittschuldner zahlt.",
+      "Sicherungsübereignung: Bank = Eigentümerin, Kreditnehmer = Besitzer. Beim Lombardkredit ist es umgekehrt."
      ],
      "fallen": [
       "Planzahlen gehören zur zukunftsorientierten Analyse.",
-      "Die Bürgschaft braucht grundsätzlich Schriftform, außer bei Kaufleuten im Handelsgeschäft."
+      "Die Bürgschaft braucht grundsätzlich Schriftform, außer bei Kaufleuten im Handelsgeschäft.",
+      "Eine Bürgschaft wirkt nur so weit wie die Hauptschuld: Ist der Kredit getilgt, erlischt sie (§ 767 BGB).",
+      "Bei einer Versteigerung entscheidet der Rang im Grundbuch: Nachrangige Gläubiger bekommen erst den Rest."
      ],
-     "pruefung": "mittel",
-     "pruefungText": "Aus deinen Unterlagen vom 30.11.2026. Die Prüfungsrelevanz ist noch nicht bewertet.",
+     "pruefung": "hoch",
+     "pruefungText": "Die Rangverteilung bei Grundpfandrechten und das Sicherheiten-Schaubild sind typische Rechen- und Klausurthemen.",
      "quelle": "Unterlagen"
     },
     "Kontokorrentkredit": {
@@ -2395,6 +2987,78 @@ window.LERN_DATEN = {
     {
      "vorne": "Tausch Leistung gegen Sachwert",
      "hinten": "Zwei Vorgänge: der erhaltene Sachwert ist BE, seine betriebliche Verwendung ist BA. Beispiel Schnittki: je 214 €, der Gewinn bleibt gleich (Tz. 5)."
+    },
+    {
+     "vorne": "Was zählt bei der EÜR (Flach)?",
+     "hinten": "Der Geldfluss (§ 11 EStG): BE beim Zufluss, BA beim Abfluss. Forderungen und Verbindlichkeiten zählen nicht."
+    },
+    {
+     "vorne": "Grund und Boden bei der EÜR",
+     "hinten": "AK werden nicht beim Kauf, sondern beim Verkauf als BA abgezogen (§ 4 Abs. 3 S. 4 EStG). Beispiel: Kauf 22.000 €, Verkauf 26.000 €, Gewinn 4.000 €."
+    },
+    {
+     "vorne": "Bewirtung und Geschenk: Was ist abziehbar?",
+     "hinten": "Bewirtung: nur 70 % der Netto-Kosten. Geschenk an Nicht-Arbeitnehmer: nur bis 50 € netto je Empfänger und Jahr; darüber ganz nicht abziehbar (Freigrenze)."
+    },
+    {
+     "vorne": "Sammelposten für Wirtschaftsgüter von 250 € bis 1.000 €",
+     "hinten": "Die Anschaffung wird im Jahr zu 1/5 aufgelöst, egal wann im Jahr (§ 6 Abs. 2a EStG). Beispiel: Drucker 900 € netto ergibt 180 € BA im Jahr."
+    },
+    {
+     "vorne": "Scheck: Wann ist er BE?",
+     "hinten": "Mit der Entgegennahme, nicht erst mit der Gutschrift auf dem Konto (H 11 EStH). Gedeckt muss er sein."
+    },
+    {
+     "vorne": "Degressive AfA bei einer Maschine 2025",
+     "hinten": "Degressiv 30 %, anteilig nach Monaten. Beispiel: AK 5.820 €, 5 Monate: 727,50 €. Linear wären es 485 €."
+    },
+    {
+     "vorne": "Geldentnahme oder Sachentnahme (Upton)?",
+     "hinten": "Geld: gewinnneutral. Sachen: Teilwert plus USt als BE, Restbuchwert als BA (§ 6 Abs. 1 Nr. 4 EStG). Beispiel Laptop: Gewinn + 30,90 €."
+    },
+    {
+     "vorne": "1-%-Regel für den Firmenwagen",
+     "hinten": "Ohne Fahrtenbuch und bei über 50 % betrieblicher Nutzung: monatlich 1 % des Bruttolistenpreises, abgerundet auf 100 €. Beispiel: 27.200 € ergeben 272 € pro Monat."
+    },
+    {
+     "vorne": "Entnahme von Waren",
+     "hinten": "Mit dem Einkaufspreis (Teilwert), nicht mit dem Verkaufspreis. Beispiel: Einkauf 12,50 € netto, Entnahme 12,50 € plus 2,38 € USt."
+    },
+    {
+     "vorne": "Diebstahl: Was ist BA?",
+     "hinten": "Der Restbuchwert von Anlagevermögen (Laptop 300 €) ist BA. Waren sind schon beim Einkauf BA gewesen; Bargeld, das schon BE war, ist im Diebstahl BA."
+    },
+    {
+     "vorne": "Grundstück und § 6c EStG",
+     "hinten": "Gewinn aus Grund und Boden kann über eine Rücklage neutralisiert werden, wenn es mindestens 6 Jahre im Betrieb war (§ 6c i. V. m. § 6b EStG). Beispiel: 200.000 € Erlös, 88.000 € AK, Rücklage 112.000 €."
+    },
+    {
+     "vorne": "Factoring: Was ist BE?",
+     "hinten": "Nur der tatsächlich überwiesene Betrag. Beispiel: Forderung 3.570 €, Zahlung 3.000 €: BE 3.000 €, der Abschlag ist keine BA."
+    },
+    {
+     "vorne": "Barverkauf mit USt: BE netto oder brutto?",
+     "hinten": "Brutto. Der Zufluss ist sofort, daher zählt der volle Bruttobetrag als BE (§ 11 Abs. 1 EStG). Bei einem Zielverkauf ist die BE erst bei Zahlung da."
+    },
+    {
+     "vorne": "Ist die Gewerbesteuer eine BA?",
+     "hinten": "Nein. Die Gewerbesteuer ist nach § 4 Abs. 5b EStG nicht abziehbar und mindert den Gewinn nicht."
+    },
+    {
+     "vorne": "Investitionsabzugsbetrag (IAB): Wie hoch?",
+     "hinten": "§ 7g Abs. 1 EStG: höchstens 50 % der geplanten Anschaffungskosten. Er mindert den Gewinn wie eine BA, es fließt aber kein Geld."
+    },
+    {
+     "vorne": "USt-Zahllast und Erstattung bei der EÜR?",
+     "hinten": "Die Zahllast ist BA bei Zahlung, die gezahlte Vorsteuer ebenfalls (H 9b EStH). Ein erstatteter Vorsteuerüberhang ist BE bei Zufluss."
+    },
+    {
+     "vorne": "Büromöbel für 4.000 € netto: BA?",
+     "hinten": "Nein, kein GWG über 800 € netto. Der Kaufpreis ist keine BA, abgesetzt wird nur die AfA über 13 Jahre (§ 4 Abs. 3 S. 3 i. V. m. § 7 EStG)."
+    },
+    {
+     "vorne": "Verkauf eines abnutzbaren Anlagegutes bei der EÜR?",
+     "hinten": "Der Verkaufserlös ist BE, der Restbuchwert ist BA (R 4.5 Abs. 3 EStR, § 4 Abs. 3 EStG)."
     }
    ],
    "quiz": [
@@ -2781,6 +3445,282 @@ window.LERN_DATEN = {
      "richtig": 0,
      "stufe": 2,
      "erklaerung": "Die Zinsen sind regelmäßig wiederkehrend, fließen innerhalb von 10 Tagen ab und gehören wirtschaftlich zu 2025 (§ 11 Abs. 2 S. 2 EStG)."
+    },
+    {
+     "frage": "Bei der EÜR: Was zählt für die Erfassung von BE und BA?",
+     "antworten": [
+      "Die Rechnung bzw. die Forderung",
+      "Der Zufluss bzw. Abfluss von Geld",
+      "Der Zeitpunkt der Lieferung",
+      "Der Eintrag im Anlagenverzeichnis"
+     ],
+     "richtig": 1,
+     "stufe": 1,
+     "erklaerung": "Bei der EÜR gilt der Geldfluss (§ 11 EStG). Forderungen und Verbindlichkeiten gibt es nicht."
+    },
+    {
+     "frage": "Übung Flach: Ein Scheck über 228 € wird am 30.12.2025 erhalten und am 11.01.2026 gutgeschrieben. In welchem Jahr ist er BE?",
+     "antworten": [
+      "2026, weil die Gutschrift 2026 ist",
+      "2025, wenn die Gutschrift 2025 war",
+      "Je zur Hälfte in 2025 und 2026",
+      "2025, weil er schon bei Erhalt zufließt"
+     ],
+     "richtig": 3,
+     "stufe": 2,
+     "erklaerung": "Ein Scheck fließt mit der Entgegennahme zu (H 11 EStH). Das Gutschriftsdatum ist unerheblich."
+    },
+    {
+     "frage": "Übung Flach, Tz. 2: Ein unbebautes Grundstück wurde für 22.000 € gekauft. Wann wird der Kaufpreis bei der EÜR als BA abgezogen?",
+     "antworten": [
+      "Sofort im Kaufjahr",
+      "Verteilt über die Nutzungsdauer",
+      "Erst im Jahr des Verkaufs",
+      "Gar nicht"
+     ],
+     "richtig": 2,
+     "stufe": 2,
+     "erklaerung": "Grund und Boden ist nicht abnutzbar. Die AK werden erst beim Verkauf als BA abgezogen (§ 4 Abs. 3 S. 4 EStG)."
+    },
+    {
+     "frage": "Übung Flach, Tz. 9: Maschine 6.000 € + USt, 3 % Skonto, Kauf am 01.08.2025, ND 5 Jahre. Wie hoch ist die degressive AfA 2025?",
+     "antworten": [
+      "727,50 €",
+      "485,00 €",
+      "1.833,30 €",
+      "900,00 €"
+     ],
+     "richtig": 0,
+     "stufe": 3,
+     "erklaerung": "AK 5.820 € (6.000 € minus 3 % Skonto). Degressiv: 5.820 € × 30 % × 5/12 = 727,50 €. Linear wären es 485 €."
+    },
+    {
+     "frage": "Übung Flach, Tz. 10: Wie viel Prozent einer geschäftlichen Bewirtung sind als BA abziehbar?",
+     "antworten": [
+      "100 %",
+      "70 %",
+      "50 %",
+      "0 %"
+     ],
+     "richtig": 1,
+     "stufe": 1,
+     "erklaerung": "Geschäftlich veranlasste Bewirtung ist nur zu 70 % abziehbar (§ 4 Abs. 5 S. 1 Nr. 2 EStG). Die Vorsteuer ist voll abziehbar."
+    },
+    {
+     "frage": "Übung Flach, Tz. 11: Wie hoch ist die Geschenkegrenze je Empfänger und Jahr (netto) für Nicht-Arbeitnehmer?",
+     "antworten": [
+      "25 €",
+      "35 €",
+      "50 €",
+      "100 €"
+     ],
+     "richtig": 2,
+     "stufe": 2,
+     "erklaerung": "Geschenke an Nicht-Arbeitnehmer sind nur bis 50 € netto je Empfänger und Jahr abziehbar (§ 4 Abs. 5 S. 1 Nr. 1 EStG). Wird die Grenze überschritten, entfällt der ganze Abzug."
+    },
+    {
+     "frage": "Übung Flach, Tz. 12: Ein Drucker (900 € netto, kein GWG) soll im Jahr 2025 den niedrigsten Gewinn bringen. Welche Methode wählt man?",
+     "antworten": [
+      "Sammelposten (§ 6 Abs. 2a EStG)",
+      "Lineare AfA über vier Jahre",
+      "Degressive AfA mit 30 %",
+      "Sofortabzug als GWG"
+     ],
+     "richtig": 0,
+     "stufe": 2,
+     "erklaerung": "Der Sammelposten bringt 180 € BA im Jahr (900 : 5). Linear wären im Dezember nur 18,75 € abziehbar."
+    },
+    {
+     "frage": "Übung Flach, Tz. 13: Ein Darlehen wird getilgt. Wie wirkt die Tilgung auf den Gewinn?",
+     "antworten": [
+      "Sie ist BA und mindert den Gewinn",
+      "Sie ist BE und erhöht den Gewinn",
+      "Sie ist nur bei den Zinsen BA",
+      "Sie ist gewinnneutral, weil keine BA"
+     ],
+     "richtig": 3,
+     "stufe": 1,
+     "erklaerung": "Die Tilgung ist eine reine Geldbewegung und keine BA. Die Zinsen dagegen sind BA (§ 4 Abs. 4 EStG)."
+    },
+    {
+     "frage": "Übung Upton: Die Zahlung für den Urlaub mit der betrieblichen Giro-Card. Was ist das bei der EÜR?",
+     "antworten": [
+      "Eine Betriebsausgabe",
+      "Eine Betriebseinnahme",
+      "Eine Geldentnahme, die den Gewinn nicht ändert",
+      "Eine Privatausgabe mit Vorsteuerabzug"
+     ],
+     "richtig": 2,
+     "stufe": 1,
+     "erklaerung": "Die Zahlung ist eine Entnahme von Geld (§ 4 Abs. 1 S. 2 EStG). Der Urlaub ist privat (§ 12 Nr. 1 EStG); die falsch erfasste BA wird gestrichen."
+    },
+    {
+     "frage": "Übung Upton, Tz. 2: Ein Laptop mit Restbuchwert 100 € wird verschenkt, Teilwert 110 € netto. Mit welchem Betrag wird die Entnahme ohne USt als BE angesetzt?",
+     "antworten": [
+      "100 €",
+      "130,90 €",
+      "120 €",
+      "110 €"
+     ],
+     "richtig": 3,
+     "stufe": 2,
+     "erklaerung": "Angesetzt wird der Teilwert (§ 6 Abs. 1 Nr. 4 S. 1 EStG): 130,90 € brutto entsprechen 110 € netto. Der Restbuchwert von 100 € ist BA."
+    },
+    {
+     "frage": "Übung Upton, Tz. 3: Ein Mazda mit Listenpreis 22.900 € netto, private Nutzung im Oktober, ohne Fahrtenbuch. Wie hoch ist die Nutzungsentnahme ohne USt?",
+     "antworten": [
+      "229,00 €",
+      "272,00 €",
+      "272,51 €",
+      "313,34 €"
+     ],
+     "richtig": 1,
+     "stufe": 3,
+     "erklaerung": "Listenpreis 22.900 € × 1,19 = 27.251 €, abgerundet auf 27.200 €. 1 % davon sind 272 €. Die nachträglich eingebaute Einparkhilfe zählt nicht."
+    },
+    {
+     "frage": "Übung Upton, Tz. 4: Eine Bodylotion wird privat verschenkt. Womit wird die Entnahme angesetzt?",
+     "antworten": [
+      "Mit dem Einkaufspreis von 12,50 € netto",
+      "Mit dem Verkaufspreis von 59,99 € brutto",
+      "Mit dem Verkaufspreis netto von 50,41 €",
+      "Mit dem Einkaufspreis brutto von 14,88 €"
+     ],
+     "richtig": 0,
+     "stufe": 2,
+     "erklaerung": "Entnahmen werden mit dem Einkaufspreis (Teilwert) angesetzt. Die USt von 2,38 € berechnet sich ebenfalls aus 12,50 €."
+    },
+    {
+     "frage": "Übung Upton, Tz. 5: Waren im Wert von 500 € werden bei einem Einbruch gestohlen, der Einkauf war schon BA. Was ist zu tun?",
+     "antworten": [
+      "Die 500 € sind voll abziehbar",
+      "Die 500 € sind BE",
+      "Keine zweite BA, die Erfassung um 500 € korrigieren",
+      "Nur 70 % der 500 € sind abziehbar"
+     ],
+     "richtig": 2,
+     "stufe": 2,
+     "erklaerung": "Waren sind schon beim Einkauf BA (§ 11 Abs. 2 EStG). Ein zweiter Abzug ist nicht möglich. Der Restbuchwert eines Laptops dagegen ist BA."
+    },
+    {
+     "frage": "Übung Upton, Tz. 6: Eine Versicherung zahlt 2.000 € für einen betrieblichen Schaden. Wie wird das bei der EÜR behandelt?",
+     "antworten": [
+      "Betriebsausgabe",
+      "Betriebseinnahme mit 19 % USt",
+      "Gar nicht, Schadensersatz ist nie steuerpflichtig",
+      "Betriebseinnahme ohne Umsatzsteuer"
+     ],
+     "richtig": 3,
+     "stufe": 1,
+     "erklaerung": "Echter Schadensersatz ist BE im Zuflussjahr (§ 11 Abs. 1 EStG). Er ist kein Entgelt und daher ohne USt."
+    },
+    {
+     "frage": "Übung Upton, Tz. 8: Ein Grundstück (2015 für 88.000 € gekauft) wird für 200.000 € verkauft. Welcher Veräußerungsgewinn entsteht ohne § 6c EStG?",
+     "antworten": [
+      "88.000 €",
+      "112.000 €",
+      "200.000 €",
+      "0 €"
+     ],
+     "richtig": 1,
+     "stufe": 3,
+     "erklaerung": "Veräußerungsgewinn = 200.000 € − 88.000 € = 112.000 €. Mit § 6c EStG wird er über eine Rücklage neutralisiert."
+    },
+    {
+     "frage": "Übung Upton, Tz. 9: Eine Forderung über 3.570 € wird für 3.000 € an eine Factoringgesellschaft verkauft. Welche BE ist anzusetzen?",
+     "antworten": [
+      "3.000 €",
+      "3.570 €",
+      "570 €",
+      "0 €"
+     ],
+     "richtig": 0,
+     "stufe": 2,
+     "erklaerung": "Forderungen zählen bei der EÜR nicht. Zugeflossen sind nur 3.000 €. Der Abschlag von 570 € ist weder BE noch BA."
+    },
+    {
+     "frage": "Ein Einzelhändler verkauft Waren bar für 1.190 € brutto inkl. 19 % USt. Wie viel ist BE bei der EÜR?",
+     "antworten": [
+      "1.000 €, die USt ist nie BE",
+      "190 €, nur die USt ist BE",
+      "1.190 €, weil die USt bei Barverkäufen brutto mitzählt",
+      "1.190 € erst im Folgejahr, wenn die Bank gutschreibt"
+     ],
+     "richtig": 2,
+     "stufe": 1,
+     "erklaerung": "§ 11 Abs. 1 EStG: Der Zufluss zählt. Bei Barverkäufen ist die BE brutto, also 1.190 €. Die 190 € sind die vereinnahmte USt (H 9b EStH)."
+    },
+    {
+     "frage": "Eine Rechnung über 2.380 € brutto wird im Dezember gestellt, der Kunde zahlt erst im Januar des Folgejahres. Wann ist das bei der EÜR BE?",
+     "antworten": [
+      "Im Dezember, bei Rechnungsstellung",
+      "Im Jahr der Zahlung, also im Folgejahr",
+      "Nie, weil Forderungen bei der EÜR nicht erfasst werden",
+      "Im Dezember, aber nur netto"
+     ],
+     "richtig": 1,
+     "stufe": 2,
+     "erklaerung": "§ 11 Abs. 1 EStG: Die BE zählt im Zuflussjahr. Die Forderung selbst wird bei der EÜR nicht erfasst."
+    },
+    {
+     "frage": "Ein Unternehmer gewährt einem Kunden ein Darlehen. Bei der Auszahlung werden 500 € Damnum einbehalten. Wie wirkt das bei der EÜR des Darlehensgebers?",
+     "antworten": [
+      "Keine Wirkung, Darlehen sind Geldbewegungen",
+      "BA von 500 € bei Einbehalt",
+      "Erst bei Tilgung als BE",
+      "BE von 500 € bei Einbehalt"
+     ],
+     "richtig": 3,
+     "stufe": 2,
+     "erklaerung": "Beim Darlehensgeber ist das einbehaltene Damnum sofort BE. Beim Darlehensnehmer ist es BA (§ 11 Abs. 2 S. 4 EStG)."
+    },
+    {
+     "frage": "Im Jahr 2026 zahlt der Unternehmer eine USt-Nachzahlung für das Vorjahr an das Finanzamt. Wie wirkt die Zahlung bei der EÜR?",
+     "antworten": [
+      "BE im Jahr der Zahlung",
+      "Keine Wirkung, weil Steuern privat sind",
+      "BA im Vorjahr, in dem die USt entstand",
+      "BA im Jahr der Zahlung"
+     ],
+     "richtig": 3,
+     "stufe": 2,
+     "erklaerung": "§ 11 Abs. 2 EStG: Ausgaben zählen im Abflussjahr. Die Zahlung an das Finanzamt ist BA, auch wenn sie das Vorjahr betrifft."
+    },
+    {
+     "frage": "Ist die Gewerbesteuer bei der EÜR als Betriebsausgabe abziehbar?",
+     "antworten": [
+      "Ja, voll im Zahlungsjahr",
+      "Ja, aber nur zur Hälfte",
+      "Nein, nach § 4 Abs. 5b EStG nicht abziehbar",
+      "Nein, nur die Vorauszahlung ist abziehbar"
+     ],
+     "richtig": 2,
+     "stufe": 1,
+     "erklaerung": "§ 4 Abs. 5b EStG: Die Gewerbesteuer mindert den Gewinn nicht. Sie ist keine BA."
+    },
+    {
+     "frage": "Ein Unternehmer zahlt eine Geldstrafe. Ist sie eine Betriebsausgabe?",
+     "antworten": [
+      "Nein, § 12 Nr. 4 EStG verbietet den Abzug",
+      "Ja, aber nur im Jahr des Urteils",
+      "Ja, wenn sie betrieblich veranlasst ist",
+      "Ja, zur Hälfte"
+     ],
+     "richtig": 0,
+     "stufe": 1,
+     "erklaerung": "§ 12 Nr. 4 EStG: Geldstrafen sind nicht abziehbar. Sie mindern den Gewinn nicht."
+    },
+    {
+     "frage": "Ein Unternehmer plant eine Anschaffung für 100.000 € netto und bildet dafür einen Investitionsabzugsbetrag (§ 7g EStG). Wie hoch darf er höchstens sein?",
+     "antworten": [
+      "10.000 €",
+      "100.000 €",
+      "25.000 €",
+      "50.000 €"
+     ],
+     "richtig": 3,
+     "stufe": 3,
+     "erklaerung": "§ 7g Abs. 1 EStG: höchstens 50 % der voraussichtlichen AK. 50 % von 100.000 € sind 50.000 €. Der Abzug mindert den Gewinn, es fließt aber kein Geld."
     }
    ],
    "raetsel": [],
@@ -3614,6 +4554,216 @@ window.LERN_DATEN = {
      "gruppe": "Übung EÜR: Tierarzt Schnittki",
      "ref": "§ 11 Abs. 2 EStG (Tz. 9)",
      "text": "Bei Umlaufvermögen (z. B. Serum) gibt es bei der EÜR keine Abschreibung. Der Aufwand war bei Bezahlung schon BA (Annahme: bereits bezahlt). Die Vernichtung des abgelaufenen Serums (920 €) ändert den Gewinn deshalb nicht."
+    },
+    {
+     "gruppe": "Übung EÜR: Gewerbetreibender Flach",
+     "ref": "§ 4 Abs. 3, § 11 EStG",
+     "text": "Bei der EÜR zählt nur der Geldfluss: Einnahmen zählen beim Zufluss, Ausgaben beim Abfluss. Forderungen und Verbindlichkeiten gibt es nicht. Die USt zählt als BE, wenn sie eingenommen wird, und als BA, wenn sie gezahlt wird."
+    },
+    {
+     "gruppe": "Übung EÜR: Gewerbetreibender Flach",
+     "ref": "Tz. 1 Scheck, § 11 Abs. 1 EStG",
+     "text": "Ein Scheck gilt schon mit dem Erhalt als Geld. Erhält Flach ihn am 30.12.2025, zählt er 2025, auch wenn die Gutschrift erst am 11.01.2026 kommt. Keine Korrektur."
+    },
+    {
+     "gruppe": "Übung EÜR: Gewerbetreibender Flach",
+     "ref": "Tz. 2 Grundstück, § 4 Abs. 3 S. 4 EStG",
+     "text": "Grund und Boden ist nicht abnutzbar. Die Anschaffungskosten (22.000 €) werden erst beim Verkauf als BA abgezogen, nicht beim Kauf. Der Verkauf für 26.000 € ist BE und umsatzsteuerfrei. Korrektur: BA + 22.000 €."
+    },
+    {
+     "gruppe": "Übung EÜR: Gewerbetreibender Flach",
+     "ref": "Tz. 3 Barverkauf, § 11 Abs. 1 EStG",
+     "text": "Barverkauf von Waren für 2.380 € brutto: Davon sind 380 € USt (2.380 : 1,19 × 0,19). Bei der EÜR gehört die vereinnahmte USt zu den BE. Keine Korrektur."
+    },
+    {
+     "gruppe": "Übung EÜR: Gewerbetreibender Flach",
+     "ref": "Tz. 4 Miete, § 11 Abs. 2 EStG",
+     "text": "Die Januarmiete (1.000 € netto, fällig 02.01.2026) wurde am 30.12.2025 überwiesen. Wegen der 10-Tage-Regel gehört sie zu 2026, die Vorsteuer bleibt 2025. Korrektur: BA − 1.000 €."
+    },
+    {
+     "gruppe": "Übung EÜR: Gewerbetreibender Flach",
+     "ref": "Tz. 5 Geldentnahme, § 4 Abs. 1 S. 2 EStG",
+     "text": "Wer 2.000 € vom Firmenkonto abhebt und verschenkt, macht eine Geldentnahme. Geldentnahmen ändern den Gewinn bei der EÜR nicht. Keine Korrektur."
+    },
+    {
+     "gruppe": "Übung EÜR: Gewerbetreibender Flach",
+     "ref": "Tz. 6 Forderungsausfall, § 11 EStG",
+     "text": "Ein Forderungsausfall von 1.785 € brutto ist keine BA. Was nie als Einnahme zugeflossen ist, kann nicht als Verlust abgezogen werden. Korrektur: BA − 1.785 €."
+    },
+    {
+     "gruppe": "Übung EÜR: Gewerbetreibender Flach",
+     "ref": "Tz. 7 alte Forderung, § 11 Abs. 1 EStG",
+     "text": "Geht Geld aus einer früher als uneinbringlich eingestuften Forderung ein, ist es BE im Zuflussjahr. Hier sind es 400 € brutto (darin 63,87 € USt). Korrektur: BE + 400 €."
+    },
+    {
+     "gruppe": "Übung EÜR: Gewerbetreibender Flach",
+     "ref": "Tz. 8 USt-Zahllast, § 11 Abs. 2 EStG, § 18 UStG",
+     "text": "Die Dezember-Zahllast von 3.200 € wurde am 07.01.2026 gezahlt, ist aber fällig am 10.01. und gehört damit noch zu 2025. Die Zahlung ist richtig als BA 2025 erfasst. Bei Dauerfristverlängerung gilt das nicht."
+    },
+    {
+     "gruppe": "Übung EÜR: Gewerbetreibender Flach",
+     "ref": "Tz. 9 Maschine, § 7 EStG",
+     "text": "Abnutzbares Anlagevermögen wird über AfA abgeschrieben. AK = 6.000 € − 3 % Skonto (180 €) = 5.820 €. Degressiv 2025 für 5 Monate: 5.820 € × 30 % × 5/12 = 727,50 € (linear 485 €). Die Vorsteuer von 1.105,80 € ist BA bei Zahlung; Korrektur: BA + 1.833,30 €."
+    },
+    {
+     "gruppe": "Übung EÜR: Gewerbetreibender Flach",
+     "ref": "Tz. 10 Bewirtung, § 4 Abs. 5 S. 1 Nr. 2 EStG",
+     "text": "Geschäftliche Bewirtung ist nur zu 70 % abziehbar. Aus 107,10 € brutto werden 90 € netto; davon sind 63 € BA, die Vorsteuer von 17,10 € voll abziehbar. Korrektur: BA + 80,10 €."
+    },
+    {
+     "gruppe": "Übung EÜR: Gewerbetreibender Flach",
+     "ref": "Tz. 11 Geschenk, § 4 Abs. 5 S. 1 Nr. 1 EStG",
+     "text": "Geschenke an Nicht-Arbeitnehmer sind nur bis 50 € netto je Empfänger und Jahr abziehbar. Der Champagner kostet 70 € netto, also ist nichts abziehbar (Freigrenze). Keine Korrektur."
+    },
+    {
+     "gruppe": "Übung EÜR: Gewerbetreibender Flach",
+     "ref": "Tz. 12 Drucker, § 6 Abs. 2a EStG",
+     "text": "Der Drucker kostet 900 € netto und ist kein GWG. Im Sammelposten werden 900 € : 5 = 180 € BA 2025, unabhängig vom Monat; linear wären es nur 18,75 €. Korrektur: BA + 180 €."
+    },
+    {
+     "gruppe": "Übung EÜR: Gewerbetreibender Flach",
+     "ref": "Tz. 13 Darlehen, § 4 Abs. 4 EStG",
+     "text": "Die Tilgung von 5.000 € ist keine BA, weil auch die Aufnahme keine BE war. Die Zinsen von 8.000 € sind betrieblich veranlasst und 2025 gezahlt, also BA. Korrektur: BA − 5.000 €."
+    },
+    {
+     "gruppe": "Übung EÜR: Gewerbetreibender Flach",
+     "ref": "Ergebnis Übung Flach",
+     "text": "Vorläufig stehen BE 125.000 € und BA 97.870 € im Raum. Nach allen Korrekturen sind es BE 125.400 € und BA 114.178,40 €. Der niedrigste zulässige Gewinn 2025 beträgt 11.221,60 €; mit linearer AfA wären es 11.625,35 €."
+    },
+    {
+     "gruppe": "Übung EÜR: Nachschreibetest Upton",
+     "ref": "§ 4 Abs. 3 EStG, § 11 EStG",
+     "text": "Bei der EÜR zählt nur der Geldfluss, Forderungen gibt es nicht. Im Nachschreibetest sind alle Umsätze mit 19 % USt steuerpflichtig. Die Befreiung nach § 4 Nr. 14 UStG wird deshalb nicht angewendet."
+    },
+    {
+     "gruppe": "Übung EÜR: Nachschreibetest Upton",
+     "ref": "Tz. 1 Urlaub, § 12 Nr. 1 EStG",
+     "text": "Der Seychellenurlaub (9.800 €) ist privat und keine BA. Die Zahlung mit der Betriebskarte ist eine Geldentnahme ohne Gewinnwirkung. Die falsche BA wird gestrichen: Gewinn + 9.800 €."
+    },
+    {
+     "gruppe": "Übung EÜR: Nachschreibetest Upton",
+     "ref": "Tz. 2 Laptop, § 6 Abs. 1 Nr. 4 EStG",
+     "text": "Der Laptop (Restbuchwert 100 €) wird der Tochter geschenkt; das ist eine Sachentnahme. Angesetzt wird der Teilwert: 130,90 € brutto sind 110 € netto, dazu 20,90 € USt als BE. Der Restbuchwert von 100 € ist BA; Gewinn + 30,90 €."
+    },
+    {
+     "gruppe": "Übung EÜR: Nachschreibetest Upton",
+     "ref": "Tz. 3 Kfz-Nutzung, § 6 Abs. 1 Nr. 4 S. 2 EStG",
+     "text": "Bei mehr als 50 % betrieblicher Nutzung ohne Fahrtenbuch sind monatlich 1 % des Listenpreises anzusetzen. Listenpreis 22.900 € × 1,19 = 27.251 €, abgerundet 27.200 €; 1 % davon sind 272 € plus 41,34 € USt. Die nachträglich eingebaute Einparkhilfe zählt nicht; Gewinn + 313,34 €."
+    },
+    {
+     "gruppe": "Übung EÜR: Nachschreibetest Upton",
+     "ref": "Tz. 4 Bodylotion, § 6 Abs. 1 Nr. 4 EStG",
+     "text": "Eine Warenentnahme wird mit dem Einkaufspreis angesetzt, nicht mit dem Verkaufspreis. Teilwert 12,50 € netto plus 2,38 € USt als BE; der Einkauf war schon BA. Gewinn + 14,88 €."
+    },
+    {
+     "gruppe": "Übung EÜR: Nachschreibetest Upton",
+     "ref": "Tz. 5 Einbruch, § 7 Abs. 1 S. 7 EStG",
+     "text": "Gestohlen wurden ein Laptop (Restbuchwert 300 €), Waren (500 €) und Bargeld (400 €). Richtig als BA sind 300 € + 400 € = 700 €; erfasst waren 1.200 €. Waren waren schon beim Einkauf BA. Korrektur: Gewinn + 500 €."
+    },
+    {
+     "gruppe": "Übung EÜR: Nachschreibetest Upton",
+     "ref": "Tz. 6 Versicherung, § 11 Abs. 1 EStG",
+     "text": "Die Versicherung zahlt 2.000 € für einen betrieblichen Schaden. Das ist BE im Zuflussjahr 2025, ohne USt, weil Schadensersatz kein Entgelt ist. Bisher nicht erfasst: Gewinn + 2.000 €."
+    },
+    {
+     "gruppe": "Übung EÜR: Nachschreibetest Upton",
+     "ref": "Tz. 7 Mazda, § 4 Abs. 3 S. 3 EStG",
+     "text": "Der Mazda wird für 2.000 € bar verkauft. Der Erlös ist BE, der Restbuchwert von 1.800 € ist BA. Der Veräußerungsgewinn beträgt 200 €; wäre 2.000 € netto gemeint, stiege die BE auf 2.380 €."
+    },
+    {
+     "gruppe": "Übung EÜR: Nachschreibetest Upton",
+     "ref": "Tz. 8 Grundstück, § 6c EStG",
+     "text": "Das 2015 für 88.000 € gekaufte Grundstück wird 2025 für 200.000 € verkauft; der Gewinn betrüge 112.000 €. Mit § 6c EStG (mindestens 6 Jahre im Betrieb) wird dieser Gewinn über eine Rücklage neutralisiert, die als BA wirkt. Der Gewinn bleibt damit bei 0 €."
+    },
+    {
+     "gruppe": "Übung EÜR: Nachschreibetest Upton",
+     "ref": "Tz. 9 Factoring, § 11 Abs. 1 EStG",
+     "text": "Eine Forderung über 3.570 € wird für 3.000 € an eine Factoringgesellschaft verkauft. Nur die 3.000 € sind BE; der Abschlag von 570 € ist keine BA. Korrektur: Gewinn + 3.570 €."
+    },
+    {
+     "gruppe": "Übung EÜR: Nachschreibetest Upton",
+     "ref": "Ergebnis Nachschreibetest Upton",
+     "text": "Vorläufig stehen BE 10.000 € und BA 38.444,11 € im Raum (Verlust 28.444,11 €). Nach allen Korrekturen sind es BE 217.459,12 € und BA 229.474,11 €. Ergebnis: Verlust von 12.014,99 €; ohne § 6c EStG wäre der Gewinn 99.985,01 €."
+    },
+    {
+     "gruppe": "Übung EÜR: Betriebseinnahmen oder Betriebsausgaben? (Fälle im Überblick)",
+     "ref": "§ 11 Abs. 1 EStG",
+     "text": "Bei der EÜR zählt der Zufluss. Ein Barverkauf mit USt ist brutto BE, also 1.190 € bei 1.190 € Barzahlung. Beim Zielverkauf ist noch keine BE, erst wenn der Kunde zahlt."
+    },
+    {
+     "gruppe": "Übung EÜR: Betriebseinnahmen oder Betriebsausgaben? (Fälle im Überblick)",
+     "ref": "§ 11 Abs. 2 EStG",
+     "text": "Bei der BA zählt der Abfluss. Ein Wareneinkauf bar mit Vorsteuer ist sofort BA, brutto. Beim Einkauf auf Ziel ist die BA erst bei Bezahlung da."
+    },
+    {
+     "gruppe": "Übung EÜR: Betriebseinnahmen oder Betriebsausgaben? (Fälle im Überblick)",
+     "ref": "§ 4 Abs. 3 EStG (Darlehen)",
+     "text": "Darlehen aufnehmen, gewähren und tilgen sind Geldbewegungen, die keine BE oder BA sind. Das Geld kommt bei der Gewährung zurück, die Tilgung ist nur Rückzahlung von Schulden. Nur Zinsen sind BA."
+    },
+    {
+     "gruppe": "Übung EÜR: Betriebseinnahmen oder Betriebsausgaben? (Fälle im Überblick)",
+     "ref": "§ 11 Abs. 2 S. 4 EStG",
+     "text": "Ein marktübliches Damnum ist beim Darlehensnehmer BA, sobald es einbehalten wird. Beim Darlehensgeber ist es BE bei Einbehalt. Beispiel: 500 € Damnum sind für den Nehmer 500 € BA."
+    },
+    {
+     "gruppe": "Übung EÜR: Betriebseinnahmen oder Betriebsausgaben? (Fälle im Überblick)",
+     "ref": "§ 4 Abs. 4 und § 11 Abs. 2 EStG",
+     "text": "Laufende Aufwendungen wie Miete, Heizung, Löhne und Versicherungen sind BA, wenn sie bezahlt werden. Gezahlte Zinsen für betriebliche Schulden sind ebenfalls BA bei Zahlung."
+    },
+    {
+     "gruppe": "Übung EÜR: Betriebseinnahmen oder Betriebsausgaben? (Fälle im Überblick)",
+     "ref": "§ 6 Abs. 1 Nr. 4 und § 12 Nr. 3 EStG",
+     "text": "Eine Warenentnahme für private Zwecke ist BE mit dem Teilwert plus USt. Es fließt zwar kein Geld, trotzdem ist es eine Einnahme."
+    },
+    {
+     "gruppe": "Übung EÜR: Betriebseinnahmen oder Betriebsausgaben? (Fälle im Überblick)",
+     "ref": "§ 4 Abs. 1 S. 2 und S. 8 EStG",
+     "text": "Geldentnahmen und Geldeinlagen sind gewinnneutral. Sie zählen weder zu den BE noch zu den BA."
+    },
+    {
+     "gruppe": "Übung EÜR: Betriebseinnahmen oder Betriebsausgaben? (Fälle im Überblick)",
+     "ref": "§ 6 Abs. 2 EStG",
+     "text": "Ein GWG bis 800 € netto darf sofort als BA abgezogen werden. Beispiel: Ein PC für 400 € netto ist ein GWG mit Sofortabzug. Büromöbel für 4.000 € netto sind kein GWG."
+    },
+    {
+     "gruppe": "Übung EÜR: Betriebseinnahmen oder Betriebsausgaben? (Fälle im Überblick)",
+     "ref": "§ 4 Abs. 3 S. 3 i. V. m. § 7 EStG",
+     "text": "Bei abnutzbaren Anlagegütern ist der Kaufpreis keine BA, abgesetzt wird nur die AfA. Beispiel: Büromöbel für 4.000 € netto werden über die Nutzungsdauer von 13 Jahren abgeschrieben. Die gezahlte Vorsteuer ist BA."
+    },
+    {
+     "gruppe": "Übung EÜR: Betriebseinnahmen oder Betriebsausgaben? (Fälle im Überblick)",
+     "ref": "§ 4 Abs. 3 S. 4 EStG; R 4.5 Abs. 3 EStR",
+     "text": "Beim Verkauf ist der Erlös BE. Bei nicht abnutzbaren Gütern wie Grund und Boden sind die Anschaffungskosten BA, bei abnutzbaren der Restbuchwert."
+    },
+    {
+     "gruppe": "Übung EÜR: Betriebseinnahmen oder Betriebsausgaben? (Fälle im Überblick)",
+     "ref": "§ 7g Abs. 1 EStG",
+     "text": "Ein Investitionsabzugsbetrag mindert den Gewinn wie eine BA, es fließt aber kein Geld. Er darf höchstens 50 % der geplanten Anschaffungskosten betragen."
+    },
+    {
+     "gruppe": "Übung EÜR: Betriebseinnahmen oder Betriebsausgaben? (Fälle im Überblick)",
+     "ref": "H 9b EStH",
+     "text": "Bei der EÜR ist die USt Teil des Gewinns (Bruttomethode). Vereinnahmte USt ist BE, gezahlte Vorsteuer und die USt-Zahllast sind BA bei Zahlung. Ein erstatteter Vorsteuerüberhang ist BE bei Zufluss."
+    },
+    {
+     "gruppe": "Übung EÜR: Betriebseinnahmen oder Betriebsausgaben? (Fälle im Überblick)",
+     "ref": "§ 4 Abs. 5b EStG",
+     "text": "Gewerbesteuer ist nicht abziehbar. Sie mindert den Gewinn also nicht, auch wenn sie gezahlt wird."
+    },
+    {
+     "gruppe": "Übung EÜR: Betriebseinnahmen oder Betriebsausgaben? (Fälle im Überblick)",
+     "ref": "§ 12 Nr. 4 EStG",
+     "text": "Geldstrafen sind nicht abziehbar. Sie mindern den Gewinn nicht."
+    },
+    {
+     "gruppe": "Übung EÜR: Betriebseinnahmen oder Betriebsausgaben? (Fälle im Überblick)",
+     "ref": "§ 4 Abs. 3 EStG; H 4.5 Abs. 2 EStH",
+     "text": "Forderungsausfälle mindern den Gewinn nicht, weil die Forderung nie BE war. Fällt ein betrieblich gewährtes Darlehen aus, ist der Ausfall BA."
+    },
+    {
+     "gruppe": "Übung EÜR: Betriebseinnahmen oder Betriebsausgaben? (Fälle im Überblick)",
+     "ref": "§ 4 Abs. 3 EStG",
+     "text": "Verlust von Waren durch Diebstahl, Schwund oder Brand ist keine BA, weil die Ware beim Einkauf schon BA war. Diebstahl von Geld ist dagegen BA, weil das Geld vorher schon BE war."
     }
    ],
    "registerId": "tmo7i73oqoibj79hwtql",
@@ -3850,6 +5000,59 @@ window.LERN_DATEN = {
      ],
      "pruefung": "hoch",
      "pruefungText": "Rechenaufgabe mit neun Textziffern: Jede Korrektur muss in der Tabelle stehen, sonst fehlt ein Punkt.",
+     "quelle": "Unterlagen"
+    },
+    "Übung EÜR: Gewerbetreibender Flach": {
+     "ueberblick": "Bei der EÜR zählt nur der Zahlungsfluss, nicht Rechnung oder Lieferung. Dieser Übungsfall prüft 13 Textziffern: Jede wird bestätigt oder korrigiert. Am Ende steht der niedrigste zulässige Gewinn 2025.",
+     "achten": [
+      "Schema pro Textziffer: betrieblich veranlasst? Abzugsverbot? Wann zu- oder abgeflossen? Anlagevermögen? Gewinnneutral?",
+      "Anlagevermögen: Zahlung egal, AfA ab Anschaffung; Grund und Boden erst beim Verkauf als BA.",
+      "Wahlrechte nennen: degressive AfA und Sammelposten senken den Gewinn; in der Klausur erst die Wahl begründen.",
+      "Bei Bewirtung und Geschenken zuerst die Grenzen prüfen: 70 % bzw. 50 € netto (Freigrenze)."
+     ],
+     "fallen": [
+      "Forderungen zählen bei der EÜR nicht: Ein Forderungsausfall ist keine BA.",
+      "Die Miete für Januar, am 30.12. bezahlt, gehört wegen der 10-Tage-Regel ins neue Jahr.",
+      "Eine Geldentnahme ist gewinnneutral; eine Sachentnahme wird mit dem Teilwert plus USt als BE erfasst."
+     ],
+     "pruefung": "hoch",
+     "pruefungText": "Die Übung mit Lösungsschema und Summentabelle ist eine typische Rechenaufgabe zur EÜR.",
+     "quelle": "Unterlagen"
+    },
+    "Übung EÜR: Nachschreibetest Upton": {
+     "ueberblick": "Der Nachschreibetest zeigt, wie private Ausgaben, Entnahmen und Schäden bei der EÜR behandelt werden. Sachentnahmen werden mit dem Teilwert angesetzt, Geldentnahmen sind gewinnneutral. Am Ende steht ein Verlust von 12.014,99 €, nur mit § 6c EStG.",
+     "achten": [
+      "Erst fragen: privat oder betrieblich? Private Ausgaben sind keine BA.",
+      "Sachentnahme: Teilwert plus USt als BE, Restbuchwert als BA.",
+      "1-%-Regel: Listenpreis auf volle 100 € abrunden, dann 1 % pro Monat.",
+      "Entnahmen von Waren mit dem Einkaufspreis, nicht mit dem Verkaufspreis ansetzen."
+     ],
+     "fallen": [
+      "Die Zahlung mit der Betriebskarte für Privates ist eine Geldentnahme, keine BA.",
+      "Waren, die schon beim Einkauf BA waren, können beim Diebstahl nicht noch einmal abgezogen werden.",
+      "Der Abschlag beim Factoring ist keine BA; es zählt nur der überwiesene Betrag."
+     ],
+     "pruefung": "hoch",
+     "pruefungText": "Die Entnahmen und die 1-%-Regel sind typische Rechenfragen in der Klausur.",
+     "quelle": "Unterlagen"
+    },
+    "Übung EÜR: Betriebseinnahmen oder Betriebsausgaben? (Fälle im Überblick)": {
+     "ueberblick": "Bei jeder Zeile der Abgrenzungstabelle wird zuerst geprüft, ob in diesem Jahr Geld fließt (§ 11 EStG). Die USt wird brutto behandelt, Anlagegüter werden über AfA verteilt.",
+     "achten": [
+      "1. Zufluss oder Abfluss im Jahr? Ohne Geldfluss keine BE oder BA.",
+      "2. Brutto: Umsätze mit USt sind brutto BE, Einkäufe mit Vorsteuer brutto BA.",
+      "3. Anlagegut: abnutzbar → AfA; nicht abnutzbar → BA erst bei Verkauf oder Entnahme.",
+      "4. Darlehen, Tilgung, Entnahme und Einlage sind nie BE oder BA. Nur Zinsen sind BA."
+     ],
+     "fallen": [
+      "Eine Warenentnahme ist BE (Teilwert plus USt), obwohl kein Geld fließt.",
+      "Verluste von Waren durch Diebstahl oder Brand sind keine BA, weil die Ware beim Einkauf schon BA war.",
+      "Diebstahl von Geld ist dagegen BA, weil das Geld vorher schon BE war.",
+      "Gewerbesteuer und Geldstrafen mindern den Gewinn nicht (§ 4 Abs. 5b, § 12 Nr. 4 EStG).",
+      "Ein Kauf auf Ziel ist noch keine BA. Erst die Bezahlung zählt (§ 11 Abs. 2 EStG)."
+     ],
+     "pruefung": "hoch",
+     "pruefungText": "Die Beurteilung jedes Falls als BE oder BA mit Begründung ist ein typischer Klausurteil im EÜR-Thema.",
      "quelle": "Unterlagen"
     }
    }
@@ -4915,6 +6118,94 @@ window.LERN_DATEN = {
     {
      "vorne": "Wann gilt der Kündigungsschutz, und welche Gründe gibt es?",
      "hinten": "Nach mehr als 6 Monaten in Betrieben mit mehr als 10 Arbeitnehmern (§§ 1, 23 KSchG). Gründe: Person (z. B. lange Krankheit), Verhalten (z. B. ständiges Zuspätkommen) oder Betrieb (z. B. Auftragsmangel)."
+    },
+    {
+     "vorne": "Wer zählt zu den Arbeitnehmern (BetrVG)?",
+     "hinten": "Arbeiter, Angestellte und Auszubildende (§ 5 Abs. 1). Nicht dazu gehören GmbH-Geschäftsführer, Gesellschafter und leitende Angestellte mit Prokura (§ 5 Abs. 2 und 3)."
+    },
+    {
+     "vorne": "Wahlzeiten: Betriebsrat und JAV",
+     "hinten": "BR: alle 4 Jahre, 1. März bis 31. Mai. JAV: alle 2 Jahre, 1. Oktober bis 30. November (§§ 13, 64 BetrVG). Außerhalb ist eine Wahl möglich, z. B. wenn noch kein BR besteht."
+    },
+    {
+     "vorne": "Größe des Betriebsrats",
+     "hinten": "5 bis 20 wahlberechtigte AN: 1 Mitglied; 21 bis 50: 3; 51 bis 100: 5; 101 bis 200: 7 (§ 9 BetrVG). Beispiel: 30 AN ergeben 3 Mitglieder."
+    },
+    {
+     "vorne": "Betriebsausschuss und Wirtschaftsausschuss",
+     "hinten": "Betriebsausschuss (§ 27): ab 9 BR-Mitgliedern, führt die laufenden Geschäfte. Wirtschaftsausschuss (§ 106): ab mehr als 100 ständig beschäftigten AN, 3 bis 7 Mitglieder."
+    },
+    {
+     "vorne": "Wer wählt die JAV, wer kann gewählt werden?",
+     "hinten": "Wählen: Jugendliche unter 18 und Auszubildende unter 25. Gewählt werden: alle Arbeitnehmer unter 25 (§ 61 BetrVG)."
+    },
+    {
+     "vorne": "Mitbestimmung, Zustimmung, Information: Was ist am stärksten?",
+     "hinten": "Die Mitbestimmung, z. B. bei Arbeitszeit, Pausen und Urlaub (§ 87): ohne Zustimmung keine Maßnahme. Schwächer sind Zustimmung/Widerspruch, am schwächsten Information und Beratung."
+    },
+    {
+     "vorne": "Betriebsrat und Kündigung",
+     "hinten": "Anhörung vor jeder Kündigung (§ 102). Frist: 1 Woche (ordentlich), 3 Tage (außerordentlich). Ohne Anhörung ist die Kündigung unwirksam."
+    },
+    {
+     "vorne": "Betriebsvereinbarung",
+     "hinten": "Schriftlicher Vertrag zwischen AG und BR, gilt unmittelbar für alle AN des Betriebs (§ 77). Tarifübliche Löhne dürfen darin nicht geregelt werden."
+    },
+    {
+     "vorne": "Betriebsrat und Streik",
+     "hinten": "Der BR darf nicht streiken (§ 74 BetrVG) und muss ernsthaft verhandeln. Streiks sind Sache der Gewerkschaft."
+    },
+    {
+     "vorne": "Kündigungsschutzklage",
+     "hinten": "Innerhalb von 3 Wochen nach Zugang der Kündigung beim Arbeitsgericht (§ 4 KSchG). Gewinnt der AN, wird er weiterbeschäftigt."
+    },
+    {
+     "vorne": "Was ist ein Streik?",
+     "hinten": "Eine planmäßig durchgeführte Arbeitsniederlegung mehrerer Arbeitnehmer mit tarifpolitischem Ziel. Die Gewerkschaft organisiert ihn; er endet mit der Wiederaufnahme der Arbeit."
+    },
+    {
+     "vorne": "Voraussetzungen für einen rechtmäßigen Streik",
+     "hinten": "Gewerkschaft als Träger, ein tariflich regelbares Ziel, keine Friedenspflicht und Verhältnismäßigkeit (letztes Mittel, keine Vernichtung des Gegners)."
+    },
+    {
+     "vorne": "Warnstreik",
+     "hinten": "Eine kurze Arbeitsniederlegung (z. B. 30 Minuten), um Druck in den Verhandlungen zu machen. Zulässig nach Ende der Friedenspflicht."
+    },
+    {
+     "vorne": "Aussperrung",
+     "hinten": "Reaktion des Arbeitgebers. Nur als Abwehr auf einen Streik, verhältnismäßig und nicht gezielt gegen Gewerkschaftsmitglieder. Danach müssen alle wieder beschäftigt werden; das Arbeitsverhältnis ruht."
+    },
+    {
+     "vorne": "Tarifbindung und Allgemeinverbindlichkeit",
+     "hinten": "Gebunden sind nur Mitglieder der Tarifparteien (§ 3 TVG). Allgemeinverbindlich (§ 5 TVG) gilt der Tarif für alle Arbeitnehmer und Arbeitgeber der Branche."
+    },
+    {
+     "vorne": "Tarifvertragsarten",
+     "hinten": "Lohn- und Gehaltstarifvertrag: Höhe der Löhne, kurze Laufzeit (ca. 1 Jahr). Manteltarifvertrag: Arbeitszeit, Urlaub, Zuschläge, Kündigung, lange Laufzeit (3 bis 5 Jahre)."
+    },
+    {
+     "vorne": "Aufgaben des Betriebsrats (§ 80 BetrVG)",
+     "hinten": "Der Betriebsrat überwacht die Vorschriften zugunsten der Arbeitnehmer, nimmt Beschwerden entgegen und beantragt Maßnahmen beim Arbeitgeber. Er unterstützt schutzbedürftige Beschäftigte und schließt Betriebsvereinbarungen ab."
+    },
+    {
+     "vorne": "Beschluss im Betriebsrat (§ 33 BetrVG)",
+     "hinten": "Ein Beschluss braucht die Mehrheit der anwesenden Mitglieder. Der Betriebsrat ist beschlussfähig, wenn mindestens die Hälfte teilnimmt. Bei Stimmengleichheit ist der Antrag abgelehnt."
+    },
+    {
+     "vorne": "Sprechstunde des Betriebsrats (§ 39 BetrVG)",
+     "hinten": "Der Betriebsrat darf Sprechstunden während der Arbeitszeit anbieten. Zeit und Ort werden mit dem Arbeitgeber vereinbart. Wer die Sprechstunde besucht, bekommt keinen Lohnabzug."
+    },
+    {
+     "vorne": "Einigungsstelle (§ 76 BetrVG)",
+     "hinten": "Gleich viele Beisitzer von Arbeitgeber und Betriebsrat plus ein unparteiischer Vorsitzender. Ihr Spruch ersetzt bei Mitbestimmungsfragen die fehlende Einigung. Vorteil: schnell, ohne Gerichtsverfahren."
+    },
+    {
+     "vorne": "Friedenspflicht",
+     "hinten": "Während der Laufzeit eines Tarifvertrags darf keine Seite streiken oder aussperren. Ist die Laufzeit vorbei, sind Arbeitskampfmaßnahmen wieder möglich."
+    },
+    {
+     "vorne": "Einwirkungspflicht",
+     "hinten": "Die Tarifparteien müssen ihre Mitglieder dazu anhalten, den Tarifvertrag zu erfüllen. Der Staat greift nicht in Tarifverhandlungen ein (Tarifautonomie)."
     }
    ],
    "quiz": [
@@ -5109,6 +6400,342 @@ window.LERN_DATEN = {
      "richtig": 1,
      "stufe": 1,
      "erklaerung": "Die Zustimmung des Integrationsamts ist vor der Kündigung nötig, sobald das Arbeitsverhältnis länger als 6 Monate besteht, § 168 SGB IX."
+    },
+    {
+     "frage": "Nach welcher Zeit wird der Betriebsrat regelmäßig neu gewählt?",
+     "antworten": [
+      "Alle 4 Jahre",
+      "Alle 2 Jahre",
+      "Alle 3 Jahre",
+      "Jährlich"
+     ],
+     "richtig": 0,
+     "stufe": 1,
+     "erklaerung": "Der Betriebsrat wird alle 4 Jahre gewählt (§ 13 BetrVG). Die JAV wird alle 2 Jahre gewählt (§ 64 BetrVG)."
+    },
+    {
+     "frage": "Wie oft wird die Jugend- und Auszubildendenvertretung (JAV) regelmäßig gewählt?",
+     "antworten": [
+      "Alle 4 Jahre",
+      "Alle 3 Jahre",
+      "Jedes Jahr",
+      "Alle 2 Jahre"
+     ],
+     "richtig": 3,
+     "stufe": 1,
+     "erklaerung": "Die JAV wird vom 1. Oktober bis 30. November alle 2 Jahre gewählt (§ 64 BetrVG)."
+    },
+    {
+     "frage": "Wer gehört nicht zu den Arbeitnehmern im Sinne des BetrVG?",
+     "antworten": [
+      "Leitende Angestellte mit Prokura",
+      "Auszubildende",
+      "Leiharbeitnehmer, die länger als 3 Monate eingesetzt sind",
+      "Angestellte ab 16 Jahren"
+     ],
+     "richtig": 0,
+     "stufe": 2,
+     "erklaerung": "Auszubildende sind Arbeitnehmer (§ 5 Abs. 1 BetrVG). Leitende Angestellte mit Prokura zählen nicht (§ 5 Abs. 3 BetrVG)."
+    },
+    {
+     "frage": "Ein Betrieb hat 30 wahlberechtigte Arbeitnehmer. Wie viele Mitglieder hat der Betriebsrat?",
+     "antworten": [
+      "1",
+      "5",
+      "3",
+      "7"
+     ],
+     "richtig": 2,
+     "stufe": 2,
+     "erklaerung": "Bei 21 bis 50 wahlberechtigten Arbeitnehmern hat der Betriebsrat 3 Mitglieder (§ 9 BetrVG)."
+    },
+    {
+     "frage": "Industrie-GmbH: 150 Angestellte, davon 3 Prokuristen. Wie viele sind wahlberechtigt zum Betriebsrat?",
+     "antworten": [
+      "147",
+      "150",
+      "132",
+      "145"
+     ],
+     "richtig": 0,
+     "stufe": 3,
+     "erklaerung": "150 minus 3 Prokuristen (§ 5 Abs. 3 BetrVG) ergibt 147. Wählbar sind davon 132, weil die 15 Jugendlichen unter 18 nicht wählbar sind (§ 8 BetrVG)."
+    },
+    {
+     "frage": "Ab wann gibt es in einem Unternehmen einen Wirtschaftsausschuss?",
+     "antworten": [
+      "Ab 21 Arbeitnehmern",
+      "Ab mehr als 100 ständig beschäftigten Arbeitnehmern",
+      "Ab 50 Arbeitnehmern",
+      "Ab 9 Betriebsratsmitgliedern"
+     ],
+     "richtig": 1,
+     "stufe": 2,
+     "erklaerung": "Der Wirtschaftsausschuss gibt es ab mehr als 100 ständig beschäftigten Arbeitnehmern (§ 106 BetrVG). Die Elektrofix GmbH mit 51 Arbeitnehmern hat deshalb keinen."
+    },
+    {
+     "frage": "Wer darf bei der Wahl zur JAV wählen?",
+     "antworten": [
+      "Alle Arbeitnehmer ab 16 Jahren",
+      "Alle Arbeitnehmer unter 25, auch Angestellte",
+      "Jugendliche unter 18 und Auszubildende unter 25",
+      "Nur Auszubildende mit bestandener Prüfung"
+     ],
+     "richtig": 2,
+     "stufe": 1,
+     "erklaerung": "Wahlberechtigt sind Jugendliche unter 18 und Auszubildende unter 25 (§ 61 Abs. 1 BetrVG). Gewählt werden dürfen alle Arbeitnehmer unter 25 (§ 61 Abs. 2)."
+    },
+    {
+     "frage": "Der Arbeitgeber will einem Beschäftigten kündigen. Was muss er vorher tun?",
+     "antworten": [
+      "Den Betriebsrat anhören",
+      "Die Zustimmung des Betriebsrats einholen",
+      "Den Betriebsrat erst nach der Kündigung informieren",
+      "Den Betriebsrat um Erlaubnis für die Kündigung bitten"
+     ],
+     "richtig": 0,
+     "stufe": 1,
+     "erklaerung": "Der Arbeitgeber muss den Betriebsrat vor jeder Kündigung anhören (§ 102 Abs. 1 BetrVG). Ohne Anhörung ist die Kündigung unwirksam."
+    },
+    {
+     "frage": "Wie viel Zeit hat der Betriebsrat, um einer außerordentlichen Kündigung zu widersprechen?",
+     "antworten": [
+      "1 Woche",
+      "2 Wochen",
+      "1 Monat",
+      "3 Tage"
+     ],
+     "richtig": 3,
+     "stufe": 1,
+     "erklaerung": "Bei einer ordentlichen Kündigung hat der Betriebsrat 1 Woche (§ 102 Abs. 2 BetrVG). Bei einer außerordentlichen Kündigung sind es nur 3 Tage."
+    },
+    {
+     "frage": "Ein Arbeitnehmer hat eine ordentliche Kündigung erhalten. Innerhalb welcher Frist muss er Kündigungsschutzklage erheben?",
+     "antworten": [
+      "1 Woche nach Zugang",
+      "3 Wochen nach Zugang der Kündigung",
+      "3 Monate nach Zugang",
+      "6 Wochen nach Zugang"
+     ],
+     "richtig": 1,
+     "stufe": 2,
+     "erklaerung": "Die Klage muss innerhalb von 3 Wochen nach Zugang erhoben werden (§ 4 KSchG). Der Betriebsrat hat dagegen nur 1 Woche Zeit zum Widerspruch."
+    },
+    {
+     "frage": "Was ist eine Betriebsvereinbarung?",
+     "antworten": [
+      "Ein schriftlicher Vertrag zwischen Arbeitgeber und Betriebsrat, der für alle Arbeitnehmer im Betrieb gilt",
+      "Ein Tarifvertrag zwischen Gewerkschaft und Arbeitgeberverband",
+      "Ein Arbeitsvertrag, der nur für Auszubildende gilt",
+      "Eine mündliche Absprache zwischen Betriebsrat und Belegschaft"
+     ],
+     "richtig": 0,
+     "stufe": 2,
+     "erklaerung": "Die Betriebsvereinbarung ist ein schriftlicher Vertrag (§ 77 BetrVG). Sie gilt unmittelbar und zwingend für alle Arbeitnehmer des Betriebs."
+    },
+    {
+     "frage": "Darf der Betriebsrat zu einem Streik für höhere Löhne aufrufen?",
+     "antworten": [
+      "Ja, wenn die Belegschaft zustimmt",
+      "Ja, wenn der Tarifvertrag abgelaufen ist",
+      "Nein, der Betriebsrat muss Arbeitskampfmaßnahmen unterlassen",
+      "Ja, aber nur mit Zustimmung des Arbeitgebers"
+     ],
+     "richtig": 2,
+     "stufe": 1,
+     "erklaerung": "Der Betriebsrat darf nicht streiken und muss ernsthaft verhandeln (§ 74 BetrVG). Streiks sind Sache der Gewerkschaften."
+    },
+    {
+     "frage": "Der Arbeitgeber kündigt, ohne den Betriebsrat vorher anzuhören. Was ist die Folge?",
+     "antworten": [
+      "Die Kündigung ist unwirksam",
+      "Die Kündigung gilt nach einer Woche als erteilt",
+      "Die Kündigung ist wirksam, der Betriebsrat kann nur klagen",
+      "Der Arbeitnehmer muss sofort gehen"
+     ],
+     "richtig": 0,
+     "stufe": 2,
+     "erklaerung": "Ohne Anhörung ist jede Kündigung unwirksam (§ 102 Abs. 1 S. 3 BetrVG)."
+    },
+    {
+     "frage": "Welche Dachorganisation vertritt die Gewerkschaften in Deutschland?",
+     "antworten": [
+      "DGB",
+      "BDA",
+      "Gesamtmetall",
+      "ver.di"
+     ],
+     "richtig": 0,
+     "stufe": 1,
+     "erklaerung": "Der DGB ist die Dachorganisation der Gewerkschaften. Die BDA vertritt die Arbeitgeberverbände."
+    },
+    {
+     "frage": "Wer ist an einen Tarifvertrag gebunden (§ 3 TVG)?",
+     "antworten": [
+      "Alle Arbeitnehmer des Betriebs",
+      "Alle Arbeitgeber der Branche",
+      "Nur die Mitglieder der Tarifvertragsparteien",
+      "Alle Arbeitnehmer des Tarifgebiets"
+     ],
+     "richtig": 2,
+     "stufe": 1,
+     "erklaerung": "Gebunden sind nur Mitglieder beider Seiten (§ 3 TVG). Nur bei Allgemeinverbindlichkeit (§ 5 TVG) gilt der Tarifvertrag für alle."
+    },
+    {
+     "frage": "Was regelt ein Manteltarifvertrag?",
+     "antworten": [
+      "Die Höhe der Löhne und Gehälter je Gruppe",
+      "Allgemeine Arbeitsbedingungen wie Arbeitszeit, Urlaub, Zuschläge und Kündigung",
+      "Nur die Friedenspflicht während der Laufzeit",
+      "Die Arbeitsbedingungen eines einzelnen Betriebs"
+     ],
+     "richtig": 1,
+     "stufe": 2,
+     "erklaerung": "Der Manteltarifvertrag hat eine lange Laufzeit (oft 3 bis 5 Jahre). Die Höhe der Löhne regelt der Lohn- und Gehaltstarifvertrag mit kurzer Laufzeit."
+    },
+    {
+     "frage": "Was bedeutet die Nachwirkung eines Tarifvertrags?",
+     "antworten": [
+      "Der abgelaufene Tarifvertrag gilt weiter, bis eine neue Abmachung vorliegt",
+      "Der Tarifvertrag gilt nur für Gewerkschaftsmitglieder",
+      "Die Friedenspflicht endet sofort mit dem Ablauf",
+      "Der Arbeitgeber darf den Tarif nach Ablauf frei verlassen"
+     ],
+     "richtig": 0,
+     "stufe": 2,
+     "erklaerung": "Nach § 4 Abs. 5 TVG gilt der alte Tarifvertrag weiter, bis eine neue Vereinbarung vorliegt."
+    },
+    {
+     "frage": "Wann ist ein Streik rechtmäßig?",
+     "antworten": [
+      "Wenn eine Gewerkschaft ihn trägt, ein tariflich regelbares Ziel verfolgt wird und keine Friedenspflicht gilt",
+      "Wenn die Belegschaft spontan zustimmt",
+      "Wenn er ein politisches Ziel verfolgt, etwa gegen die Energiepolitik",
+      "Wenn der Betriebsrat ihn ausruft"
+     ],
+     "richtig": 0,
+     "stufe": 2,
+     "erklaerung": "Rechtmäßig ist ein Streik nur mit Gewerkschaft als Träger, tariflichem Ziel, ohne Friedenspflicht und verhältnismäßig. Der Betriebsrat darf nicht streiken (§ 74 BetrVG)."
+    },
+    {
+     "frage": "Ein Unternehmen sperrt 500 Beschäftigte aus, obwohl nur 20 gestreikt haben. Ist das rechtmäßig?",
+     "antworten": [
+      "Ja, weil das Unternehmen durch den Streik Schaden nimmt",
+      "Nein, die Zahl der Ausgesperrten muss etwa der Zahl der Streikenden entsprechen",
+      "Ja, wenn die Aussperrung nur einen Tag dauert",
+      "Ja, wenn nur Gewerkschaftsmitglieder ausgesperrt werden"
+     ],
+     "richtig": 1,
+     "stufe": 3,
+     "erklaerung": "Die Aussperrung muss verhältnismäßig sein: 500 Ausgesperrte bei 20 Streikenden ist unverhältnismäßig. Gewerkschaftsmitglieder dürfen zudem nicht gezielt ausgesperrt werden."
+    },
+    {
+     "frage": "Was ist eine Urabstimmung?",
+     "antworten": [
+      "Eine Abstimmung der Gewerkschaftsmitglieder über Streik oder das Ende eines Streiks",
+      "Eine Abstimmung aller Arbeitnehmer über den Arbeitsvertrag",
+      "Eine Abstimmung des Betriebsrats über eine Kündigung",
+      "Eine Verhandlung zwischen Gewerkschaft und Arbeitgeber vor Gericht"
+     ],
+     "richtig": 0,
+     "stufe": 1,
+     "erklaerung": "Die Gewerkschaftsmitglieder stimmen über den Streik ab (meist mindestens 75 %). Das Gesetz schreibt die Urabstimmung nicht vor; das regelt die Satzung."
+    },
+    {
+     "frage": "Im Betriebsrat stimmen bei einer Abstimmung gleich viele Mitglieder dafür und dagegen. Was gilt?",
+     "antworten": [
+      "Der Antrag ist angenommen.",
+      "Der Antrag ist abgelehnt.",
+      "Der Betriebsratsvorsitzende entscheidet allein.",
+      "Die Abstimmung wird im Betrieb wiederholt."
+     ],
+     "richtig": 1,
+     "stufe": 1,
+     "erklaerung": "Bei Stimmengleichheit ist ein Antrag im Betriebsrat abgelehnt (§ 33 BetrVG, Skript IV, Kollektives Arbeitsrecht)."
+    },
+    {
+     "frage": "Welche Aufgabe hat der Betriebsrat nach § 80 BetrVG?",
+     "antworten": [
+      "Er streikt, wenn der Arbeitgeber die Arbeitszeit ändert.",
+      "Er wählt die Jugend- und Auszubildendenvertretung.",
+      "Er überwacht, dass die Vorschriften zugunsten der Arbeitnehmer eingehalten werden.",
+      "Er schließt Tarifverträge mit der Gewerkschaft ab."
+     ],
+     "richtig": 2,
+     "stufe": 1,
+     "erklaerung": "Nach § 80 BetrVG überwacht der Betriebsrat die Schutzvorschriften, nimmt Beschwerden entgegen und beantragt Maßnahmen beim Arbeitgeber (Skript IV, Kap. 1.1)."
+    },
+    {
+     "frage": "Darf der Betriebsrat Sprechstunden für die Beschäftigten während der Arbeitszeit abhalten?",
+     "antworten": [
+      "Nein, nur außerhalb der Arbeitszeit.",
+      "Nein, das ist nur dem Arbeitgeber erlaubt.",
+      "Ja, aber die Teilnehmer müssen dafür Urlaub nehmen.",
+      "Ja, Zeit und Ort werden mit dem Arbeitgeber vereinbart; wer hingeht, verliert keinen Lohn."
+     ],
+     "richtig": 3,
+     "stufe": 2,
+     "erklaerung": "Nach § 39 BetrVG dürfen Sprechstunden in der Arbeitszeit stattfinden. Für die Teilnahme gibt es keinen Lohnabzug (Skript IV, Kap. 1.1)."
+    },
+    {
+     "frage": "Wie ist die Einigungsstelle zusammengesetzt, wenn Arbeitgeber und Betriebsrat sich nicht einigen?",
+     "antworten": [
+      "Gleich viele Beisitzer von Arbeitgeber und Betriebsrat sowie ein unparteiischer Vorsitzender, auf den sich beide einigen.",
+      "Nur Vertreter des Arbeitgebers und ein Richter.",
+      "Drei Vertreter der Gewerkschaft ohne Beisitzer.",
+      "Der Betriebsratsvorsitzende allein."
+     ],
+     "richtig": 0,
+     "stufe": 2,
+     "erklaerung": "Nach § 76 BetrVG besteht die Einigungsstelle aus gleich vielen Beisitzern und einem unparteiischen Vorsitzenden. Ihr Spruch ersetzt die Einigung (Skript IV, Kollektives Arbeitsrecht)."
+    },
+    {
+     "frage": "Während ein Tarifvertrag noch gilt: Darf die Gewerkschaft einen Streik für eine höhere Lohnforderung aufrufen?",
+     "antworten": [
+      "Ja, ein Streik ist jederzeit erlaubt.",
+      "Ja, aber nur als Warnstreik ohne Dauer.",
+      "Nur wenn der Arbeitgeber vorher ausgesperrt hat.",
+      "Nein, die Friedenspflicht verbietet Arbeitskampfmaßnahmen während der Laufzeit."
+     ],
+     "richtig": 3,
+     "stufe": 2,
+     "erklaerung": "Während der Laufzeit eines Tarifvertrags gilt die Friedenspflicht: Es darf kein Streik und keine Aussperrung stattfinden (Skript IV, Arbeitskampf)."
+    },
+    {
+     "frage": "Was bedeutet die Einwirkungspflicht der Tarifvertragsparteien?",
+     "antworten": [
+      "Der Staat muss Tarifverhandlungen führen.",
+      "Die Parteien müssen ihre Mitglieder dazu anhalten, den Tarifvertrag einzuhalten.",
+      "Der Arbeitgeber muss alle Gewerkschaftsmitglieder einstellen.",
+      "Der Betriebsrat muss den Lohn in der Kanzlei festlegen."
+     ],
+     "richtig": 1,
+     "stufe": 2,
+     "erklaerung": "Die Tarifvertragsparteien müssen ihre Mitglieder zur Erfüllung des Tarifvertrags anhalten (Erfüllungs- bzw. Einwirkungspflicht, Skript IV, Kap. 2.2)."
+    },
+    {
+     "frage": "Mit welcher Zustimmung stimmen Gewerkschaftsmitglieder meist für einen Streik (Urabstimmung)?",
+     "antworten": [
+      "Einfache Mehrheit (mehr als 50 %)",
+      "Mindestens 75 %",
+      "Mindestens 90 %",
+      "Einstimmig (100 %)"
+     ],
+     "richtig": 1,
+     "stufe": 1,
+     "erklaerung": "Laut Skript IV ist die Zustimmung zu einem Streik meist mindestens 75 %. Die genauen Regeln stehen in der Satzung der Gewerkschaft (Arbeitskampf, Ablauf eines Streiks)."
+    },
+    {
+     "frage": "Wo werden Tarifverträge öffentlich eingetragen?",
+     "antworten": [
+      "Im Handelsregister.",
+      "Im Grundbuch.",
+      "Im öffentlichen Tarifregister beim Bundesarbeitsministerium.",
+      "Beim Finanzamt der Kanzlei."
+     ],
+     "richtig": 2,
+     "stufe": 1,
+     "erklaerung": "Nach §§ 6 und 8 TVG wird der Tarifvertrag im öffentlichen Tarifregister eingetragen. Der Arbeitgeber legt ihn im Betrieb aus (Skript IV, Kap. 2.2)."
     }
    ],
    "raetsel": [],
@@ -5547,6 +7174,216 @@ window.LERN_DATEN = {
      "gruppe": "Zeugnis und Arbeitsgericht",
      "ref": "§ 54 ArbGG",
      "text": "Das Verfahren beginnt mit einem Gütetermin. Dort soll möglichst eine Einigung (Vergleich) gefunden werden."
+    },
+    {
+     "gruppe": "Betriebsrat und JAV: Wahl und Größe",
+     "ref": "§ 5 BetrVG",
+     "text": "Arbeitnehmer im Sinne des BetrVG sind Arbeiter, Angestellte und Auszubildende. Nicht mit zählen GmbH-Geschäftsführer, Gesellschafter und leitende Angestellte, z. B. mit Prokura. In der Kanzlei sind es 25 Angestellte und 5 Azubis, also 30 Arbeitnehmer; die Prokuristin zählt nicht."
+    },
+    {
+     "gruppe": "Betriebsrat und JAV: Wahl und Größe",
+     "ref": "§ 7, § 8 BetrVG",
+     "text": "Wahlberechtigt sind alle Arbeitnehmer ab 16 Jahren. Wählbar ist, wer mindestens 6 Monate im Betrieb ist und wahlberechtigt ist. In der Kanzlei sind 30 wahlberechtigt und 28 wählbar, weil 2 Mitarbeiter erst vor zwei Monaten eingestellt wurden."
+    },
+    {
+     "gruppe": "Betriebsrat und JAV: Wahl und Größe",
+     "ref": "§ 1, § 60 BetrVG",
+     "text": "Ein Betriebsrat wird gewählt, wenn mindestens 5 ständige wahlberechtigte Arbeitnehmer da sind, davon 3 wählbar. Eine JAV gibt es, wenn mindestens 5 Arbeitnehmer unter 18 oder Auszubildende unter 25 sind und ein Betriebsrat besteht."
+    },
+    {
+     "gruppe": "Betriebsrat und JAV: Wahl und Größe",
+     "ref": "§ 9, § 62 BetrVG",
+     "text": "Der Betriebsrat hat bei 5 bis 20 Wahlberechtigten 1 Mitglied, bei 21 bis 50 3, bei 51 bis 100 5 und bei 101 bis 200 7. Die JAV hat bei 5 bis 20 Berechtigten 1 Mitglied, bei 21 bis 50 3. In der Kanzlei sind es 3 BR-Mitglieder und 1 JAV-Mitglied."
+    },
+    {
+     "gruppe": "Betriebsrat und JAV: Wahl und Größe",
+     "ref": "§ 13, § 64 BetrVG",
+     "text": "Der Betriebsrat wird regelmäßig alle 4 Jahre vom 1. März bis 31. Mai gewählt. Die JAV wird alle 2 Jahre vom 1. Oktober bis 30. November gewählt. Außerhalb dieser Zeit ist eine Wahl möglich, z. B. wenn noch kein Betriebsrat besteht."
+    },
+    {
+     "gruppe": "Betriebsrat und JAV: Wahl und Größe",
+     "ref": "§ 14, § 14a BetrVG",
+     "text": "Die Wahl ist geheim und unmittelbar. Bei nur einem Wahlvorschlag oder im vereinfachten Verfahren gilt Mehrheitswahl. Das vereinfachte Verfahren gilt für Betriebe mit 5 bis 100 Arbeitnehmern."
+    },
+    {
+     "gruppe": "Betriebsrat und JAV: Wahl und Größe",
+     "ref": "§ 15 BetrVG",
+     "text": "Die Zusammensetzung soll möglichst alle Organisationsbereiche und Beschäftigungsarten abbilden. Das Geschlecht in der Minderheit muss mindestens seinem Anteil entsprechend vertreten sein."
+    },
+    {
+     "gruppe": "Betriebsrat und JAV: Wahl und Größe",
+     "ref": "§ 61 BetrVG",
+     "text": "Zur JAV wahlberechtigt sind Jugendliche unter 18 und Auszubildende unter 25. Gewählt werden dürfen alle Arbeitnehmer unter 25; Betriebsratsmitglieder dürfen nicht zugleich gewählt werden."
+    },
+    {
+     "gruppe": "Betriebsrat und JAV: Wahl und Größe",
+     "ref": "§ 27, §§ 106 f. BetrVG",
+     "text": "Der Betriebsausschuss führt ab 9 BR-Mitgliedern die laufenden Geschäfte. Der Wirtschaftsausschuss gibt es in Unternehmen mit mehr als 100 ständig beschäftigten Arbeitnehmern und hat 3 bis 7 Mitglieder. In der Kanzlei gibt es weder das eine noch das andere."
+    },
+    {
+     "gruppe": "Betriebsrat und JAV: Wahl und Größe",
+     "ref": "Übung Industrie-GmbH und Elektrofix GmbH",
+     "text": "Industrie-GmbH: 147 wahlberechtigte Arbeitnehmer, 132 wählbar; BR 7 Mitglieder, JAV 1 Mitglied, Wirtschaftsausschuss ja. Elektrofix GmbH: 51 Arbeitnehmer, 12 JAV-wahlberechtigt; BR 5 Mitglieder, JAV 1 Mitglied, kein Wirtschaftsausschuss."
+    },
+    {
+     "gruppe": "Betriebsrat: Rechte, Betriebsvereinbarung und Kündigung",
+     "ref": "§ 87 BetrVG",
+     "text": "Beim Mitbestimmungsrecht darf der Arbeitgeber z. B. Arbeitszeit, Pausen und Urlaubsgrundsätze nicht ohne Zustimmung des Betriebsrats einführen. Gibt es keine Einigung, entscheidet die Einigungsstelle (§ 87 Abs. 2). Das ist das stärkste Recht des Betriebsrats."
+    },
+    {
+     "gruppe": "Betriebsrat: Rechte, Betriebsvereinbarung und Kündigung",
+     "ref": "§ 99 BetrVG",
+     "text": "Bei Einstellung, Eingruppierung, Umgruppierung oder Versetzung kann der Betriebsrat die Zustimmung innerhalb einer Woche schriftlich mit Gründen verweigern. Dann muss der Arbeitgeber das Arbeitsgericht anrufen."
+    },
+    {
+     "gruppe": "Betriebsrat: Rechte, Betriebsvereinbarung und Kündigung",
+     "ref": "§ 90, § 92 BetrVG",
+     "text": "Beim Informations- und Beratungsrecht muss der Arbeitgeber z. B. bei Bauvorhaben (§ 90) oder der Personalplanung (§ 92) rechtzeitig informieren und beraten. Der Betriebsrat kann einen Bau aber nicht verhindern."
+    },
+    {
+     "gruppe": "Betriebsrat: Rechte, Betriebsvereinbarung und Kündigung",
+     "ref": "§ 111, § 112 BetrVG",
+     "text": "Bei Betriebsänderungen, z. B. einer Fusion, kann der Betriebsrat Beratung verlangen und einen Sozialplan erzwingen (§ 112). Die Fusion selbst kann er nicht verhindern."
+    },
+    {
+     "gruppe": "Betriebsrat: Rechte, Betriebsvereinbarung und Kündigung",
+     "ref": "§ 102 BetrVG",
+     "text": "Vor jeder Kündigung muss der Arbeitgeber den Betriebsrat anhören und die Gründe nennen. Ohne Anhörung ist die Kündigung unwirksam (§ 102 Abs. 1). Die Frist beträgt 1 Woche bei ordentlicher und 3 Tage bei außerordentlicher Kündigung."
+    },
+    {
+     "gruppe": "Betriebsrat: Rechte, Betriebsvereinbarung und Kündigung",
+     "ref": "§ 102 Abs. 3 und 5 BetrVG",
+     "text": "Widerspruchsgründe sind z. B. eine fehlerhafte Sozialauswahl oder eine Weiterbeschäftigung auf einem anderen Arbeitsplatz. Verlangt der Arbeitnehmer das, muss er bis zum Ende des Verfahrens weiterbeschäftigt werden."
+    },
+    {
+     "gruppe": "Betriebsrat: Rechte, Betriebsvereinbarung und Kündigung",
+     "ref": "§ 4 KSchG",
+     "text": "Der Arbeitnehmer kann innerhalb von 3 Wochen nach Zugang der Kündigung beim Arbeitsgericht Kündigungsschutzklage erheben. Gewinnt er, wird er weiterbeschäftigt."
+    },
+    {
+     "gruppe": "Betriebsrat: Rechte, Betriebsvereinbarung und Kündigung",
+     "ref": "§ 77 BetrVG",
+     "text": "Die Betriebsvereinbarung ist ein schriftlicher Vertrag zwischen Arbeitgeber und Betriebsrat. Sie gilt unmittelbar und zwingend für alle Arbeitnehmer des Betriebs. Löhne, die üblicherweise im Tarifvertrag stehen, dürfen nicht Gegenstand sein (§ 77 Abs. 3)."
+    },
+    {
+     "gruppe": "Betriebsrat: Rechte, Betriebsvereinbarung und Kündigung",
+     "ref": "§ 74 BetrVG",
+     "text": "Der Betriebsrat darf nicht streiken. Er muss Arbeitskampfmaßnahmen unterlassen und ernsthaft verhandeln. Streiks organisieren die Gewerkschaften."
+    },
+    {
+     "gruppe": "Betriebsrat: Rechte, Betriebsvereinbarung und Kündigung",
+     "ref": "§§ 30, 40, 43 BetrVG",
+     "text": "Sitzungen finden in der Regel während der Arbeitszeit statt (§ 30). Der Arbeitgeber trägt alle Kosten der Betriebsratsarbeit (§ 40). Die Betriebsversammlung findet einmal im Kalendervierteljahr statt (§ 43)."
+    },
+    {
+     "gruppe": "Tarifvertrag und Arbeitskampf",
+     "ref": "Art. 9 Abs. 3 GG, § 2 TVG",
+     "text": "Tarifparteien sind Gewerkschaften (z. B. ver.di, IG Metall) sowie Arbeitgeberverbände oder einzelne Arbeitgeber. Die Mitgliedschaft ist freiwillig. Dachverbände sind der DGB für die Gewerkschaften und die BDA für die Arbeitgeberverbände."
+    },
+    {
+     "gruppe": "Tarifvertrag und Arbeitskampf",
+     "ref": "§ 1 TVG",
+     "text": "Ein Tarifvertrag ist ein schriftlicher Vertrag zwischen Gewerkschaft und Arbeitgeberverband oder einzelnem Arbeitgeber. Er regelt die Rechte und Pflichten der Parteien und die Arbeitsverhältnisse selbst."
+    },
+    {
+     "gruppe": "Tarifvertrag und Arbeitskampf",
+     "ref": "§ 1 TVG, Funktionen",
+     "text": "Tarifverträge haben eine Schutzfunktion (Mindestbedingungen), eine Ordnungsfunktion (einheitliche Bedingungen), eine Friedensfunktion (keine Streiks während der Laufzeit) und eine Verteilungsfunktion."
+    },
+    {
+     "gruppe": "Tarifvertrag und Arbeitskampf",
+     "ref": "§ 3 TVG",
+     "text": "Gebunden sind nur Mitglieder: Arbeitnehmer in der Gewerkschaft und Arbeitgeber im Verband oder mit eigenem Vertrag. Viele Arbeitgeber nehmen den Tarifvertrag über eine Klausel im Arbeitsvertrag auch für Nichtmitglieder in Bezug."
+    },
+    {
+     "gruppe": "Tarifvertrag und Arbeitskampf",
+     "ref": "§ 5 TVG",
+     "text": "Das Bundesministerium für Arbeit und Soziales kann einen Tarifvertrag für allgemeinverbindlich erklären, wenn das im öffentlichen Interesse geboten ist. Dann gilt er für alle Arbeitnehmer und Arbeitgeber der Branche, auch für Nichtmitglieder."
+    },
+    {
+     "gruppe": "Tarifvertrag und Arbeitskampf",
+     "ref": "§ 4 Abs. 3, § 4 Abs. 5 TVG",
+     "text": "Tarifverträge sind Mindestbedingungen (Unabdingbarkeit); abweichen darf man nur zugunsten des Arbeitnehmers (Günstigkeitsprinzip). Ist ein Tarifvertrag abgelaufen, gilt er nach (Nachwirkung), bis eine neue Abmachung vorliegt."
+    },
+    {
+     "gruppe": "Tarifvertrag und Arbeitskampf",
+     "ref": "Tarifarten nach Inhalt",
+     "text": "Der Lohn- und Gehaltstarifvertrag regelt die Höhe der Löhne, meist mit ca. 1 Jahr Laufzeit. Der Manteltarifvertrag regelt Arbeitszeit, Urlaub, Zuschläge und Kündigung, oft mit 3 bis 5 Jahren Laufzeit."
+    },
+    {
+     "gruppe": "Tarifvertrag und Arbeitskampf",
+     "ref": "Streik (Begriff)",
+     "text": "Ein Streik ist eine planmäßig durchgeführte Arbeitsniederlegung von mehreren Arbeitnehmern mit tarifpolitischen Zielen. Die Gewerkschaft organisiert ihn; er endet mit der Wiederaufnahme der Arbeit."
+    },
+    {
+     "gruppe": "Tarifvertrag und Arbeitskampf",
+     "ref": "Ablauf eines Streiks",
+     "text": "Ablauf: Scheitern der Verhandlungen und der Schlichtung, Urabstimmung, Streikbeschluss, Streik, weitere Verhandlungen, Einigung und Urabstimmung über das Ende. Die Urabstimmung schreibt die Satzung der Gewerkschaft vor, nicht das Gesetz."
+    },
+    {
+     "gruppe": "Tarifvertrag und Arbeitskampf",
+     "ref": "Rechtmäßiger Streik",
+     "text": "Rechtmäßig ist ein Streik nur, wenn eine Gewerkschaft ihn trägt, ein tariflich regelbares Ziel verfolgt, keine Friedenspflicht gilt und er verhältnismäßig ist. Ein wilder Streik ohne Gewerkschaft ist nicht rechtmäßig. Der Betriebsrat darf nicht streiken (§ 74 BetrVG)."
+    },
+    {
+     "gruppe": "Tarifvertrag und Arbeitskampf",
+     "ref": "Streikarten",
+     "text": "Vollstreik und Schwerpunktstreik sind rechtmäßig; beim Schwerpunktstreik streiken nur bestimmte Abteilungen. Der Generalstreik mit politischen Zielen ist nicht rechtmäßig. Der Sympathiestreik ist grundsätzlich unzulässig, im Einzelfall aber bei Verhältnismäßigkeit erlaubt."
+    },
+    {
+     "gruppe": "Tarifvertrag und Arbeitskampf",
+     "ref": "Warnstreik",
+     "text": "Ein Warnstreik ist eine kurze Arbeitsniederlegung (z. B. 30 Minuten), um Druck in den Verhandlungen zu machen. Er ist nach Ende der Friedenspflicht zulässig, auch während der Verhandlungen."
+    },
+    {
+     "gruppe": "Tarifvertrag und Arbeitskampf",
+     "ref": "Aussperrung",
+     "text": "Der Arbeitgeber darf nur als Abwehr auf einen Streik aussperren, und zwar verhältnismäßig. Gewerkschaftsmitglieder dürfen nicht gezielt ausgesperrt werden, und nach dem Ende müssen alle wieder beschäftigt werden. Während der Aussperrung ruht das Arbeitsverhältnis; Gewerkschaftsmitglieder erhalten Streikgeld."
+    },
+    {
+     "gruppe": "Betriebsrat und JAV: Wahl und Größe",
+     "ref": "§ 80, § 70 BetrVG",
+     "text": "Der Betriebsrat überwacht, ob Schutzvorschriften zugunsten der Arbeitnehmer eingehalten werden, nimmt Beschwerden an und beantragt Maßnahmen beim Arbeitgeber. Die JAV vertritt die jungen Beschäftigten im Betriebsrat und stellt Anträge für Jugendliche."
+    },
+    {
+     "gruppe": "Betriebsrat und JAV: Wahl und Größe",
+     "ref": "§ 33 BetrVG",
+     "text": "Der Betriebsrat fasst Beschlüsse mit der Mehrheit der anwesenden Mitglieder. Er ist beschlussfähig, wenn mindestens die Hälfte teilnimmt. Bei Stimmengleichheit ist der Antrag abgelehnt."
+    },
+    {
+     "gruppe": "Betriebsrat: Rechte, Betriebsvereinbarung und Kündigung",
+     "ref": "§ 39 BetrVG",
+     "text": "Der Betriebsrat darf Sprechstunden während der Arbeitszeit anbieten. Zeit und Ort werden mit dem Arbeitgeber vereinbart. Wer die Sprechstunde besucht, erhält keinen Lohnabzug."
+    },
+    {
+     "gruppe": "Betriebsrat: Rechte, Betriebsvereinbarung und Kündigung",
+     "ref": "§ 76 BetrVG",
+     "text": "Die Einigungsstelle hat gleich viele Beisitzer von Arbeitgeber und Betriebsrat und einen unparteiischen Vorsitzenden, auf den sich beide einigen. Ihr Spruch ersetzt in Mitbestimmungsfragen die Einigung. Das ist schneller als ein Gerichtsverfahren."
+    },
+    {
+     "gruppe": "Tarifvertrag und Arbeitskampf",
+     "ref": "Friedenspflicht",
+     "text": "Während der Laufzeit eines Tarifvertrags darf keine Seite Streik oder Aussperrung durchführen. Ist die Friedenspflicht vorbei, sind Arbeitskampfmaßnahmen wieder möglich. Ein Warnstreik während der Friedenspflicht ist daher unzulässig."
+    },
+    {
+     "gruppe": "Tarifvertrag und Arbeitskampf",
+     "ref": "Erfüllungs- und Einwirkungspflicht",
+     "text": "Die Tarifparteien müssen ihre Mitglieder dazu bringen, den Tarifvertrag einzuhalten. Der Staat greift nicht in Tarifverhandlungen ein. Man nennt das Tarifautonomie."
+    },
+    {
+     "gruppe": "Tarifvertrag und Arbeitskampf",
+     "ref": "§§ 6, 8 TVG",
+     "text": "Tarifverträge werden in einem öffentlichen Tarifregister eingetragen. Der Arbeitgeber legt den Tarifvertrag im Betrieb aus."
+    },
+    {
+     "gruppe": "Tarifvertrag und Arbeitskampf",
+     "ref": "Urabstimmung im Streikablauf",
+     "text": "Vor einem Streik stimmen die Mitglieder ab, meist sind mindestens 75 % Zustimmung nötig. Für das Ende eines Streiks reichen meist mindestens 25 %. Die genauen Regeln stehen in der Satzung der Gewerkschaft."
+    },
+    {
+     "gruppe": "Tarifvertrag und Arbeitskampf",
+     "ref": "Lohn- und Gehaltsrahmentarifvertrag",
+     "text": "Er legt fest, welche Anforderungen für die Einstufung in eine Lohn- oder Gehaltsgruppe erfüllt sein müssen. Die Höhe des Lohns steht im Lohntarifvertrag."
     }
    ],
    "kurz": "Sozialkunde",
@@ -5714,6 +7551,55 @@ window.LERN_DATEN = {
      "pruefung": "gering",
      "pruefungText": "Zeugnisnoten und Instanzenzug werden eher als Kurzfragen in WiSo/Zwischenprüfung gefragt.",
      "quelle": "Lernregister"
+    },
+    "Betriebsrat und JAV: Wahl und Größe": {
+     "ueberblick": "Das BetrVG regelt, wer einen Betriebsrat und eine JAV wählen darf und wie groß das Gremium ist. Die Größe hängt von der Zahl der wahlberechtigten Arbeitnehmer ab. Die Zählregeln (§ 5 BetrVG) sind der häufigste Fehler.",
+     "achten": [
+      "Zuerst zählen: Auszubildende zählen mit, Prokuristen und GmbH-Geschäftsführer nicht.",
+      "Wahlberechtigt zum BR ab 16 Jahren; wählbar ab 18 Jahren und 6 Monaten im Betrieb.",
+      "Wahlzeiten: BR alle 4 Jahre (März bis Mai), JAV alle 2 Jahre (Oktober bis November).",
+      "Größe: Wahlberechtigte in Stufen zählen (5–20, 21–50, 51–100, 101–200)."
+     ],
+     "fallen": [
+      "Die JAV wird von Jugendlichen unter 18 und Azubis unter 25 gewählt, gewählt werden alle unter 25.",
+      "Ein Wirtschaftsausschuss gibt es erst ab mehr als 100 ständig beschäftigten Arbeitnehmern.",
+      "Leiharbeitnehmer zählen nach mehr als 3 Monaten Einsatz zur Wahl."
+     ],
+     "pruefung": "hoch",
+     "pruefungText": "Zählaufgaben zu Betriebsrat und JAV mit Rechenweg sind typische Prüfungsfragen.",
+     "quelle": "Unterlagen"
+    },
+    "Betriebsrat: Rechte, Betriebsvereinbarung und Kündigung": {
+     "ueberblick": "Der Betriebsrat hat drei Arten von Rechten: Mitbestimmung, Zustimmung oder Widerspruch sowie Information und Beratung. Bei jeder Kündigung ist die Anhörung Pflicht. Der Betriebsrat darf nicht streiken.",
+     "achten": [
+      "Rechte einordnen: Mitbestimmung (stärkste), Zustimmung/Widerspruch, Information/Beratung (schwächste).",
+      "Kündigung: Anhörung vor jeder Kündigung; Frist 1 Woche (ordentlich), 3 Tage (außerordentlich).",
+      "Betriebsvereinbarung: schriftlich, gilt für alle Arbeitnehmer, keine tarifüblichen Löhne.",
+      "Im Fall: zuerst das Recht nennen, dann die Handlung des Betriebsrats (zustimmen, widersprechen, Einigungsstelle)."
+     ],
+     "fallen": [
+      "Ohne Anhörung ist jede Kündigung unwirksam, auch wenn sie sonst begründet wäre.",
+      "Der Betriebsrat darf nicht streiken; Streiks sind Sache der Gewerkschaft."
+     ],
+     "pruefung": "hoch",
+     "pruefungText": "Fallaufgaben, bei denen du Recht und Handlung des Betriebsrats zuordnest, sind typische Klausurfragen.",
+     "quelle": "Unterlagen"
+    },
+    "Tarifvertrag und Arbeitskampf": {
+     "ueberblick": "Tarifverträge werden von Gewerkschaften und Arbeitgebern ausgehandelt. Sie gelten grundsätzlich nur für Mitglieder, außer sie werden für allgemeinverbindlich erklärt. Streik und Aussperrung sind die Mittel des Arbeitskampfs und unterliegen strengen Regeln.",
+     "achten": [
+      "Tarifbindung prüfen: nur Mitglieder auf beiden Seiten (§ 3 TVG).",
+      "Tarifarten: Lohntarif kurz (ca. 1 Jahr), Manteltarif lang (3–5 Jahre).",
+      "Rechtmäßigkeit prüfen: Gewerkschaft, tarifliches Ziel, keine Friedenspflicht, Verhältnismäßigkeit.",
+      "Aussperrung nur als Abwehr, verhältnismäßig, nicht gegen Gewerkschaftsmitglieder gezielt."
+     ],
+     "fallen": [
+      "Ein wilder Streik ohne Gewerkschaft ist nicht rechtmäßig; der Betriebsrat darf nicht streiken.",
+      "Die Urabstimmung schreibt das Gesetz nicht vor, sondern die Satzung der Gewerkschaft."
+     ],
+     "pruefung": "mittel",
+     "pruefungText": "Die Streikarten und die Bedingungen für einen rechtmäßigen Streik werden häufig abgefragt.",
+     "quelle": "Unterlagen"
     }
    }
   },
@@ -5838,184 +7724,184 @@ window.LERN_DATEN = {
     }
    ],
    "karten": [
-     {
-       "vorne": "Form A und Form B nach DIN 5008",
-       "hinten": "Form A: Briefkopf 27 mm, Falzmarken 87 und 192 mm. Form B: Briefkopf 45 mm, Falzmarken 105 und 210 mm. Lochmarke immer 148,5 mm, linker Rand 25 mm."
-     },
-     {
-       "vorne": "Aufbau eines Geschäftsbriefs",
-       "hinten": "Briefkopf, Anschriftfeld (höchstens 6 Zeilen), Informationsblock mit Datum, Betreff, Anrede mit Komma, Text, Gruß ohne Komma, Firma und Unterschrift, Anlagen- und Verteilvermerk."
-     },
-     {
-       "vorne": "Betreff, Anrede und Absätze",
-       "hinten": "Betreff ohne das Wort „Betreff“ und ohne Punkt, davor 2 Leerzeilen. Nach der Anrede 1 Leerzeile, Absätze durch 1 Leerzeile getrennt."
-     },
-     {
-       "vorne": "An, Cc und Bcc",
-       "hinten": "An: Empfänger. Cc: zur Kenntnis, für alle sichtbar. Bcc: verdeckt, z. B. bei Empfängern, die sich nicht kennen. Der Betreff wird immer ausgefüllt."
-     },
-     {
-       "vorne": "Zahlen richtig schreiben",
-       "hinten": "Datum 2026-11-30 oder 30.11.2026, Uhrzeit 08:30 Uhr, Betrag 1.250,00 €, IBAN in Viererblöcken, Postfach in Zweiergruppen von rechts, Prozent mit Leerzeichen: 19 %."
-     },
-     {
-       "vorne": "Striche und Abkürzungen",
-       "hinten": "Bindestrich ohne Leerzeichen (USt-Voranmeldung), Strich für „bis“: 8–12 Uhr, Schrägstrich ohne Leerzeichen (2025/2026). Abkürzungen mit Leerzeichen: z. B., d. h."
-     },
-     {
-       "vorne": "Pflichtangaben auf Geschäftsbriefen",
-       "hinten": "e. K.: Firma, Rechtsformzusatz, Ort, Registergericht, HR-Nummer (§ 37a HGB). GmbH zusätzlich alle Geschäftsführer (§ 35a GmbHG). AG zusätzlich Vorstand und Aufsichtsratsvorsitz (§ 80 AktG). Gilt auch für E-Mails."
-     },
-     {
-       "vorne": "Terminbestätigung an einen Mandanten",
-       "hinten": "Datum, Uhrzeit und Ort nennen, die telefonische Vereinbarung bestätigen, an mitzubringende Unterlagen erinnern und um rechtzeitige Absage bitten. Unterschrift z. B. „i. A. M. Mustermann“."
-     }
+    {
+     "vorne": "Form A und Form B nach DIN 5008",
+     "hinten": "Form A: Briefkopf 27 mm, Falzmarken 87 und 192 mm. Form B: Briefkopf 45 mm, Falzmarken 105 und 210 mm. Lochmarke immer 148,5 mm, linker Rand 25 mm."
+    },
+    {
+     "vorne": "Aufbau eines Geschäftsbriefs",
+     "hinten": "Briefkopf, Anschriftfeld (höchstens 6 Zeilen), Informationsblock mit Datum, Betreff, Anrede mit Komma, Text, Gruß ohne Komma, Firma und Unterschrift, Anlagen- und Verteilvermerk."
+    },
+    {
+     "vorne": "Betreff, Anrede und Absätze",
+     "hinten": "Betreff ohne das Wort „Betreff“ und ohne Punkt, davor 2 Leerzeilen. Nach der Anrede 1 Leerzeile, Absätze durch 1 Leerzeile getrennt."
+    },
+    {
+     "vorne": "An, Cc und Bcc",
+     "hinten": "An: Empfänger. Cc: zur Kenntnis, für alle sichtbar. Bcc: verdeckt, z. B. bei Empfängern, die sich nicht kennen. Der Betreff wird immer ausgefüllt."
+    },
+    {
+     "vorne": "Zahlen richtig schreiben",
+     "hinten": "Datum 2026-11-30 oder 30.11.2026, Uhrzeit 08:30 Uhr, Betrag 1.250,00 €, IBAN in Viererblöcken, Postfach in Zweiergruppen von rechts, Prozent mit Leerzeichen: 19 %."
+    },
+    {
+     "vorne": "Striche und Abkürzungen",
+     "hinten": "Bindestrich ohne Leerzeichen (USt-Voranmeldung), Strich für „bis“: 8–12 Uhr, Schrägstrich ohne Leerzeichen (2025/2026). Abkürzungen mit Leerzeichen: z. B., d. h."
+    },
+    {
+     "vorne": "Pflichtangaben auf Geschäftsbriefen",
+     "hinten": "e. K.: Firma, Rechtsformzusatz, Ort, Registergericht, HR-Nummer (§ 37a HGB). GmbH zusätzlich alle Geschäftsführer (§ 35a GmbHG). AG zusätzlich Vorstand und Aufsichtsratsvorsitz (§ 80 AktG). Gilt auch für E-Mails."
+    },
+    {
+     "vorne": "Terminbestätigung an einen Mandanten",
+     "hinten": "Datum, Uhrzeit und Ort nennen, die telefonische Vereinbarung bestätigen, an mitzubringende Unterlagen erinnern und um rechtzeitige Absage bitten. Unterschrift z. B. „i. A. M. Mustermann“."
+    }
    ],
    "quiz": [
-     {
-       "frage": "Wie hoch ist der Briefkopf beim Geschäftsbrief nach DIN 5008, Form A?",
-       "antworten": [
-         "45 mm",
-         "32 mm",
-         "50 mm",
-         "27 mm"
-       ],
-       "richtig": 3,
-       "stufe": 2,
-       "erklaerung": "Form A hat einen kleinen Briefkopf von 27 mm, Form B einen hohen von 45 mm."
-     },
-     {
-       "frage": "Wie schreibst du den Betreff in einem Geschäftsbrief nach DIN 5008?",
-       "antworten": [
-         "Ohne das Wort „Betreff“ und ohne Schlusspunkt",
-         "Mit „Betreff:“ davor",
-         "In Großbuchstaben mit Punkt",
-         "Unterstrichen mit „Betr.“"
-       ],
-       "richtig": 0,
-       "stufe": 1,
-       "erklaerung": "Der Betreff steht ohne Leitwort und ohne Punkt; davor stehen zwei Leerzeilen."
-     },
-     {
-       "frage": "Wie steht die Grußformel richtig am Ende eines Briefes?",
-       "antworten": [
-         "Mit freundlichen Grüßen,",
-         "Mit freundlichen Grüßen!",
-         "Mit freundlichen Grüßen",
-         "mit freundlichen Grüßen."
-       ],
-       "richtig": 2,
-       "stufe": 1,
-       "erklaerung": "Die Grußformel steht ohne Komma; nach der Anrede dagegen folgt ein Komma."
-     },
-     {
-       "frage": "Wie viele Zeilen darf das Anschriftfeld höchstens haben?",
-       "antworten": [
-         "6 Zeilen ohne Leerzeile",
-         "4 Zeilen",
-         "9 Zeilen",
-         "Beliebig viele"
-       ],
-       "richtig": 0,
-       "stufe": 2,
-       "erklaerung": "Das Anschriftfeld (85 × 45 mm) hat höchstens 6 Zeilen ohne Leerzeile."
-     },
-     {
-       "frage": "Welche Schreibweise für einen Prozentsatz entspricht DIN 5008?",
-       "antworten": [
-         "19 %",
-         "19%",
-         "19 v.H.%",
-         "19-%"
-       ],
-       "richtig": 0,
-       "stufe": 1,
-       "erklaerung": "Zwischen Zahl und Prozentzeichen steht ein Leerzeichen. Nur bei Ableitungen wie „19%ige“ fällt es weg."
-     },
-     {
-       "frage": "Wie wird eine IBAN nach DIN 5008 geschrieben?",
-       "antworten": [
-         "DE1234567890123456789 0",
-         "DE-12-3456-7890-1234-5678-90",
-         "DE12 3456 7890 1234 5678 90",
-         "DE 12 34 56 78 90 12 34 56 78 90"
-       ],
-       "richtig": 2,
-       "stufe": 2,
-       "erklaerung": "Die IBAN steht in Viererblöcken mit Leerzeichen."
-     },
-     {
-       "frage": "Du schreibst eine E-Mail an mehrere Mandanten, die sich nicht kennen. Wohin gehören ihre Adressen?",
-       "antworten": [
-         "In das Feld An",
-         "In das Feld Cc",
-         "In die Betreffzeile",
-         "In das Feld Bcc"
-       ],
-       "richtig": 3,
-       "stufe": 2,
-       "erklaerung": "Bei Bcc sehen die Empfänger die anderen Adressen nicht. Das schützt die Daten und die Verschwiegenheit (§ 57 StBerG)."
-     },
-     {
-       "frage": "Was muss eine GmbH auf ihren Geschäftsbriefen und geschäftlichen E-Mails angeben?",
-       "antworten": [
-         "Nur Name und Anschrift",
-         "Nur die Steuernummer",
-         "Nur den Geschäftsführer mit Unterschrift",
-         "Rechtsform, Sitz, Registergericht, Registernummer und alle Geschäftsführer"
-       ],
-       "richtig": 3,
-       "stufe": 3,
-       "erklaerung": "Die Pflichtangaben stehen in § 35a GmbHG und gelten auch für E-Mails."
-     },
-     {
-       "frage": "Bei welcher Höhe liegt die Lochmarke auf einem DIN-A4-Geschäftsbrief?",
-       "antworten": [
-         "105 mm",
-         "87 mm",
-         "148,5 mm",
-         "210 mm"
-       ],
-       "richtig": 2,
-       "stufe": 3,
-       "erklaerung": "Die Lochmarke liegt bei Form A und Form B immer bei 148,5 mm; die Falzmarken unterscheiden sich."
-     },
-     {
-       "frage": "Welche Abkürzung ist nach DIN 5008 richtig geschrieben?",
-       "antworten": [
-         "z. B.",
-         "z.B.",
-         "zB",
-         "z.b."
-       ],
-       "richtig": 0,
-       "stufe": 1,
-       "erklaerung": "Mehrteilige Abkürzungen erhalten ein Leerzeichen: z. B., d. h., u. a."
-     },
-     {
-       "frage": "Ein Mandant schickt dir eine E-Mail mit drei Fragen. Wie antwortest du am besten?",
-       "antworten": [
-         "Nummeriert, der Reihe nach, einfach und mit Rechtsgrundlage",
-         "In einem langen Absatz ohne Gliederung",
-         "Nur mit einem Verweis auf das Gesetz",
-         "Telefonisch, schriftlich niemals"
-       ],
-       "richtig": 0,
-       "stufe": 1,
-       "erklaerung": "Fragen nummeriert beantworten, Rechtsgrundlage nennen und für Weiteres ein Gespräch anbieten."
-     },
-     {
-       "frage": "Wie verschickst du vertrauliche Unterlagen eines Mandanten per E-Mail?",
-       "antworten": [
-         "Als normale E-Mail mit Cc an den Chef",
-         "Gar nicht, nur per Fax",
-         "Nur verschlüsselt",
-         "Unverschlüsselt, wenn der Betreff „vertraulich“ lautet"
-       ],
-       "richtig": 2,
-       "stufe": 2,
-       "erklaerung": "Steuerberater und ihre Mitarbeiter sind zur Verschwiegenheit verpflichtet, § 57 StBerG, § 203 StGB."
-     }
+    {
+     "frage": "Wie hoch ist der Briefkopf beim Geschäftsbrief nach DIN 5008, Form A?",
+     "antworten": [
+      "45 mm",
+      "32 mm",
+      "50 mm",
+      "27 mm"
+     ],
+     "richtig": 3,
+     "stufe": 2,
+     "erklaerung": "Form A hat einen kleinen Briefkopf von 27 mm, Form B einen hohen von 45 mm."
+    },
+    {
+     "frage": "Wie schreibst du den Betreff in einem Geschäftsbrief nach DIN 5008?",
+     "antworten": [
+      "Ohne das Wort „Betreff“ und ohne Schlusspunkt",
+      "Mit „Betreff:“ davor",
+      "In Großbuchstaben mit Punkt",
+      "Unterstrichen mit „Betr.“"
+     ],
+     "richtig": 0,
+     "stufe": 1,
+     "erklaerung": "Der Betreff steht ohne Leitwort und ohne Punkt; davor stehen zwei Leerzeilen."
+    },
+    {
+     "frage": "Wie steht die Grußformel richtig am Ende eines Briefes?",
+     "antworten": [
+      "Mit freundlichen Grüßen,",
+      "Mit freundlichen Grüßen!",
+      "Mit freundlichen Grüßen",
+      "mit freundlichen Grüßen."
+     ],
+     "richtig": 2,
+     "stufe": 1,
+     "erklaerung": "Die Grußformel steht ohne Komma; nach der Anrede dagegen folgt ein Komma."
+    },
+    {
+     "frage": "Wie viele Zeilen darf das Anschriftfeld höchstens haben?",
+     "antworten": [
+      "6 Zeilen ohne Leerzeile",
+      "4 Zeilen",
+      "9 Zeilen",
+      "Beliebig viele"
+     ],
+     "richtig": 0,
+     "stufe": 2,
+     "erklaerung": "Das Anschriftfeld (85 × 45 mm) hat höchstens 6 Zeilen ohne Leerzeile."
+    },
+    {
+     "frage": "Welche Schreibweise für einen Prozentsatz entspricht DIN 5008?",
+     "antworten": [
+      "19 %",
+      "19%",
+      "19 v.H.%",
+      "19-%"
+     ],
+     "richtig": 0,
+     "stufe": 1,
+     "erklaerung": "Zwischen Zahl und Prozentzeichen steht ein Leerzeichen. Nur bei Ableitungen wie „19%ige“ fällt es weg."
+    },
+    {
+     "frage": "Wie wird eine IBAN nach DIN 5008 geschrieben?",
+     "antworten": [
+      "DE1234567890123456789 0",
+      "DE-12-3456-7890-1234-5678-90",
+      "DE12 3456 7890 1234 5678 90",
+      "DE 12 34 56 78 90 12 34 56 78 90"
+     ],
+     "richtig": 2,
+     "stufe": 2,
+     "erklaerung": "Die IBAN steht in Viererblöcken mit Leerzeichen."
+    },
+    {
+     "frage": "Du schreibst eine E-Mail an mehrere Mandanten, die sich nicht kennen. Wohin gehören ihre Adressen?",
+     "antworten": [
+      "In das Feld An",
+      "In das Feld Cc",
+      "In die Betreffzeile",
+      "In das Feld Bcc"
+     ],
+     "richtig": 3,
+     "stufe": 2,
+     "erklaerung": "Bei Bcc sehen die Empfänger die anderen Adressen nicht. Das schützt die Daten und die Verschwiegenheit (§ 57 StBerG)."
+    },
+    {
+     "frage": "Was muss eine GmbH auf ihren Geschäftsbriefen und geschäftlichen E-Mails angeben?",
+     "antworten": [
+      "Nur Name und Anschrift",
+      "Nur die Steuernummer",
+      "Nur den Geschäftsführer mit Unterschrift",
+      "Rechtsform, Sitz, Registergericht, Registernummer und alle Geschäftsführer"
+     ],
+     "richtig": 3,
+     "stufe": 3,
+     "erklaerung": "Die Pflichtangaben stehen in § 35a GmbHG und gelten auch für E-Mails."
+    },
+    {
+     "frage": "Bei welcher Höhe liegt die Lochmarke auf einem DIN-A4-Geschäftsbrief?",
+     "antworten": [
+      "105 mm",
+      "87 mm",
+      "148,5 mm",
+      "210 mm"
+     ],
+     "richtig": 2,
+     "stufe": 3,
+     "erklaerung": "Die Lochmarke liegt bei Form A und Form B immer bei 148,5 mm; die Falzmarken unterscheiden sich."
+    },
+    {
+     "frage": "Welche Abkürzung ist nach DIN 5008 richtig geschrieben?",
+     "antworten": [
+      "z. B.",
+      "z.B.",
+      "zB",
+      "z.b."
+     ],
+     "richtig": 0,
+     "stufe": 1,
+     "erklaerung": "Mehrteilige Abkürzungen erhalten ein Leerzeichen: z. B., d. h., u. a."
+    },
+    {
+     "frage": "Ein Mandant schickt dir eine E-Mail mit drei Fragen. Wie antwortest du am besten?",
+     "antworten": [
+      "Nummeriert, der Reihe nach, einfach und mit Rechtsgrundlage",
+      "In einem langen Absatz ohne Gliederung",
+      "Nur mit einem Verweis auf das Gesetz",
+      "Telefonisch, schriftlich niemals"
+     ],
+     "richtig": 0,
+     "stufe": 1,
+     "erklaerung": "Fragen nummeriert beantworten, Rechtsgrundlage nennen und für Weiteres ein Gespräch anbieten."
+    },
+    {
+     "frage": "Wie verschickst du vertrauliche Unterlagen eines Mandanten per E-Mail?",
+     "antworten": [
+      "Als normale E-Mail mit Cc an den Chef",
+      "Gar nicht, nur per Fax",
+      "Nur verschlüsselt",
+      "Unverschlüsselt, wenn der Betreff „vertraulich“ lautet"
+     ],
+     "richtig": 2,
+     "stufe": 2,
+     "erklaerung": "Steuerberater und ihre Mitarbeiter sind zur Verschwiegenheit verpflichtet, § 57 StBerG, § 203 StGB."
+    }
    ],
    "raetsel": [],
    "themenInfo": {
